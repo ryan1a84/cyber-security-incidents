@@ -18,7 +18,7 @@
 | 무너진 통제 (실무 관점) | 협력사·클라우드 접근 |
 | ATT&CK 초기 침투 | T1199 Trusted Relationship (추정 매핑) |
 | 근거 | [공식] |
-| 기록 기준일 | 2026-12-15 |
+| 기록 기준일 | 2026-12-18 |
 
 ## 1. 사건 개요
 
@@ -26,6 +26,10 @@
 - 에어프레미아 자체 시스템 침해는 확인되지 않았습니다.
 - 분석 도구에 이름·생년월일·전화번호까지 보낸 점이 피해 범위를 넓혔습니다 [추정].
 - 11월 메타엠 상담 위탁사 건에 이어 보름 사이 두 번째 외부 업체 사고입니다.
+
+### 연쇄 피해
+
+- 12.12: 콘텐츠 플랫폼 라이키(운영사 티피씨)도 믹스패널 침해로 이용자 60명의 회원 식별번호·닉네임·성별·국가·성인 여부·가입 수단·광고 유입 경로·추정 접속 지역이 반출됐다고 안내했습니다. 반출 시점은 12.1, 믹스패널 보고서 수신은 12.10입니다. 이름·이메일·전화번호·비밀번호·결제정보는 포함되지 않았습니다. [보도]
 
 ## 2. 공격 기법
 
@@ -48,6 +52,7 @@
 - Cybernews, Mixpanel investigates security breach (2026.12.7): https://cybernews.com/security/mixpanel-security-incident-media-upload-vulnerability/
 - BleepingComputer, Mixpanel discloses new security breach (2026.12.5): https://bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers
 - 에어프레미아 공지, 개인정보 유출 안내 (2026.12.10): https://www.airpremia.com/a/ko/customer/notice/828
+- 데일리시큐, 콘텐츠 플랫폼 라이키, 믹스패널 해킹 여파로 이용자 개인정보 유출 (2026.12.18): https://www.dailysecu.com/news/articleView.html?idxno=210335
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 2장·3.8·4.5
