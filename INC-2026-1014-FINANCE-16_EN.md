@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Authentication/authorization |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-15 |
+| Record Date | 2026-12-19 |
 
 ## 1. Incident Overview
 
@@ -37,6 +37,7 @@
 - 10.1: Shinhan Bank also stated that the loan solicitation web service was accessed from outside by an abnormal method bypassing authentication, leaking the names, phone numbers, annual income and calculated credit limits of about 25,000 customers (including 66 resident registration numbers and 97 CIs), and it suspended the service, blocked external IPs and applied security patches. It said SuperSOL and Ddangyo were unaffected. [Reported]
 - 10.2: BNK Busan Bank also stated that a webpage with insufficient session validation was attacked, exposing the names, phone numbers, dates of birth and emails of 11 outsourced development staff. It viewed the attack as targeting systems such as the employee mobile sales support system, and said no general customer data was leaked. [Reported]
 - 10.2: KB Kookmin Bank (KB국민은행) stated that there was abnormal external access to its employee mobile work support system, leaking the names, contact numbers, addresses, encrypted resident registration numbers, etc. of 119 customers. On 10.26 it corrected this after re-verifying existing intrusion records, identifying an additional 1,631 customers and 460 employees for a total of 2,210 (explaining it was not a new attack). [Reported]
+- 10.2: Hana Bank (하나은행) was also reported to have confirmed a leak of 89 customers' personal data. All of the 5 major banks were attacked that day; for Woori and NH NongHyup, whether data leaked was not reported. [Reported]
 - 10.3: Welcome Savings Bank (웰컴저축은행) discovered a hack of corporate customer information during an internal inspection and reported it to authorities. It estimated up to about 2,200 records of company names, contact person names, emails and phone numbers were leaked, and said the path was under investigation. [Reported]
 - 10.7: CrowdStrike stated that it obtained the AI penetration testing tool ARTEX and Claude Code session logs from an attacker server targeting Korean financial institutions from late September to early October, and also confirmed conversations in which the attacker asked AI where to sell the leaked data. It assessed with moderate confidence that the attacker is likely a Chinese speaker with financial motives. [Reported]
 - 10.13: MG Community Credit Cooperatives (새마을금고, central federation) confirmed that a hacking attack leaked some information, including the names, addresses and resident registration numbers of about 400-some customers, and reported it to financial authorities. It reportedly blocked overseas IPs but was attacked again from dozens of new IPs. [Reported]
@@ -88,6 +89,8 @@
 - SBS Biz, MG Community Credit Cooperatives confirms data leak of about 400 people, reports to authorities (2026.10.13): https://biz.sbs.co.kr/amp/article/20000339707
 - Dailian (데일리안), Financial sector hacking victims expand to 16 companies… 100,000 personal data records leaked (2026.10.14): https://www.dailian.co.kr/news/view/1701491/
 - SBS Biz, OK Savings Bank: "Final total of hacked data leak 518 people"… more than doubled (2026.10.16): https://biz.sbs.co.kr/amp/article/20000340489
+- SBS Biz, Again after one day… Shinhan, then Kookmin and Hana customer data stolen (2026.10.2): https://biz.sbs.co.kr/article/20000338176
+- SBS Biz, All 5 major banks attacked… unprecedented AI hacking fear (2026.10.2): https://biz.sbs.co.kr/article/20000338192
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2, 3.8, 4.5

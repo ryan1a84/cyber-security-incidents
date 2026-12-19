@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Authentication/authorization |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-19 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - 11.30: Around 8:45 p.m., the company confirmed that an outside attacker had accessed recurring payment consent form image files. [Reported]
 - 12.1: It announced the leak on its website and reported to KISA and the PIPC, then individually notified client organizations on 12.2 and affected payers on 12.3. [Reported]
 - 12.3: In a revised notice it put the number affected at 6,694 (up to 555 per client organization). The data includes names, dates of birth, contact details, card numbers, expiry dates, etc., but not CVCs or payment passwords. [Reported]
+- 12.18 (chain): EduClick (에듀클릭), the academy management platform run by PaySoft, is running a reduced homepage after this incident, with existing users using a separate login page. Whether academy students' and parents' data leaked separately is not confirmed. [Reported]
 
 ## 2. Attack Techniques
 
@@ -42,6 +43,7 @@
 ## References
 
 - Dailysecu, Paysoft hacking leaks personal data of 6,694 people… damage spreads to donation groups and merchants (2026.12.8): https://www.dailysecu.com/news/articleView.html?idxno=210058
+- Dailysecu (데일리시큐), Academy management platform 'EduClick' runs reduced homepage after personal data leak incident (2026.12.18): https://www.dailysecu.com/news/articleView.html?idxno=210352
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

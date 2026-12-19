@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Vendor/cloud access (inferred) |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Inferred] |
-| Record Date | 2026-12-15 |
+| Record Date | 2026-12-19 |
 
 ## 1. Incident Overview (Report 3.7 LG Energy Solution (production halt and chain breaches across LG affiliates))
 
@@ -52,6 +52,8 @@
 ### Downstream/chain impact and follow-up notices
 
 - 12.7: The Spring Hill, Tennessee plant of GM joint venture Ultium Cells restarted, but the Ohio plant's restart was delayed pending safety checks. [Reported]
+- 12.14: LG CNS announced that a follow-up investigation found signs of unauthorized outside access to a system managing personal data. Names, employee numbers and virtual machine (VM) information of current and former employees and partner staff may have leaked. [Reported]
+- 12.17: LG CNS, LG Energy Solution, LG Electronics and LG Chem reportedly found signs of employee portal ID leaks on 12.15~16 and reported to the PIPC. The causal link to the cloud PC breach is under investigation. [Reported]
 
 ## 2. Attack Techniques
 
@@ -81,6 +83,8 @@
 - MTN, Cyberattack hits LG affiliates… government launches investigation, integrated security system put to the test (2026.12.11): https://news.mtn.co.kr/article/2026121116150730155
 - Electric Vehicles, LG Energy Solution Restarts 7 U.S. Battery Plants After Cyberattack Halt (2026.12.7): https://eletric-vehicles.com/lg-energy-solution/lg-energy-solution-restarts-7-u-s-battery-plants-after-cyberattack-halt/
 - Korea JoongAng Daily (코리아중앙데일리), Tesla, GM face possible battery supply disruption as LG Energy Solution plants go offline (2026.12.7): https://www.koreajoongangdaily.com/business/tesla-gm-face-possible-battery-supply-disruption-as-lg-energy-solution-plants-go-offline/13009898
+- THE ELEC (디일렉), LG CNS confirms possible personal data leak in hack (2026.12.14): https://www.thelec.kr/news/articleView.html?idxno=66774
+- Newsspace (뉴스스페이스), LG, which said 'no leak confirmed', ends up with 4 affiliates reporting to PIPC… employee portal IDs leaked (2026.12.17): https://www.newsspace.kr/news/article.html?no=17469
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2, 3.8, 4.5

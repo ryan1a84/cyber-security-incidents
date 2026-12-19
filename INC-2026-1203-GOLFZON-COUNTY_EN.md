@@ -18,13 +18,15 @@
 | Failed Control (practitioner view) | Patching (inferred) |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-19 |
 
 ## 1. Incident Overview
 
 - 12.1: The company noticed abnormal external server access and blocked it immediately. [Reported]
 - 12.3: It announced that some customers' round date, tee time, course, player name, contact details, gender, profile image and green fee may have leaked (passwords and payment data excluded). [Official]
 - 12.4: It finished blocking the attacking IP and access path and emergency remediation of the vulnerability, and reported to the PIPC and KISA; the time of compromise, number of affected customers and whether data was actually exfiltrated were not disclosed. [Reported]
+- 12.15 (chain): Golf course solution vendor Golfzon Cloud (골프존클라우드) announced abnormal access to its business server on 12.3, which it noticed only on 12.14 and then blocked. Name (or nickname), mobile number, golf course used, date and time of play, companions and scores may have leaked, and Golfzon County was notified the same day. The vendor supplies solutions to about 200 golf courses nationwide; the number of affected customers was not disclosed. [Reported]
+- 12.18: Whether the two incidents were by the same attacker or are technically linked is under investigation, it was reported. [Reported]
 
 ## 2. Attack Techniques
 
@@ -40,6 +42,7 @@
 ## References
 
 - Dailysecu, [Exclusive] Golfzon County hacked… customer names, contacts and golf reservation data possibly leaked (2026.12.4): https://www.dailysecu.com/news/articleView.html?idxno=209945
+- Dailysecu (데일리시큐), Golfzon County and Golfzon Cloud hacked one after another… customer contacts, round schedules and companion data may have leaked (2026.12.18): https://www.dailysecu.com/news/articleView.html?idxno=210350
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

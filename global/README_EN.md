@@ -1,3 +1,5 @@
+한국어: [README.md](README.md)
+
 # 2026 Overseas Security Incident Records (per incident)
 
 These records store, one per incident, the overseas incidents used in the Chapter 5 comparison and Appendix C of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)". Overseas game company incidents are kept in the parent folder together with domestic game companies.

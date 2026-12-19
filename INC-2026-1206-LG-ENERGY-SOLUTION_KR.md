@@ -18,7 +18,7 @@
 | 무너진 통제 (실무 관점) | 협력사·클라우드 접근 (추정) |
 | ATT&CK 초기 침투 | T1199 Trusted Relationship (추정 매핑) |
 | 근거 | [추정] |
-| 기록 기준일 | 2026-12-15 |
+| 기록 기준일 | 2026-12-19 |
 
 ## 1. 사건 개요 (보고서 3.7 LG에너지솔루션 (생산 중단과 LG 계열사 연쇄 침해))
 
@@ -52,6 +52,8 @@
 ### 연쇄 피해·후속 공지
 
 - 12.7: GM 합작사 얼티엄셀즈의 테네시 스프링힐 공장은 다시 가동됐지만, 오하이오 공장은 안전 점검을 기다리며 재가동이 늦어졌습니다. [보도]
+- 12.14: LG CNS가 후속 조사에서 개인정보 관리 시스템에 외부인이 비인가 접근한 정황을 확인했다고 공지했습니다. 전·현직 임직원과 협력사 직원의 이름·사번·가상머신(VM) 정보 유출 가능성이 있습니다. [보도]
+- 12.17: LG CNS·LG에너지솔루션·LG전자·LG화학 4개사가 12.15~16 임직원 포털 ID 유출 정황을 파악해 개인정보위에 신고한 것으로 보도됐습니다. 클라우드 PC 침해와의 인과관계는 조사 중입니다. [보도]
 
 ## 2. 공격 기법
 
@@ -81,6 +83,8 @@
 - MTN, LG 계열사 덮친 사이버 공격…정부 조사 착수, 통합보안체계 시험대 (2026.12.11): https://news.mtn.co.kr/article/2026121116150730155
 - Electric Vehicles, LG Energy Solution Restarts 7 U.S. Battery Plants After Cyberattack Halt (2026.12.7): https://eletric-vehicles.com/lg-energy-solution/lg-energy-solution-restarts-7-u-s-battery-plants-after-cyberattack-halt/
 - 코리아중앙데일리, Tesla, GM face possible battery supply disruption as LG Energy Solution plants go offline (2026.12.7): https://www.koreajoongangdaily.com/business/tesla-gm-face-possible-battery-supply-disruption-as-lg-energy-solution-plants-go-offline/13009898
+- 디일렉, LG CNS, 해킹서 개인정보 유출 가능성 확인 (2026.12.14): https://www.thelec.kr/news/articleView.html?idxno=66774
+- 뉴스스페이스, '유출 확인 안 됐다'던 LG, 결국 4개 계열사 개인정보위 신고…임직원 포털 ID 샜다 (2026.12.17): https://www.newsspace.kr/news/article.html?no=17469
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 2장·3.8·4.5
