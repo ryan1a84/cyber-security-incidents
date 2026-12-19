@@ -7,6 +7,7 @@ English: [README_EN.md](README_EN.md)
 - 국내 315건, 국내 게임사 14건, 해외 게임사 23건 (이 폴더)
 - 해외 422건은 [global/](global/README.md)에 따로 둡니다. `index.json`에는 둘 다 들어 있고 `kind`로 구분합니다(국내 / 국내 게임 / 해외 게임사 / 해외).
 - 표에 넣지 않은 건(공격자 주장, 해킹 아님, 원출처 미확인)과 그 이유는 [analysis/](analysis/)에 있습니다.
+- 건수·비율 집계는 [STATS.md](STATS.md)에 있습니다. `index.json`에서 `scripts/make_stats.py`로 매일 다시 만듭니다.
 - 기준일: 2026-12-19 (공개일 기준, 최신순)
 
 ## 파일 규칙

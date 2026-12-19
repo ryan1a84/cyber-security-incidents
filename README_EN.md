@@ -7,6 +7,7 @@ These records split the 352 incidents in the Chapter 2 table and the 422 oversea
 - 315 domestic, 14 domestic game companies, 23 overseas game companies (this folder)
 - The 422 overseas incidents are kept separately in [global/](global/README_EN.md). `index.json` contains both, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
 - Incidents left out of the table (attacker claims, not hacking, original source unconfirmed) and the reasons are in [analysis/](analysis/).
+- Counts and shares are in [STATS_EN.md](STATS_EN.md), regenerated daily from `index.json` by `scripts/make_stats.py`.
 - Record date: 2026-12-19 (by disclosure date, newest first)
 
 ## File Conventions
