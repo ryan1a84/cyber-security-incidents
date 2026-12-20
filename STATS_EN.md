@@ -98,7 +98,7 @@ Low attack cost with large impact: **27**. Low = unauthenticated lookup, brute f
 | Low cost with large impact | 27 | 52 |
 | Large impact | 87 (26%) | 227 (51%) |
 | Ransomware | 20 (6%) | 66 (15%) |
-| Chain mark (one breach, many victims) | - | 82 (18%) |
+| Chain mark (one breach, many victims) | - | 87 (20%) |
 | Median days from occurrence to disclosure | 3 days | 6 days |
 | └ Incidents with an exact occurrence date | 224 | 212 |
 | Disclosed within 30 days | 90% | 81% |
@@ -108,4 +108,4 @@ Low attack cost with large impact: **27**. Low = unauthenticated lookup, brute f
 - Korean ransomware = type or cause mentions ransomware; overseas = `ransomware` field is true.
 - Korean chain damage is appended to the original incident record and not counted separately.
 - Days to disclosure count only incidents whose occurrence date is `M.D` or `YYYY.M.D`. Ranges (~), 'detected' notes and month-only dates are left out.
-- The Korean figures in report section 5.4 leave out incidents that occurred in an earlier year, so their counts and shares differ slightly from these.
+- Days to disclosure include incidents that occurred in an earlier year. Report section 5.4 uses the same basis.

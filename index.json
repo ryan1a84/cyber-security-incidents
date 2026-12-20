@@ -991,7 +991,8 @@
     "technique": "found",
     "deep": false,
     "region": "아태·중동",
-    "country": "일본"
+    "country": "일본",
+    "chain": true
   },
   {
     "id": "INC-2026-1210-COWAY",
@@ -2380,7 +2381,8 @@
     "technique": "found",
     "deep": false,
     "region": "유럽",
-    "country": "영국"
+    "country": "영국",
+    "chain": false
   },
   {
     "id": "INC-2026-1128-E9PAY",
@@ -2724,7 +2726,8 @@
     "technique": "found",
     "deep": false,
     "region": "아태·중동",
-    "country": "일본"
+    "country": "일본",
+    "chain": true
   },
   {
     "id": "INC-2026-1126-ASYS-CIEN",
@@ -2745,7 +2748,8 @@
     "technique": "found",
     "deep": false,
     "region": "아태·중동",
-    "country": "일본"
+    "country": "일본",
+    "chain": false
   },
   {
     "id": "INC-2026-1125-SPATIAL-INFO-AGENCY",
@@ -3963,7 +3967,8 @@
     "technique": "found",
     "deep": false,
     "region": "아태·중동",
-    "country": "일본"
+    "country": "일본",
+    "chain": true
   },
   {
     "id": "INC-2026-1109-GGSINBO",
@@ -4079,7 +4084,8 @@
     "technique": "found",
     "deep": false,
     "region": "아태·중동",
-    "country": "일본"
+    "country": "일본",
+    "chain": false
   },
   {
     "id": "INC-2026-1107-MIRAE-SECURITIES",
@@ -4347,7 +4353,8 @@
     "technique": "found",
     "deep": false,
     "region": "아태·중동",
-    "country": "일본"
+    "country": "일본",
+    "chain": false
   },
   {
     "id": "INC-2026-1102-SEGA-FAVE-ALLNET",
@@ -4368,7 +4375,8 @@
     "technique": "undisclosed",
     "deep": false,
     "region": "아태·중동",
-    "country": "일본"
+    "country": "일본",
+    "chain": true
   },
   {
     "id": "INC-2026-1102-DAEGURO",
@@ -4693,7 +4701,8 @@
     "technique": "undisclosed",
     "deep": false,
     "region": "유럽",
-    "country": "체코"
+    "country": "체코",
+    "chain": false
   },
   {
     "id": "INC-2026-1027-SPIGEN",
@@ -4733,7 +4742,8 @@
     "technique": "found",
     "deep": false,
     "region": "아태·중동",
-    "country": "일본"
+    "country": "일본",
+    "chain": false
   },
   {
     "id": "INC-2026-1027-BITHUMB",
@@ -4792,7 +4802,8 @@
     "technique": "found",
     "deep": false,
     "region": "아태·중동",
-    "country": "일본"
+    "country": "일본",
+    "chain": true
   },
   {
     "id": "INC-2026-1025-LCSI",
@@ -4927,7 +4938,8 @@
     "technique": "found",
     "deep": false,
     "region": "아태·중동",
-    "country": "일본"
+    "country": "일본",
+    "chain": false
   },
   {
     "id": "INC-2026-1023-AMADEUS-KAL-ASIANA",
@@ -5062,7 +5074,8 @@
     "technique": "found",
     "deep": false,
     "region": "아태·중동",
-    "country": "일본"
+    "country": "일본",
+    "chain": false
   },
   {
     "id": "INC-2026-1021-WOONGJIN-COMPASS",
@@ -5121,7 +5134,8 @@
     "technique": "found",
     "deep": false,
     "region": "아태·중동",
-    "country": "일본"
+    "country": "일본",
+    "chain": false
   },
   {
     "id": "INC-2026-1018-HYBE",

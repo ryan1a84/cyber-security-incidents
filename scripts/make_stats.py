@@ -238,13 +238,13 @@ def render(s, lang):
         w("- 한국 랜섬웨어는 유형·원인에 '랜섬'이 들어간 건, 해외는 `ransomware` 필드가 true인 건입니다.")
         w("- 한국 연쇄 피해는 원 사고 기록에 덧붙여 따로 세지 않습니다.")
         w("- 공개까지 걸린 날은 발생일이 `M.D` 또는 `YYYY.M.D`로 나온 건만 셉니다. 기간(~)·'탐지'·월만 있는 건은 빠집니다.")
-        w("- 보고서 5.4의 한국 값은 전년도 발생 건을 빼고 세서, 대상 건수와 비율이 여기와 조금 다릅니다.")
+        w("- 공개까지 걸린 날에는 전년도에 발생한 건도 들어갑니다. 보고서 5.4도 같은 기준입니다.")
     else:
         w("- Control shares use only incidents whose failed control was disclosed as the denominator.")
         w("- Korean ransomware = type or cause mentions ransomware; overseas = `ransomware` field is true.")
         w("- Korean chain damage is appended to the original incident record and not counted separately.")
         w("- Days to disclosure count only incidents whose occurrence date is `M.D` or `YYYY.M.D`. Ranges (~), 'detected' notes and month-only dates are left out.")
-        w("- The Korean figures in report section 5.4 leave out incidents that occurred in an earlier year, so their counts and shares differ slightly from these.")
+        w("- Days to disclosure include incidents that occurred in an earlier year. Report section 5.4 uses the same basis.")
     return "\n".join(L) + "\n"
 
 
