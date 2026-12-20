@@ -2,13 +2,13 @@
 
 # 2026 Security Incident Records (per incident)
 
-These records split the 352 incidents in the Chapter 2 table and the 422 overseas incidents in Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident.
+These records split the 358 incidents in the Chapter 2 table and the 422 overseas incidents in Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident.
 
-- 315 domestic, 14 domestic game companies, 23 overseas game companies (this folder)
+- 320 domestic, 15 domestic game companies, 23 overseas game companies (this folder)
 - The 422 overseas incidents are kept separately in [global/](global/README_EN.md). `index.json` contains both, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
 - Incidents left out of the table (attacker claims, not hacking, original source unconfirmed) and the reasons are in [analysis/](analysis/).
 - Counts and shares are in [STATS_EN.md](STATS_EN.md), regenerated daily from `index.json` by `scripts/make_stats.py`.
-- Record date: 2026-12-19 (by disclosure date, newest first)
+- Record date: 2026-12-20 (by disclosure date, newest first)
 
 ## File Conventions
 
@@ -43,28 +43,34 @@ Major incidents are analyzed separately in `deep/{Incident ID}_DEEP_KR.md` / `_D
 - Evidence level and damage size are marked separately. Even if damage is large, if the only evidence is [Reported], it stays that way.
 - The disclosure date is the earliest of the company notice, the report to authorities, and the first media report. On 2026-12-15, 5 incidents were corrected and their incident IDs changed (Hyundai Card 1206→1208, Internet Post Office 1125→1127, Yellow Umbrella 1110→1114, Lezhin Comics 1130→1203, SOOP 1206→1209). On 2026-12-16, 3 more were corrected (KEPCO 1122→1120, Happy ICT 1211→1207, Cashwalk 1101→1203: the occurrence date had been recorded as the disclosure date).
 
-Attack cost distribution (domestic and game companies, incl. inferred): Low 119, Medium 71, High 5, Unknown 157
-Attack techniques: confirmed from public sources 206, undisclosed 146
+Attack cost distribution (domestic and game companies, incl. inferred): Low 119, Medium 73, High 5, Unknown 161
+Attack techniques: confirmed from public sources 207, undisclosed 151
 
 ## List
 
 | Disclosed | Target | Category | Attack Cost | Initial Access Path | Record | Deep |
 |---|---|---|---|---|---|---|
+| 12.19 | Seoul National University TEPS Committee (서울대 텝스관리위원회; TEPS website) | Domestic | Unknown | Undisclosed | [INC-2026-1219-SNU-TEPS](INC-2026-1219-SNU-TEPS_EN.md) |  |
 | 12.18 | Dongsung Pharmaceutical (동성제약) | Domestic | Unknown | Undisclosed | [INC-2026-1218-DONGSUNG-PHARM](INC-2026-1218-DONGSUNG-PHARM_EN.md) |  |
 | 12.18 | POSCO E&C (포스코이앤씨) (The Sharp website) | Domestic | Unknown | Undisclosed | [INC-2026-1218-POSCO-ENC-THESHARP](INC-2026-1218-POSCO-ENC-THESHARP_EN.md) |  |
 | 12.18 | Korea Federation of Savings Banks (저축은행중앙회) (ad review system) | Domestic | Medium | Use of accounts/keys | [INC-2026-1218-FSB-AD-REVIEW](INC-2026-1218-FSB-AD-REVIEW_EN.md) |  |
 | 12.18 | Kyung Hee University (경희대학교) (portal and Info21) | Domestic | Unknown | Undisclosed | [INC-2026-1218-KYUNGHEE-UNIV-INFO21](INC-2026-1218-KYUNGHEE-UNIV-INFO21_EN.md) |  |
 | 12.18 | Mobirix (모비릭스) | Domestic Game | Low(inferred) | Use of accounts/keys | [INC-2026-1218-MOBIRIX](INC-2026-1218-MOBIRIX_EN.md) |  |
+| 12.18 | Webzen (웹젠; MU Monarch operations server, external contractor) | Domestic Game | Medium | Via vendor/cloud | [INC-2026-1218-WEBZEN-MU-MONARCH](INC-2026-1218-WEBZEN-MU-MONARCH_EN.md) |  |
+| 12.18 | Korea Water Resources Corporation (한국수자원공사; e-procurement, HR, waterworks systems) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1218-KWATER](INC-2026-1218-KWATER_EN.md) |  |
+| 12.18 | Hancom WITH (한컴위드; homepage and unused email backup server) | Domestic | Unknown | Undisclosed | [INC-2026-1218-HANCOM-WITH](INC-2026-1218-HANCOM-WITH_EN.md) |  |
 | 12.17 | Fastview (패스트뷰; content distribution platform Viewus) | Domestic | Unknown | Undisclosed | [INC-2026-1217-FASTVIEW-VIEWUS](INC-2026-1217-FASTVIEW-VIEWUS_EN.md) |  |
 | 12.17 | Mathpresso (매스프레소; AI learning app QANDA) | Domestic | Low | Direct web/API attack | [INC-2026-1217-MATHPRESSO-QANDA](INC-2026-1217-MATHPRESSO-QANDA_EN.md) |  |
 | 12.17 | Tmoney Mobility (티머니모빌리티; PG admin web) | Domestic | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1217-TMONEY-MOBILITY](INC-2026-1217-TMONEY-MOBILITY_EN.md) |  |
 | 12.17 | SC First Bank (SC제일은행; internet banking add-on service) | Domestic | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1217-SC-FIRST-BANK](INC-2026-1217-SC-FIRST-BANK_EN.md) |  |
 | 12.17 | Woori Bank (우리은행; partner service application system) | Domestic | Unknown | Undisclosed | [INC-2026-1217-WOORI-BANK](INC-2026-1217-WOORI-BANK_EN.md) |  |
+| 12.17 | Kyobo Book Centre (교보문고; outsourced society website service, Korean Archaeological Society and others) | Domestic | Medium | Via vendor/cloud | [INC-2026-1217-KYOBO-SCHOLAR](INC-2026-1217-KYOBO-SCHOLAR_EN.md) |  |
 | 12.16 | Xinics (자이닉스) (content management system, PUTS e-classroom) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1216-XINICS-CMS](INC-2026-1216-XINICS-CMS_EN.md) |  |
 | 12.16 | GetSmart (겟스마트; corporate training platform admin site) | Domestic | Medium | Via vendor/cloud | [INC-2026-1216-GETSMART](INC-2026-1216-GETSMART_EN.md) |  |
 | 12.16 | Smilegate (스마일게이트) | Domestic Game | Unknown | Undisclosed | [INC-2026-1216-SMILEGATE](INC-2026-1216-SMILEGATE_EN.md) |  |
 | 12.15 | Snow Peak Korea (스노우피크코리아; Japanese headquarters membership system GMP) | Domestic | Unknown | Via vendor/cloud | [INC-2026-1215-SNOWPEAK-KOREA](INC-2026-1215-SNOWPEAK-KOREA_EN.md) |  |
 | 12.15 | Artbox (아트박스; online mall Poom) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1215-ARTBOX-POOM](INC-2026-1215-ARTBOX-POOM_EN.md) |  |
+| 12.15 | Nonghyup Mall (농협몰; NH싱씽몰) | Domestic | Unknown | Undisclosed | [INC-2026-1215-NH-MALL](INC-2026-1215-NH-MALL_EN.md) |  |
 | 12.14 | Ministry of Justice (법무부; Korea Electronic Travel Authorization K-ETA) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1214-MOJ-KETA](INC-2026-1214-MOJ-KETA_EN.md) |  |
 | 12.14 | Healience Sunmaeul (힐리언스 선마을; ERP system) | Domestic | Unknown | Undisclosed | [INC-2026-1214-HEALIENCE](INC-2026-1214-HEALIENCE_EN.md) |  |
 | 12.14 | Hanmi Pharmaceutical Group (한미약품그룹; Hanmi Pharm, Hanmi Science, Onlinepharm) | Domestic | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1214-HANMI-PHARM](INC-2026-1214-HANMI-PHARM_EN.md) |  |
