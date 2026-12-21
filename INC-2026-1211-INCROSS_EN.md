@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Vendor/cloud access |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Official] |
-| Record Date | 2026-12-15 |
+| Record Date | 2026-12-21 |
 
 ## 1. Incident Overview
 
@@ -30,6 +30,7 @@
 
 - Upstream, NHN Cloud recorded the first intrusion attempt around 05:25 on November 29. [Reported] ([Yonhap News (연합뉴스) (reprinted by Korean Center), NHN Cloud Gwangju data center hacked (2026.12.7)](https://www.koreancenter.or.kr/news/articleView.html?idxno=1450287))
 - The attacker penetrated containers in the Gwangju region through an NVIDIA GPU driver vulnerability. [Official] ([Yonhap News (reprinted by Korean Center), NHN Cloud Gwangju data center hacked (2026.12.7)](https://www.koreancenter.or.kr/news/articleView.html?idxno=1450287))
+- On 12.19 NHN Cloud revised its notice and removed the GPU driver vulnerability. It now says an unauthorized access attempt exposed some credentials and a malicious script was run. [Reported] ([Dailysecu (데일리시큐), NHN Cloud corrects breach notice… GPU vulnerability removed, customer data leak confirmed (2026.12.20)](https://www.dailysecu.com/news/articleView.html?idxno=210377))
 - The infected hypervisor became the intrusion path and the compromise spread to customers' virtual servers. [Reported] ([Yonhap News (reprinted by Korean Center), The warning of the NHN Payco hack… if the cloud is breached, customers are at risk too (2026.12.9)](https://www.koreancenter.or.kr/news/articleView.html?idxno=1451355))
 - NHN Cloud blocked the compromised management tool API and revoked the leaked privileges. [Official] ([BleepingComputer, Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach (2026.12)](https://bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach))
 - Customers were advised to check for communication with 84.32.70[.]155 and 66.165.226[.]43. [Official] ([BleepingComputer, Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach (2026.12)](https://bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach))
@@ -46,6 +47,7 @@
 - Yonhap News (reprinted by Korean Center), NHN Cloud Gwangju data center hacked (2026.12.7): https://www.koreancenter.or.kr/news/articleView.html?idxno=1450287
 - Yonhap News (reprinted by Korean Center), The warning of the NHN Payco hack… if the cloud is breached, customers are at risk too (2026.12.9): https://www.koreancenter.or.kr/news/articleView.html?idxno=1451355
 - BleepingComputer, Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach (2026.12): https://bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach
+- Dailysecu (데일리시큐), NHN Cloud corrects breach notice… GPU vulnerability removed, customer data leak confirmed (2026.12.20): https://www.dailysecu.com/news/articleView.html?idxno=210377
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2, 3.8, 4.5

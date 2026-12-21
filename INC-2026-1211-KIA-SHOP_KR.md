@@ -18,7 +18,7 @@
 | 무너진 통제 (실무 관점) | 협력사·클라우드 접근 |
 | ATT&CK 초기 침투 | T1199 Trusted Relationship (추정 매핑) |
 | 근거 | [공식·보도] |
-| 기록 기준일 | 2026-12-15 |
+| 기록 기준일 | 2026-12-21 |
 
 ## 1. 사건 개요
 
@@ -31,6 +31,7 @@
 
 - 기아샵은 NHN커머스가 운영하며 NHN클라우드 위에서 돌아갔습니다. [보도] ([머니투데이, 기아샵 고객 90만 명 정보 유출 (2026.12.11)](https://www.mt.co.kr/en/industry/2026/12/11/2026121117270828822))
 - 모침해는 NVIDIA GPU 드라이버 취약점으로 하이퍼바이저에 악성코드를 심은 건입니다. [보도] ([세계일보(연합), 광주서 판교로 침해 확산 (2026.12.9)](https://www.segye.com/newsView/20261209501966))
+- 12.19 NHN클라우드는 공지를 고쳐 GPU 드라이버 취약점 설명을 뺐습니다. 지금은 비인가 접근 시도로 인증정보 일부가 노출되고 악성 스크립트가 실행됐다고 설명합니다. [보도] ([데일리시큐, NHN클라우드, 해킹 사고 공지 정정…GPU 취약점 내용 삭제·고객사 개인정보 유출 확인 (2026.12.20)](https://www.dailysecu.com/news/articleView.html?idxno=210377))
 - 광주 리전 침입은 원격관리용 연결망을 타고 판교 리전으로 번졌습니다. [보도] ([연합뉴스, NHN페이코 해킹의 경고…클라우드 뚫리면 고객사도 위험 (2026.12.9)](https://www.koreancenter.or.kr/news/articleView.html?idxno=1451355))
 - NHN클라우드는 침해된 관리 도구 API를 끄고 유출 의심 권한을 회수했습니다. [공식] ([BleepingComputer, NVIDIA driver flaws in NHN Cloud hypervisor breach (2026.12.7)](https://bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach))
 - BleepingComputer는 실제 악용된 취약점(CVE)은 아직 특정되지 않았다고 전했습니다. [보도] ([BleepingComputer, NVIDIA driver flaws in NHN Cloud hypervisor breach (2026.12.7)](https://bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach))
@@ -50,6 +51,7 @@
 - 세계일보(연합), 광주서 판교로 침해 확산 (2026.12.9): https://www.segye.com/newsView/20261209501966
 - 연합뉴스, NHN페이코 해킹의 경고…클라우드 뚫리면 고객사도 위험 (2026.12.9): https://www.koreancenter.or.kr/news/articleView.html?idxno=1451355
 - BleepingComputer, NVIDIA driver flaws in NHN Cloud hypervisor breach (2026.12.7): https://bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach
+- 데일리시큐, NHN클라우드, 해킹 사고 공지 정정…GPU 취약점 내용 삭제·고객사 개인정보 유출 확인 (2026.12.20): https://www.dailysecu.com/news/articleView.html?idxno=210377
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 2장·3.8·4.5

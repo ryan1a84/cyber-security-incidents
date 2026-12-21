@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Vendor/cloud access |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Official] |
-| Record Date | 2026-12-18 |
+| Record Date | 2026-12-21 |
 
 ## 1. Incident Overview
 
@@ -30,6 +30,7 @@
 ### Downstream/chain impact
 
 - 12.12: Content platform Laiky (라이키) (operator TPC (티피씨)) also announced that, due to the Mixpanel compromise, 60 users' member ID numbers, nicknames, gender, country, adult status, sign-up method, ad referral source and estimated access region were exfiltrated. Exfiltration was on 12.1 and the Mixpanel report was received on 12.10. Names, emails, phone numbers, passwords and payment data were not included. [Reported]
+- 12.10: Online learning platform Taling (탈잉) also announced a member data leak from the Mixpanel breach. Unauthorized access ran 11.27–11.30, and on 12.11 it revised the notice from 85 to 101 people. Items are name, email, mobile, date of birth, gender, company, member number, access region, OS and last login; passwords, payment data and addresses were not included. It reported to the Personal Information Protection Commission. [Reported]
 
 ## 2. Attack Techniques
 
@@ -53,6 +54,7 @@
 - BleepingComputer, Mixpanel discloses new security breach (2026.12.5): https://bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers
 - Air Premia notice, Notice of personal data leak (2026.12.10): https://www.airpremia.com/a/ko/customer/notice/828
 - Dailysecu, Content platform Laiky leaks user personal data in aftermath of Mixpanel hack (2026.12.18): https://www.dailysecu.com/news/articleView.html?idxno=210335
+- Dailysecu (데일리시큐), Taling leaks personal data of 101 members after external service hack (2026.12.20): https://www.dailysecu.com/news/articleView.html?idxno=210375
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2, 3.8, 4.5
