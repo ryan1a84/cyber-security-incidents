@@ -2,13 +2,13 @@
 
 # 2026 Security Incident Records (per incident)
 
-These records split the 362 incidents in the Chapter 2 table and the 422 overseas incidents in Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident.
+These records split the 372 incidents in the Chapter 2 table and the 422 overseas incidents in Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident.
 
-- 323 domestic, 16 domestic game companies, 23 overseas game companies (list below)
+- 333 domestic, 16 domestic game companies, 23 overseas game companies (list below)
 - The list of 422 overseas incidents is in [global/README_EN.md](global/README_EN.md). `index.json` contains both, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
 - Incidents left out of the table (attacker claims, not hacking, original source unconfirmed) and the reasons are in [analysis/](analysis/).
 - Counts and shares are in [STATS_EN.md](STATS_EN.md), regenerated daily from `index.json` by `scripts/make_stats.py`.
-- Record date: 2026-12-21 (by disclosure date, newest first)
+- Record date: 2026-12-22 (by disclosure date, newest first)
 
 ## Folder Layout
 
@@ -55,14 +55,23 @@ Major incidents are analyzed separately in `deep/{Incident ID}_DEEP_KR.md` / `_D
 - Evidence level and damage size are marked separately. Even if damage is large, if the only evidence is [Reported], it stays that way.
 - The disclosure date is the earliest of the company notice, the report to authorities, and the first media report. On 2026-12-15, 5 incidents were corrected and their incident IDs changed (Hyundai Card 1206→1208, Internet Post Office 1125→1127, Yellow Umbrella 1110→1114, Lezhin Comics 1130→1203, SOOP 1206→1209). On 2026-12-16, 3 more were corrected (KEPCO 1122→1120, Happy ICT 1211→1207, Cashwalk 1101→1203: the occurrence date had been recorded as the disclosure date).
 
-Attack cost distribution (domestic and game companies, incl. inferred): Low 121, Medium 73, High 5, Unknown 163
-Attack techniques: confirmed from public sources 210, undisclosed 152
+Attack cost distribution (domestic and game companies, incl. inferred): Low 124, Medium 74, High 5, Unknown 169
+Attack techniques: confirmed from public sources 216, undisclosed 156
 
 ## List
 
 | Disclosed | Target | Category | Attack Cost | Initial Access Path | Record | Deep |
 |---|---|---|---|---|---|---|
+| 12.22 | Megazone (메가존) (HostingKR domain service) | Domestic | Unknown | Undisclosed | [INC-2026-1222-MEGAZONE-HOSTINGKR](Korea/INC-2026-1222-MEGAZONE-HOSTINGKR_EN.md) |  |
+| 12.21 | Tidesquare (타이드스퀘어) (travel platform Tourvis) | Domestic | Low | Direct web/API attack | [INC-2026-1221-TOURVIS](Korea/INC-2026-1221-TOURVIS_EN.md) |  |
+| 12.21 | 9 agencies funded by Jeonbuk State (전북특별자치도 산하 출연기관) (shared public-agency work system, messenger server) | Domestic | Unknown | Undisclosed | [INC-2026-1221-JEONBUK-AGENCIES-MESSENGER](Korea/INC-2026-1221-JEONBUK-AGENCIES-MESSENGER_EN.md) |  |
+| 12.21 | Hankyung.com (한경닷컴) (integrated member management system) | Domestic | Unknown | Undisclosed | [INC-2026-1221-HANKYUNG-COM](Korea/INC-2026-1221-HANKYUNG-COM_EN.md) |  |
+| 12.21 | Upstage (업스테이지) (Upstage Console developer portal) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1221-UPSTAGE-CONSOLE](Korea/INC-2026-1221-UPSTAGE-CONSOLE_EN.md) |  |
+| 12.21 | Hyundai Motor Securities (현대차증권) (non-login lookup on mobile website) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1221-HYUNDAI-CAR-SECURITIES](Korea/INC-2026-1221-HYUNDAI-CAR-SECURITIES_EN.md) |  |
+| 12.20 | Juno Beauty (준오뷰티) (Juno Hair official website) | Domestic | Unknown | Undisclosed | [INC-2026-1220-JUNO-HAIR](Korea/INC-2026-1220-JUNO-HAIR_EN.md) |  |
+| 12.20 | HRD Korea (한국산업인력공단) (NCS and Job Competency Bank websites) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1220-HRDK-NCS](Korea/INC-2026-1220-HRDK-NCS_EN.md) |  |
 | 12.20 | Korea Hydro & Nuclear Power (한국수력원자력; e-procurement web system) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1220-KHNP](Korea/INC-2026-1220-KHNP_EN.md) |  |
+| 12.19 | Babaground (바바그라운드) (travel platform Noneunbeop, 노는법) | Domestic | Medium | Use of accounts/keys | [INC-2026-1219-NONEUNBEOP](Korea/INC-2026-1219-NONEUNBEOP_EN.md) |  |
 | 12.19 | Seoul National University TEPS Committee (서울대 텝스관리위원회; TEPS website) | Domestic | Unknown | Undisclosed | [INC-2026-1219-SNU-TEPS](Korea/INC-2026-1219-SNU-TEPS_EN.md) |  |
 | 12.18 | The Korea Economic Daily (한국경제신문; KED Global) | Domestic | Unknown | Undisclosed | [INC-2026-1218-HANKYUNG-KED-GLOBAL](Korea/INC-2026-1218-HANKYUNG-KED-GLOBAL_EN.md) |  |
 | 12.18 | Dongsung Pharmaceutical (동성제약) | Domestic | Unknown | Undisclosed | [INC-2026-1218-DONGSUNG-PHARM](Korea/INC-2026-1218-DONGSUNG-PHARM_EN.md) |  |
@@ -81,6 +90,7 @@ Attack techniques: confirmed from public sources 210, undisclosed 152
 | 12.17 | SC First Bank (SC제일은행; internet banking add-on service) | Domestic | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1217-SC-FIRST-BANK](Korea/INC-2026-1217-SC-FIRST-BANK_EN.md) |  |
 | 12.17 | Woori Bank (우리은행; partner service application system) | Domestic | Unknown | Undisclosed | [INC-2026-1217-WOORI-BANK](Korea/INC-2026-1217-WOORI-BANK_EN.md) |  |
 | 12.17 | Kyobo Book Centre (교보문고; outsourced society website service, Korean Archaeological Society and others) | Domestic | Medium | Via vendor/cloud | [INC-2026-1217-KYOBO-SCHOLAR](Korea/INC-2026-1217-KYOBO-SCHOLAR_EN.md) |  |
+| 12.16 | DLT Partners (디엘티파트너스) (couple app Between) | Domestic | Unknown | Undisclosed | [INC-2026-1216-BETWEEN](Korea/INC-2026-1216-BETWEEN_EN.md) |  |
 | 12.16 | Xinics (자이닉스) (content management system, PUTS e-classroom) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1216-XINICS-CMS](Korea/INC-2026-1216-XINICS-CMS_EN.md) |  |
 | 12.16 | GetSmart (겟스마트; corporate training platform admin site) | Domestic | Medium | Via vendor/cloud | [INC-2026-1216-GETSMART](Korea/INC-2026-1216-GETSMART_EN.md) |  |
 | 12.16 | Smilegate (스마일게이트) | Domestic Game | Unknown | Undisclosed | [INC-2026-1216-SMILEGATE](Korea/INC-2026-1216-SMILEGATE_EN.md) |  |

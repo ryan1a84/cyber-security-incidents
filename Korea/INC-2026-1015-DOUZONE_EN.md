@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Accounts/keys/sessions |
 | ATT&CK Initial Access | T1078 Valid Accounts (inferred mapping) |
 | Evidence | [Under investigation] |
-| Record Date | 2026-12-18 |
+| Record Date | 2026-12-22 |
 
 ## 1. Incident Overview
 
@@ -82,6 +82,7 @@
 - 11.27: Seoul Public Activity Support Center (서울시공익활동지원센터) also announced a possible leak of withholding-tax subjects' (former and current staff, lecturers and advisors, meeting participants) names and resident registration numbers, retirees' IRP account numbers, etc. due to the Douzone Bizon APO backup server breach. [Reported]
 - 12.3: Saebit Accounting Corporation (새빛회계법인) also announced that it was notified of a leak of data on 3 employees of an outsourced client (Yoldi Development SA Korea branch, 욜디벨로프먼트에쓰에이 한국지점) stored in the ERP, due to unauthorized access to a Douzone Bizon development server. [Official]
 - 12.14: Daesung Construction (대성건설) was added to Boannews's 12.14 status list as an organization checking a possible leak due to the Douzone Bizon APO backup server breach. It said the backup data was encrypted. In the same status list, Korea Nagase and Daewoo ST (recorded 11.20) were again listed as suspected-leak organizations. [Reported]
+- 12.21: The Immigration Policy Institute (이민정책연구원) also posted a notice of a possible leak of 11 items (login ID, mail ID, name, phone, mobile, rank, position, encrypted password, department, company, employee number) after Douzone Bizon told it that the institute's data was returned while an attacker attacked Douzone's groupware Bizbox Alpha, which the institute used before. Former users including retirees are covered; the number was not disclosed. The report dates the attack 6.4 and Douzone's KISA report 8.15, and does not say whether it is part of the October incident. [Reported]
 
 ## 2. Attack Techniques
 
@@ -131,6 +132,7 @@
 - Dailysecu, Possible personal data leak at Seoul Public Activity Support Center… aftermath of Douzone Bizon hack continues (2026.11.28): https://www.dailysecu.com/news/articleView.html?idxno=209797
 - Saebit Accounting Corporation, Notice of personal data leak (2026.12.3): https://www.forvismazars.com/kr/ko/who-we-are/8/2026/4
 - Boannews, [Douzone Bizon Incident] Status as of December 14... 3 suspected-leak organizations including Daesung Construction, Korea Nagase and Daewoo ST (2026.12.14): https://www.boannews.com/news/articleView.html?idxno=147979
+- Dailysecu (데일리시큐), Immigration Policy Institute hit by Douzone Bizon groupware hack… possible leak of 11 items of personal data (2026.12.22): https://www.dailysecu.com/news/articleView.html?idxno=210418
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2, 3.8, 4.5

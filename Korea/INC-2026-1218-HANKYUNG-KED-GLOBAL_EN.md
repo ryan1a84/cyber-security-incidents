@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-21 |
+| Record Date | 2026-12-22 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - 12.15–12.16: Personal data was sent out. The company noticed at around 21:00 on 12.16, about nine days after the first attack. [Reported]
 - 12.18: It posted an apology and notified people by email. It reported to KISA and the Personal Information Protection Commission. [Reported]
 - Leaked items: for members, name, email, country, paid status, sign-up verification data, last login, sign-up date and subscription status, plus for some members company, job title, business type, asset class, work email and reason for downloading material; for subscribers, name, email and country. 48,992 is a simple sum and overlap was not disclosed. The company said encrypted passwords, card data and payment passwords were not included. [Reported]
+- 12.21: Hankyung.com (한경닷컴) separately announced abnormal access to its integrated member system on the same day, 12.7 ([INC-2026-1221-HANKYUNG-COM](INC-2026-1221-HANKYUNG-COM_EN.md)). Reports do not say whether the two are one attack. [Inferred]
 
 ## 2. Attack Techniques
 
