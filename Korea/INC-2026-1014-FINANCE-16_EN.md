@@ -61,14 +61,14 @@
 - Session logs, configuration and memory files were exposed in an open directory on the attacker's server. [Inferred] ([CrowdStrike, Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance (2026.10.7)](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/))
 - Recorded Future tracks the actor as TAG-217 and assessed that it tested and scanned infrastructure from August 17. [Inferred] ([Recorded Future, TAG-217 Targets South Korean Financial Services with ARTEX](https://www.recordedfuture.com/blog/tag-217-artex-south-korean-banks))
 - Both firms view the actor as a financially motivated Chinese speaker but did not attribute it to a specific group. [Inferred] ([Recorded Future, TAG-217 Targets South Korean Financial Services with ARTEX](https://www.recordedfuture.com/blog/tag-217-artex-south-korean-banks))
-- Deep-dive analysis: [deep/INC-2026-1014-FINANCE-16_DEEP_EN.md](deep/INC-2026-1014-FINANCE-16_DEEP_EN.md)
+- Deep-dive analysis: [deep/INC-2026-1014-FINANCE-16_DEEP_EN.md](../deep/INC-2026-1014-FINANCE-16_DEEP_EN.md)
 
 ## 4. Prevention Checkpoints
 
 - **Broker lookup service:** Validate on the server that only customers who completed identity verification can be looked up.
 - **Development test pages:** Remove unauthenticated test pages before production launch.
 - **Externally exposed pages:** Detect in real time repeated lookups that iterate over customer identifiers.
-- Recommendations by Development/Operations/Management: [Deep-dive analysis Chapter 6](deep/INC-2026-1014-FINANCE-16_DEEP_EN.md#6-detection-and-prevention-recommendations)
+- Recommendations by Development/Operations/Management: [Deep-dive analysis Chapter 6](../deep/INC-2026-1014-FINANCE-16_DEEP_EN.md#6-detection-and-prevention-recommendations)
 
 ## References
 

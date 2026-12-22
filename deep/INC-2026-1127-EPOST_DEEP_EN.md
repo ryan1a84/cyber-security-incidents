@@ -1,6 +1,6 @@
 # [Deep Analysis] Internet Post Office (인터넷우체국) recipient data leak (abuse of non-member delivery location change function)
 
-> Incident record: [INC-2026-1127-EPOST](../INC-2026-1127-EPOST_EN.md) · Written as of 2026-12-15
+> Incident record: [INC-2026-1127-EPOST](../Korea/INC-2026-1127-EPOST_EN.md) · Written as of 2026-12-15
 
 | Field | Value |
 |---|---|

@@ -1,7 +1,7 @@
 [
   {
     "id": "INC-2026-1220-KHNP",
-    "file": "INC-2026-1220-KHNP_KR.md",
+    "file": "Korea/INC-2026-1220-KHNP_KR.md",
     "pub": "12.20",
     "occurred": "12.12",
     "name": "한국수력원자력 (전자조달 웹페이지 시스템)",
@@ -20,7 +20,7 @@
   },
   {
     "id": "INC-2026-1219-SNU-TEPS",
-    "file": "INC-2026-1219-SNU-TEPS_KR.md",
+    "file": "Korea/INC-2026-1219-SNU-TEPS_KR.md",
     "pub": "12.19",
     "occurred": "12.14~12.16",
     "name": "서울대 텝스관리위원회 (TEPS 홈페이지)",
@@ -39,7 +39,7 @@
   },
   {
     "id": "INC-2026-1218-HANKYUNG-KED-GLOBAL",
-    "file": "INC-2026-1218-HANKYUNG-KED-GLOBAL_KR.md",
+    "file": "Korea/INC-2026-1218-HANKYUNG-KED-GLOBAL_KR.md",
     "pub": "12.18",
     "occurred": "12.7",
     "name": "한국경제신문 (KED Global)",
@@ -58,7 +58,7 @@
   },
   {
     "id": "INC-2026-1218-DONGSUNG-PHARM",
-    "file": "INC-2026-1218-DONGSUNG-PHARM_KR.md",
+    "file": "Korea/INC-2026-1218-DONGSUNG-PHARM_KR.md",
     "pub": "12.18",
     "occurred": "4.21께 유출, 12.14 랜섬웨어 확인",
     "name": "동성제약",
@@ -77,7 +77,7 @@
   },
   {
     "id": "INC-2026-1218-POSCO-ENC-THESHARP",
-    "file": "INC-2026-1218-POSCO-ENC-THESHARP_KR.md",
+    "file": "Korea/INC-2026-1218-POSCO-ENC-THESHARP_KR.md",
     "pub": "12.18",
     "occurred": "12.17",
     "name": "포스코이앤씨 (더샵 홈페이지)",
@@ -96,7 +96,7 @@
   },
   {
     "id": "INC-2026-1218-FSB-AD-REVIEW",
-    "file": "INC-2026-1218-FSB-AD-REVIEW_KR.md",
+    "file": "Korea/INC-2026-1218-FSB-AD-REVIEW_KR.md",
     "pub": "12.18",
     "occurred": "11.28",
     "name": "저축은행중앙회 (광고심의시스템)",
@@ -115,7 +115,7 @@
   },
   {
     "id": "INC-2026-1218-KYUNGHEE-UNIV-INFO21",
-    "file": "INC-2026-1218-KYUNGHEE-UNIV-INFO21_KR.md",
+    "file": "Korea/INC-2026-1218-KYUNGHEE-UNIV-INFO21_KR.md",
     "pub": "12.18",
     "occurred": "12.11",
     "name": "경희대학교 (포털·인포21)",
@@ -134,7 +134,7 @@
   },
   {
     "id": "INC-2026-1218-MOBIRIX",
-    "file": "INC-2026-1218-MOBIRIX_KR.md",
+    "file": "Korea/INC-2026-1218-MOBIRIX_KR.md",
     "pub": "12.18",
     "occurred": "12.8께",
     "name": "모비릭스",
@@ -153,7 +153,7 @@
   },
   {
     "id": "INC-2026-1218-WEBZEN-MU-MONARCH",
-    "file": "INC-2026-1218-WEBZEN-MU-MONARCH_KR.md",
+    "file": "Korea/INC-2026-1218-WEBZEN-MU-MONARCH_KR.md",
     "pub": "12.18",
     "occurred": "12.17 정황 발견",
     "name": "웹젠 (뮤 모나크 운영관리 서버, 외부 수탁업체)",
@@ -172,7 +172,7 @@
   },
   {
     "id": "INC-2026-1218-KWATER",
-    "file": "INC-2026-1218-KWATER_KR.md",
+    "file": "Korea/INC-2026-1218-KWATER_KR.md",
     "pub": "12.18",
     "occurred": "12.16 유출 확인(침입 시점 미공개)",
     "name": "한국수자원공사 (전자조달·인사·지방상수도 시스템)",
@@ -191,7 +191,7 @@
   },
   {
     "id": "INC-2026-1218-HANCOM-WITH",
-    "file": "INC-2026-1218-HANCOM-WITH_KR.md",
+    "file": "Korea/INC-2026-1218-HANCOM-WITH_KR.md",
     "pub": "12.18",
     "occurred": "11.25~12.8",
     "name": "한컴위드 (홈페이지·미사용 이메일 백업 서버)",
@@ -210,7 +210,7 @@
   },
   {
     "id": "INC-2026-1217-NIMBLEBITES-SUPERB",
-    "file": "INC-2026-1217-NIMBLEBITES-SUPERB_KR.md",
+    "file": "Korea/INC-2026-1217-NIMBLEBITES-SUPERB_KR.md",
     "pub": "12.17",
     "occurred": "12.12~12.16",
     "name": "님블바이츠 (슈퍼비)",
@@ -229,7 +229,7 @@
   },
   {
     "id": "INC-2026-1217-FANBOX",
-    "file": "INC-2026-1217-FANBOX_KR.md",
+    "file": "Korea/INC-2026-1217-FANBOX_KR.md",
     "pub": "12.17",
     "occurred": "12.3",
     "name": "팬박스",
@@ -248,7 +248,7 @@
   },
   {
     "id": "INC-2026-1217-FASTVIEW-VIEWUS",
-    "file": "INC-2026-1217-FASTVIEW-VIEWUS_KR.md",
+    "file": "Korea/INC-2026-1217-FASTVIEW-VIEWUS_KR.md",
     "pub": "12.17",
     "occurred": "12.8",
     "name": "패스트뷰 (콘텐츠 유통 플랫폼 뷰어스)",
@@ -267,7 +267,7 @@
   },
   {
     "id": "INC-2026-1217-MATHPRESSO-QANDA",
-    "file": "INC-2026-1217-MATHPRESSO-QANDA_KR.md",
+    "file": "Korea/INC-2026-1217-MATHPRESSO-QANDA_KR.md",
     "pub": "12.17",
     "occurred": "12.5~12.14",
     "name": "매스프레소 (AI 학습 앱 콴다)",
@@ -286,7 +286,7 @@
   },
   {
     "id": "INC-2026-1217-TMONEY-MOBILITY",
-    "file": "INC-2026-1217-TMONEY-MOBILITY_KR.md",
+    "file": "Korea/INC-2026-1217-TMONEY-MOBILITY_KR.md",
     "pub": "12.17",
     "occurred": "12.14 인지",
     "name": "티머니모빌리티 (PG 관리자웹)",
@@ -305,7 +305,7 @@
   },
   {
     "id": "INC-2026-1217-SC-FIRST-BANK",
-    "file": "INC-2026-1217-SC-FIRST-BANK_KR.md",
+    "file": "Korea/INC-2026-1217-SC-FIRST-BANK_KR.md",
     "pub": "12.17",
     "occurred": "12.13",
     "name": "SC제일은행 (인터넷뱅킹 부가서비스)",
@@ -324,7 +324,7 @@
   },
   {
     "id": "INC-2026-1217-WOORI-BANK",
-    "file": "INC-2026-1217-WOORI-BANK_KR.md",
+    "file": "Korea/INC-2026-1217-WOORI-BANK_KR.md",
     "pub": "12.17",
     "occurred": "미공개",
     "name": "우리은행 (제휴서비스 신청 시스템)",
@@ -343,7 +343,7 @@
   },
   {
     "id": "INC-2026-1217-KYOBO-SCHOLAR",
-    "file": "INC-2026-1217-KYOBO-SCHOLAR_KR.md",
+    "file": "Korea/INC-2026-1217-KYOBO-SCHOLAR_KR.md",
     "pub": "12.17",
     "occurred": "12.9 이상 징후 발견",
     "name": "교보문고 (학술논문 서비스 학회 홈페이지 위탁, 한국고고학회 등)",
@@ -362,7 +362,7 @@
   },
   {
     "id": "INC-2026-1216-XINICS-CMS",
-    "file": "INC-2026-1216-XINICS-CMS_KR.md",
+    "file": "Korea/INC-2026-1216-XINICS-CMS_KR.md",
     "pub": "12.16",
     "occurred": "11.16~12.2",
     "name": "자이닉스 (콘텐츠관리시스템, 장로회신학대 e강의실)",
@@ -381,7 +381,7 @@
   },
   {
     "id": "INC-2026-1216-GETSMART",
-    "file": "INC-2026-1216-GETSMART_KR.md",
+    "file": "Korea/INC-2026-1216-GETSMART_KR.md",
     "pub": "12.16",
     "occurred": "12.13",
     "name": "겟스마트 (기업 교육 플랫폼 관리자 사이트)",
@@ -400,7 +400,7 @@
   },
   {
     "id": "INC-2026-1216-SMILEGATE",
-    "file": "INC-2026-1216-SMILEGATE_KR.md",
+    "file": "Korea/INC-2026-1216-SMILEGATE_KR.md",
     "pub": "12.16",
     "occurred": "12.13",
     "name": "스마일게이트",
@@ -419,7 +419,7 @@
   },
   {
     "id": "INC-2026-1215-SNOWPEAK-KOREA",
-    "file": "INC-2026-1215-SNOWPEAK-KOREA_KR.md",
+    "file": "Korea/INC-2026-1215-SNOWPEAK-KOREA_KR.md",
     "pub": "12.15",
     "occurred": "10.29",
     "name": "스노우피크코리아 (일본 본사 멤버십 시스템 GMP)",
@@ -438,7 +438,7 @@
   },
   {
     "id": "INC-2026-1215-ARTBOX-POOM",
-    "file": "INC-2026-1215-ARTBOX-POOM_KR.md",
+    "file": "Korea/INC-2026-1215-ARTBOX-POOM_KR.md",
     "pub": "12.15",
     "occurred": "12.9",
     "name": "아트박스 (온라인몰 품)",
@@ -457,7 +457,7 @@
   },
   {
     "id": "INC-2026-1215-NH-MALL",
-    "file": "INC-2026-1215-NH-MALL_KR.md",
+    "file": "Korea/INC-2026-1215-NH-MALL_KR.md",
     "pub": "12.15",
     "occurred": "12.10",
     "name": "농협몰 (NH싱씽몰)",
@@ -476,7 +476,7 @@
   },
   {
     "id": "INC-2026-1214-MOJ-KETA",
-    "file": "INC-2026-1214-MOJ-KETA_KR.md",
+    "file": "Korea/INC-2026-1214-MOJ-KETA_KR.md",
     "pub": "12.14",
     "occurred": "미공개",
     "name": "법무부 (전자여행허가 K-ETA)",
@@ -495,7 +495,7 @@
   },
   {
     "id": "INC-2026-1214-HEALIENCE",
-    "file": "INC-2026-1214-HEALIENCE_KR.md",
+    "file": "Korea/INC-2026-1214-HEALIENCE_KR.md",
     "pub": "12.14",
     "occurred": "12.11",
     "name": "힐리언스 선마을 (ERP 시스템)",
@@ -514,7 +514,7 @@
   },
   {
     "id": "INC-2026-1214-HANMI-PHARM",
-    "file": "INC-2026-1214-HANMI-PHARM_KR.md",
+    "file": "Korea/INC-2026-1214-HANMI-PHARM_KR.md",
     "pub": "12.14",
     "occurred": "12.10",
     "name": "한미약품그룹 (한미약품·한미사이언스·온라인팜)",
@@ -533,7 +533,7 @@
   },
   {
     "id": "INC-2026-1214-BON-GROUP",
-    "file": "INC-2026-1214-BON-GROUP_KR.md",
+    "file": "Korea/INC-2026-1214-BON-GROUP_KR.md",
     "pub": "12.14",
     "occurred": "12.12",
     "name": "본그룹 (본죽·본도시락)",
@@ -552,7 +552,7 @@
   },
   {
     "id": "INC-2026-1214-SHINBO-AFFILIATES",
-    "file": "INC-2026-1214-SHINBO-AFFILIATES_KR.md",
+    "file": "Korea/INC-2026-1214-SHINBO-AFFILIATES_KR.md",
     "pub": "12.14",
     "occurred": "12.8",
     "name": "신보·나우스넷·광안이앤씨 (특수관계사 3곳)",
@@ -571,7 +571,7 @@
   },
   {
     "id": "INC-2026-1213-AIMBLAB-MYFEED",
-    "file": "INC-2026-1213-AIMBLAB-MYFEED_KR.md",
+    "file": "Korea/INC-2026-1213-AIMBLAB-MYFEED_KR.md",
     "pub": "12.13",
     "occurred": "12.10",
     "name": "에임비랩 (사료관리 플랫폼 마이피드)",
@@ -590,7 +590,7 @@
   },
   {
     "id": "INC-2026-1213-PRESS-ARBITRATION",
-    "file": "INC-2026-1213-PRESS-ARBITRATION_KR.md",
+    "file": "Korea/INC-2026-1213-PRESS-ARBITRATION_KR.md",
     "pub": "12.13",
     "occurred": "12.10",
     "name": "언론중재위원회",
@@ -609,7 +609,7 @@
   },
   {
     "id": "INC-2026-1213-NICE-INFO",
-    "file": "INC-2026-1213-NICE-INFO_KR.md",
+    "file": "Korea/INC-2026-1213-NICE-INFO_KR.md",
     "pub": "12.13",
     "occurred": "12.9",
     "name": "나이스정보통신 (VAN사)",
@@ -628,7 +628,7 @@
   },
   {
     "id": "INC-2026-1212-WOONGJIN-THINKBIG",
-    "file": "INC-2026-1212-WOONGJIN-THINKBIG_KR.md",
+    "file": "Korea/INC-2026-1212-WOONGJIN-THINKBIG_KR.md",
     "pub": "12.12",
     "occurred": "12.3",
     "name": "웅진씽크빅 (스마트올)",
@@ -647,7 +647,7 @@
   },
   {
     "id": "INC-2026-1212-PULMUONE",
-    "file": "INC-2026-1212-PULMUONE_KR.md",
+    "file": "Korea/INC-2026-1212-PULMUONE_KR.md",
     "pub": "12.12",
     "occurred": "12.9",
     "name": "풀무원 (샵풀무원)",
@@ -666,7 +666,7 @@
   },
   {
     "id": "INC-2026-1212-IIAC-SECURITY",
-    "file": "INC-2026-1212-IIAC-SECURITY_KR.md",
+    "file": "Korea/INC-2026-1212-IIAC-SECURITY_KR.md",
     "pub": "12.12",
     "occurred": "12.10",
     "name": "인천국제공항보안 (더존비즈온 클라우드 ERP)",
@@ -685,7 +685,7 @@
   },
   {
     "id": "INC-2026-1212-AIR-PREMIA-MIXPANEL",
-    "file": "INC-2026-1212-AIR-PREMIA-MIXPANEL_KR.md",
+    "file": "Korea/INC-2026-1212-AIR-PREMIA-MIXPANEL_KR.md",
     "pub": "12.12",
     "occurred": "11.26",
     "name": "에어프레미아 (믹스패널)",
@@ -704,7 +704,7 @@
   },
   {
     "id": "INC-2026-1211-SAMSUNG-CLOUD",
-    "file": "INC-2026-1211-SAMSUNG-CLOUD_KR.md",
+    "file": "Korea/INC-2026-1211-SAMSUNG-CLOUD_KR.md",
     "pub": "12.11",
     "occurred": "미공개",
     "name": "삼성전자 (클라우드 업무 시스템)",
@@ -723,7 +723,7 @@
   },
   {
     "id": "INC-2026-1211-KSD",
-    "file": "INC-2026-1211-KSD_KR.md",
+    "file": "Korea/INC-2026-1211-KSD_KR.md",
     "pub": "12.11",
     "occurred": "12.8",
     "name": "한국예탁결제원",
@@ -742,7 +742,7 @@
   },
   {
     "id": "INC-2026-1211-KIA-SHOP",
-    "file": "INC-2026-1211-KIA-SHOP_KR.md",
+    "file": "Korea/INC-2026-1211-KIA-SHOP_KR.md",
     "pub": "12.11",
     "occurred": "12.4",
     "name": "기아 (기아샵)",
@@ -761,7 +761,7 @@
   },
   {
     "id": "INC-2026-1211-JEJU-CITYGAS",
-    "file": "INC-2026-1211-JEJU-CITYGAS_KR.md",
+    "file": "Korea/INC-2026-1211-JEJU-CITYGAS_KR.md",
     "pub": "12.11",
     "occurred": "12.10",
     "name": "제주도시가스 (정보시스템)",
@@ -780,7 +780,7 @@
   },
   {
     "id": "INC-2026-1211-INCROSS",
-    "file": "INC-2026-1211-INCROSS_KR.md",
+    "file": "Korea/INC-2026-1211-INCROSS_KR.md",
     "pub": "12.11",
     "occurred": "12.4",
     "name": "인크로스 (SKT 티딜 위탁)",
@@ -799,7 +799,7 @@
   },
   {
     "id": "INC-2026-1211-GLOBAL-FIN-SALES",
-    "file": "INC-2026-1211-GLOBAL-FIN-SALES_KR.md",
+    "file": "Korea/INC-2026-1211-GLOBAL-FIN-SALES_KR.md",
     "pub": "12.11",
     "occurred": "12.8",
     "name": "글로벌금융판매 (영업지원시스템 웹곰스)",
@@ -818,7 +818,7 @@
   },
   {
     "id": "INC-2026-1211-GANGNAM-UNNI",
-    "file": "INC-2026-1211-GANGNAM-UNNI_KR.md",
+    "file": "Korea/INC-2026-1211-GANGNAM-UNNI_KR.md",
     "pub": "12.11",
     "occurred": "7월",
     "name": "강남언니 (추가 유출)",
@@ -837,7 +837,7 @@
   },
   {
     "id": "INC-2026-1211-FENRIS-EVE-ONLINE",
-    "file": "INC-2026-1211-FENRIS-EVE-ONLINE_KR.md",
+    "file": "global/INC-2026-1211-FENRIS-EVE-ONLINE_KR.md",
     "pub": "12.11",
     "occurred": "12.5",
     "name": "Fenris Creations (EVE Online, 아이슬란드)",
@@ -860,7 +860,7 @@
   },
   {
     "id": "INC-2026-1211-EFIN-P2P-40",
-    "file": "INC-2026-1211-EFIN-P2P-40_KR.md",
+    "file": "Korea/INC-2026-1211-EFIN-P2P-40_KR.md",
     "pub": "12.11",
     "occurred": "10.25~11.25",
     "name": "전자금융업자·온투업자 40곳",
@@ -879,7 +879,7 @@
   },
   {
     "id": "INC-2026-1211-BGF-CU-CS",
-    "file": "INC-2026-1211-BGF-CU-CS_KR.md",
+    "file": "Korea/INC-2026-1211-BGF-CU-CS_KR.md",
     "pub": "12.11",
     "occurred": "12.2께",
     "name": "BGF리테일 (CU 상담 시스템)",
@@ -898,7 +898,7 @@
   },
   {
     "id": "INC-2026-1210-VOYAGERX-OWNGLYPH",
-    "file": "INC-2026-1210-VOYAGERX-OWNGLYPH_KR.md",
+    "file": "Korea/INC-2026-1210-VOYAGERX-OWNGLYPH_KR.md",
     "pub": "12.10",
     "occurred": "미공개",
     "name": "보이저엑스 (손글씨 글꼴 서비스 온글잎)",
@@ -917,7 +917,7 @@
   },
   {
     "id": "INC-2026-1210-SOONGSIL-UNIV",
-    "file": "INC-2026-1210-SOONGSIL-UNIV_KR.md",
+    "file": "Korea/INC-2026-1210-SOONGSIL-UNIV_KR.md",
     "pub": "12.10",
     "occurred": "12.5",
     "name": "숭실대학교",
@@ -936,7 +936,7 @@
   },
   {
     "id": "INC-2026-1210-SCOURT-PORTAL",
-    "file": "INC-2026-1210-SCOURT-PORTAL_KR.md",
+    "file": "Korea/INC-2026-1210-SCOURT-PORTAL_KR.md",
     "pub": "12.10",
     "occurred": "12.7",
     "name": "법원행정처 (사법정보공개포털 판례 검색)",
@@ -955,7 +955,7 @@
   },
   {
     "id": "INC-2026-1210-SAMSUNG-FIRE-VDI",
-    "file": "INC-2026-1210-SAMSUNG-FIRE-VDI_KR.md",
+    "file": "Korea/INC-2026-1210-SAMSUNG-FIRE-VDI_KR.md",
     "pub": "12.10",
     "occurred": "미공개",
     "name": "삼성화재 (임직원 VDI)",
@@ -974,7 +974,7 @@
   },
   {
     "id": "INC-2026-1210-QESG",
-    "file": "INC-2026-1210-QESG_KR.md",
+    "file": "Korea/INC-2026-1210-QESG_KR.md",
     "pub": "12.10",
     "occurred": "12.7",
     "name": "퀀티파이드이에스지 (ESG 보고서 작성 서비스)",
@@ -993,7 +993,7 @@
   },
   {
     "id": "INC-2026-1210-LOTTE-ON",
-    "file": "INC-2026-1210-LOTTE-ON_KR.md",
+    "file": "Korea/INC-2026-1210-LOTTE-ON_KR.md",
     "pub": "12.10",
     "occurred": "12.5",
     "name": "롯데온",
@@ -1012,7 +1012,7 @@
   },
   {
     "id": "INC-2026-1210-ISU-SYSTEM-RECRUIT",
-    "file": "INC-2026-1210-ISU-SYSTEM-RECRUIT_KR.md",
+    "file": "Korea/INC-2026-1210-ISU-SYSTEM-RECRUIT_KR.md",
     "pub": "12.10",
     "occurred": "11.27",
     "name": "이수시스템 (채용 지원 솔루션)",
@@ -1031,7 +1031,7 @@
   },
   {
     "id": "INC-2026-1210-ICECREAM-MEDIA",
-    "file": "INC-2026-1210-ICECREAM-MEDIA_KR.md",
+    "file": "Korea/INC-2026-1210-ICECREAM-MEDIA_KR.md",
     "pub": "12.10",
     "occurred": "2025.6",
     "name": "아이스크림미디어 (교육 플랫폼 아이스크림S)",
@@ -1050,7 +1050,7 @@
   },
   {
     "id": "INC-2026-1210-CYGAMES",
-    "file": "INC-2026-1210-CYGAMES_KR.md",
+    "file": "global/INC-2026-1210-CYGAMES_KR.md",
     "pub": "12.10",
     "occurred": "12.7",
     "name": "Cygames (우마무스메 등 5종, 일본)",
@@ -1072,7 +1072,7 @@
   },
   {
     "id": "INC-2026-1210-COWAY",
-    "file": "INC-2026-1210-COWAY_KR.md",
+    "file": "Korea/INC-2026-1210-COWAY_KR.md",
     "pub": "12.10",
     "occurred": "12.8",
     "name": "코웨이",
@@ -1091,7 +1091,7 @@
   },
   {
     "id": "INC-2026-1210-SEOULTECH",
-    "file": "INC-2026-1210-SEOULTECH_KR.md",
+    "file": "Korea/INC-2026-1210-SEOULTECH_KR.md",
     "pub": "12.10",
     "occurred": "12.4",
     "name": "서울과학기술대학교 (교직원용 통합정보시스템)",
@@ -1110,7 +1110,7 @@
   },
   {
     "id": "INC-2026-1209-WOONGJIN-PREEDLIFE",
-    "file": "INC-2026-1209-WOONGJIN-PREEDLIFE_KR.md",
+    "file": "Korea/INC-2026-1209-WOONGJIN-PREEDLIFE_KR.md",
     "pub": "12.09",
     "occurred": "미공개",
     "name": "웅진프리드라이프 (정보시스템)",
@@ -1129,7 +1129,7 @@
   },
   {
     "id": "INC-2026-1209-SOOP",
-    "file": "INC-2026-1209-SOOP_KR.md",
+    "file": "Korea/INC-2026-1209-SOOP_KR.md",
     "pub": "12.09",
     "occurred": "12.6",
     "name": "SOOP(숲토어)",
@@ -1148,7 +1148,7 @@
   },
   {
     "id": "INC-2026-1209-SEOUL-HEALTH-SUPPORT",
-    "file": "INC-2026-1209-SEOUL-HEALTH-SUPPORT_KR.md",
+    "file": "Korea/INC-2026-1209-SEOUL-HEALTH-SUPPORT_KR.md",
     "pub": "12.09",
     "occurred": "12.2",
     "name": "서울시 통합건강증진사업지원단 (홈페이지)",
@@ -1167,7 +1167,7 @@
   },
   {
     "id": "INC-2026-1209-LYNK-POS",
-    "file": "INC-2026-1209-LYNK-POS_KR.md",
+    "file": "Korea/INC-2026-1209-LYNK-POS_KR.md",
     "pub": "12.09",
     "occurred": "12.5",
     "name": "링크 (LYNK POS 솔루션)",
@@ -1186,7 +1186,7 @@
   },
   {
     "id": "INC-2026-1209-KDU-UNIV",
-    "file": "INC-2026-1209-KDU-UNIV_KR.md",
+    "file": "Korea/INC-2026-1209-KDU-UNIV_KR.md",
     "pub": "12.09",
     "occurred": "11.22",
     "name": "극동대학교 (학생역량강화시스템)",
@@ -1205,7 +1205,7 @@
   },
   {
     "id": "INC-2026-1209-EMRO-CLOUD",
-    "file": "INC-2026-1209-EMRO-CLOUD_KR.md",
+    "file": "Korea/INC-2026-1209-EMRO-CLOUD_KR.md",
     "pub": "12.09",
     "occurred": "미공개",
     "name": "엠로 (엠로클라우드 운영 포털)",
@@ -1224,7 +1224,7 @@
   },
   {
     "id": "INC-2026-1208-TOOMICS-SRC",
-    "file": "INC-2026-1208-TOOMICS-SRC_KR.md",
+    "file": "Korea/INC-2026-1208-TOOMICS-SRC_KR.md",
     "pub": "12.08",
     "occurred": "3.23",
     "name": "투믹스 (내부 업무용 서비스)",
@@ -1243,7 +1243,7 @@
   },
   {
     "id": "INC-2026-1208-NHN-PAYCO",
-    "file": "INC-2026-1208-NHN-PAYCO_KR.md",
+    "file": "Korea/INC-2026-1208-NHN-PAYCO_KR.md",
     "pub": "12.08",
     "occurred": "12.5",
     "name": "NHN페이코 (NHN클라우드)",
@@ -1262,7 +1262,7 @@
   },
   {
     "id": "INC-2026-1208-MEATBOX",
-    "file": "INC-2026-1208-MEATBOX_KR.md",
+    "file": "Korea/INC-2026-1208-MEATBOX_KR.md",
     "pub": "12.08",
     "occurred": "12.4",
     "name": "미트박스글로벌 (미트박스)",
@@ -1281,7 +1281,7 @@
   },
   {
     "id": "INC-2026-1208-JUMPOLINE",
-    "file": "INC-2026-1208-JUMPOLINE_KR.md",
+    "file": "Korea/INC-2026-1208-JUMPOLINE_KR.md",
     "pub": "12.08",
     "occurred": "미공개",
     "name": "점포라인 (상가·점포 매매 플랫폼)",
@@ -1300,7 +1300,7 @@
   },
   {
     "id": "INC-2026-1208-HYUNDAI-CARD",
-    "file": "INC-2026-1208-HYUNDAI-CARD_KR.md",
+    "file": "Korea/INC-2026-1208-HYUNDAI-CARD_KR.md",
     "pub": "12.08",
     "occurred": "12.6",
     "name": "현대카드",
@@ -1319,7 +1319,7 @@
   },
   {
     "id": "INC-2026-1208-HOSPITALS-136",
-    "file": "INC-2026-1208-HOSPITALS-136_KR.md",
+    "file": "Korea/INC-2026-1208-HOSPITALS-136_KR.md",
     "pub": "12.08",
     "occurred": "미공개",
     "name": "의료기관 136곳",
@@ -1338,7 +1338,7 @@
   },
   {
     "id": "INC-2026-1207-LF-MALL",
-    "file": "INC-2026-1207-LF-MALL_KR.md",
+    "file": "Korea/INC-2026-1207-LF-MALL_KR.md",
     "pub": "12.07",
     "occurred": "12.4",
     "name": "LF (LF몰)",
@@ -1357,7 +1357,7 @@
   },
   {
     "id": "INC-2026-1207-LEGOLAND-KOREA",
-    "file": "INC-2026-1207-LEGOLAND-KOREA_KR.md",
+    "file": "Korea/INC-2026-1207-LEGOLAND-KOREA_KR.md",
     "pub": "12.07",
     "occurred": "11.22",
     "name": "레고랜드 코리아 리조트",
@@ -1376,7 +1376,7 @@
   },
   {
     "id": "INC-2026-1207-KSA-ACADEMIC",
-    "file": "INC-2026-1207-KSA-ACADEMIC_KR.md",
+    "file": "Korea/INC-2026-1207-KSA-ACADEMIC_KR.md",
     "pub": "12.07",
     "occurred": "미공개",
     "name": "한국과학영재학교 (학사 시스템·교내 메신저)",
@@ -1395,7 +1395,7 @@
   },
   {
     "id": "INC-2026-1207-HAEVICHI",
-    "file": "INC-2026-1207-HAEVICHI_KR.md",
+    "file": "Korea/INC-2026-1207-HAEVICHI_KR.md",
     "pub": "12.07",
     "occurred": "12.1",
     "name": "해비치호텔앤드리조트 (업무 시스템)",
@@ -1414,7 +1414,7 @@
   },
   {
     "id": "INC-2026-1207-HAENGBOK-ICT",
-    "file": "INC-2026-1207-HAENGBOK-ICT_KR.md",
+    "file": "Korea/INC-2026-1207-HAENGBOK-ICT_KR.md",
     "pub": "12.07",
     "occurred": "12.4",
     "name": "행복ICT (세종로컬푸드 위탁)",
@@ -1433,7 +1433,7 @@
   },
   {
     "id": "INC-2026-1207-DAEWOONG",
-    "file": "INC-2026-1207-DAEWOONG_KR.md",
+    "file": "Korea/INC-2026-1207-DAEWOONG_KR.md",
     "pub": "12.07",
     "occurred": "11.30",
     "name": "대웅그룹",
@@ -1452,7 +1452,7 @@
   },
   {
     "id": "INC-2026-1207-BUSAN-BISCO-PARKING",
-    "file": "INC-2026-1207-BUSAN-BISCO-PARKING_KR.md",
+    "file": "Korea/INC-2026-1207-BUSAN-BISCO-PARKING_KR.md",
     "pub": "12.07",
     "occurred": "미공개",
     "name": "부산시설공단 (공영주차장 구형 주차정보시스템)",
@@ -1471,7 +1471,7 @@
   },
   {
     "id": "INC-2026-1206-PROSECUTION-SERVICE",
-    "file": "INC-2026-1206-PROSECUTION-SERVICE_KR.md",
+    "file": "Korea/INC-2026-1206-PROSECUTION-SERVICE_KR.md",
     "pub": "12.06",
     "occurred": "12.4",
     "name": "공소청 (직원 복지 사이트)",
@@ -1490,7 +1490,7 @@
   },
   {
     "id": "INC-2026-1206-LG-ENERGY-SOLUTION",
-    "file": "INC-2026-1206-LG-ENERGY-SOLUTION_KR.md",
+    "file": "Korea/INC-2026-1206-LG-ENERGY-SOLUTION_KR.md",
     "pub": "12.06",
     "occurred": "12.6",
     "name": "LG에너지솔루션",
@@ -1509,7 +1509,7 @@
   },
   {
     "id": "INC-2026-1205-KCC-SMARTPARTNER",
-    "file": "INC-2026-1205-KCC-SMARTPARTNER_KR.md",
+    "file": "Korea/INC-2026-1205-KCC-SMARTPARTNER_KR.md",
     "pub": "12.05",
     "occurred": "미공개",
     "name": "KCC (거래처 주문 시스템 스마트파트너)",
@@ -1528,7 +1528,7 @@
   },
   {
     "id": "INC-2026-1205-HWASUN-CNUH",
-    "file": "INC-2026-1205-HWASUN-CNUH_KR.md",
+    "file": "Korea/INC-2026-1205-HWASUN-CNUH_KR.md",
     "pub": "12.05",
     "occurred": "12.2",
     "name": "화순전남대학교병원 (내부 전산망)",
@@ -1547,7 +1547,7 @@
   },
   {
     "id": "INC-2026-1205-FREETELECOM",
-    "file": "INC-2026-1205-FREETELECOM_KR.md",
+    "file": "Korea/INC-2026-1205-FREETELECOM_KR.md",
     "pub": "12.05",
     "occurred": "11.30",
     "name": "프리텔레콤 (알뜰폰 프리티)",
@@ -1566,7 +1566,7 @@
   },
   {
     "id": "INC-2026-1205-DANAL-AURORA",
-    "file": "INC-2026-1205-DANAL-AURORA_KR.md",
+    "file": "Korea/INC-2026-1205-DANAL-AURORA_KR.md",
     "pub": "12.05",
     "occurred": "11.29",
     "name": "다날엔터테인먼트 (음원 유통 플랫폼 오로라)",
@@ -1585,7 +1585,7 @@
   },
   {
     "id": "INC-2026-1205-11ST",
-    "file": "INC-2026-1205-11ST_KR.md",
+    "file": "Korea/INC-2026-1205-11ST_KR.md",
     "pub": "12.05",
     "occurred": "12.3",
     "name": "11번가",
@@ -1604,7 +1604,7 @@
   },
   {
     "id": "INC-2026-1204-TROST",
-    "file": "INC-2026-1204-TROST_KR.md",
+    "file": "Korea/INC-2026-1204-TROST_KR.md",
     "pub": "12.04",
     "occurred": "11.26",
     "name": "다인 (심리상담 플랫폼 트로스트)",
@@ -1623,7 +1623,7 @@
   },
   {
     "id": "INC-2026-1204-TOOMICS-OUTAGE",
-    "file": "INC-2026-1204-TOOMICS-OUTAGE_KR.md",
+    "file": "Korea/INC-2026-1204-TOOMICS-OUTAGE_KR.md",
     "pub": "12.04",
     "occurred": "12.3",
     "name": "투믹스 (웹툰 서비스)",
@@ -1642,7 +1642,7 @@
   },
   {
     "id": "INC-2026-1204-STAIRCRUSHER-CLUB",
-    "file": "INC-2026-1204-STAIRCRUSHER-CLUB_KR.md",
+    "file": "Korea/INC-2026-1204-STAIRCRUSHER-CLUB_KR.md",
     "pub": "12.04",
     "occurred": "11.24",
     "name": "계단뿌셔클럽 (이동약자 접근성 정보 앱)",
@@ -1661,7 +1661,7 @@
   },
   {
     "id": "INC-2026-1204-PYEONGGANG-VENDOR",
-    "file": "INC-2026-1204-PYEONGGANG-VENDOR_KR.md",
+    "file": "Korea/INC-2026-1204-PYEONGGANG-VENDOR_KR.md",
     "pub": "12.04",
     "occurred": "10.4",
     "name": "평강제일교회 (교적·헌금 시스템 위탁업체)",
@@ -1680,7 +1680,7 @@
   },
   {
     "id": "INC-2026-1204-OMNICONNECT",
-    "file": "INC-2026-1204-OMNICONNECT_KR.md",
+    "file": "Korea/INC-2026-1204-OMNICONNECT_KR.md",
     "pub": "12.04",
     "occurred": "12.1",
     "name": "옴니커넥트 (마인드게이즈 심리측정 플랫폼)",
@@ -1699,7 +1699,7 @@
   },
   {
     "id": "INC-2026-1204-NANO-TECH-COUNCIL",
-    "file": "INC-2026-1204-NANO-TECH-COUNCIL_KR.md",
+    "file": "Korea/INC-2026-1204-NANO-TECH-COUNCIL_KR.md",
     "pub": "12.04",
     "occurred": "12.2",
     "name": "나노기술연구협의회 (홈페이지)",
@@ -1718,7 +1718,7 @@
   },
   {
     "id": "INC-2026-1204-MONEYBOX-REMIT",
-    "file": "INC-2026-1204-MONEYBOX-REMIT_KR.md",
+    "file": "Korea/INC-2026-1204-MONEYBOX-REMIT_KR.md",
     "pub": "12.04",
     "occurred": "미공개",
     "name": "머니박스레밋 (소액해외송금)",
@@ -1737,7 +1737,7 @@
   },
   {
     "id": "INC-2026-1204-JEOLSE-ROBOT",
-    "file": "INC-2026-1204-JEOLSE-ROBOT_KR.md",
+    "file": "Korea/INC-2026-1204-JEOLSE-ROBOT_KR.md",
     "pub": "12.04",
     "occurred": "2025.12경",
     "name": "절세로봇 (세무관리 서비스 운영 서버)",
@@ -1756,7 +1756,7 @@
   },
   {
     "id": "INC-2026-1204-HYOSUNG-FMS",
-    "file": "INC-2026-1204-HYOSUNG-FMS_KR.md",
+    "file": "Korea/INC-2026-1204-HYOSUNG-FMS_KR.md",
     "pub": "12.04",
     "occurred": "11.28",
     "name": "효성에프엠에스 (자동이체·전자결제 시스템)",
@@ -1775,7 +1775,7 @@
   },
   {
     "id": "INC-2026-1204-GREATBOOKS",
-    "file": "INC-2026-1204-GREATBOOKS_KR.md",
+    "file": "Korea/INC-2026-1204-GREATBOOKS_KR.md",
     "pub": "12.04",
     "occurred": "12.3",
     "name": "그레이트북스",
@@ -1794,7 +1794,7 @@
   },
   {
     "id": "INC-2026-1204-BUSAN-DESIGN",
-    "file": "INC-2026-1204-BUSAN-DESIGN_KR.md",
+    "file": "Korea/INC-2026-1204-BUSAN-DESIGN_KR.md",
     "pub": "12.04",
     "occurred": "미공개",
     "name": "부산디자인진흥원 (아시아디자인플랫폼)",
@@ -1813,7 +1813,7 @@
   },
   {
     "id": "INC-2026-1203-SIMON-GLOBAL-INS",
-    "file": "INC-2026-1203-SIMON-GLOBAL-INS_KR.md",
+    "file": "Korea/INC-2026-1203-SIMON-GLOBAL-INS_KR.md",
     "pub": "12.03",
     "occurred": "미공개",
     "name": "사이먼글로벌보험중개 (단체상해보험 앱)",
@@ -1832,7 +1832,7 @@
   },
   {
     "id": "INC-2026-1203-SALTWARE",
-    "file": "INC-2026-1203-SALTWARE_KR.md",
+    "file": "Korea/INC-2026-1203-SALTWARE_KR.md",
     "pub": "12.03",
     "occurred": "12.2",
     "name": "솔트웨어 (핏클라우드)",
@@ -1851,7 +1851,7 @@
   },
   {
     "id": "INC-2026-1203-LEZHIN",
-    "file": "INC-2026-1203-LEZHIN_KR.md",
+    "file": "Korea/INC-2026-1203-LEZHIN_KR.md",
     "pub": "12.03",
     "occurred": "미상",
     "name": "레진코믹스",
@@ -1870,7 +1870,7 @@
   },
   {
     "id": "INC-2026-1203-KDB",
-    "file": "INC-2026-1203-KDB_KR.md",
+    "file": "Korea/INC-2026-1203-KDB_KR.md",
     "pub": "12.03",
     "occurred": "12.3",
     "name": "한국산업은행",
@@ -1889,7 +1889,7 @@
   },
   {
     "id": "INC-2026-1203-JOONGANG-CHUNGGWA",
-    "file": "INC-2026-1203-JOONGANG-CHUNGGWA_KR.md",
+    "file": "Korea/INC-2026-1203-JOONGANG-CHUNGGWA_KR.md",
     "pub": "12.03",
     "occurred": "미공개",
     "name": "중앙청과 (업무시스템·홈페이지 회원)",
@@ -1908,7 +1908,7 @@
   },
   {
     "id": "INC-2026-1203-GOLFZON-COUNTY",
-    "file": "INC-2026-1203-GOLFZON-COUNTY_KR.md",
+    "file": "Korea/INC-2026-1203-GOLFZON-COUNTY_KR.md",
     "pub": "12.03",
     "occurred": "12.1",
     "name": "골프존카운티 (골프장 예약 서버)",
@@ -1927,7 +1927,7 @@
   },
   {
     "id": "INC-2026-1203-CASHWALK",
-    "file": "INC-2026-1203-CASHWALK_KR.md",
+    "file": "Korea/INC-2026-1203-CASHWALK_KR.md",
     "pub": "12.03",
     "occurred": "11.1",
     "name": "캐시워크",
@@ -1946,7 +1946,7 @@
   },
   {
     "id": "INC-2026-1203-AVALON-EDU",
-    "file": "INC-2026-1203-AVALON-EDU_KR.md",
+    "file": "Korea/INC-2026-1203-AVALON-EDU_KR.md",
     "pub": "12.03",
     "occurred": "11.24",
     "name": "아발론교육 (홈페이지)",
@@ -1965,7 +1965,7 @@
   },
   {
     "id": "INC-2026-1203-AIRS-MEDICAL",
-    "file": "INC-2026-1203-AIRS-MEDICAL_KR.md",
+    "file": "Korea/INC-2026-1203-AIRS-MEDICAL_KR.md",
     "pub": "12.03",
     "occurred": "11.27~11.29",
     "name": "에어스메디컬",
@@ -1984,7 +1984,7 @@
   },
   {
     "id": "INC-2026-1202-TORDER",
-    "file": "INC-2026-1202-TORDER_KR.md",
+    "file": "Korea/INC-2026-1202-TORDER_KR.md",
     "pub": "12.02",
     "occurred": "11.29",
     "name": "티오더",
@@ -2003,7 +2003,7 @@
   },
   {
     "id": "INC-2026-1202-SPECTRA",
-    "file": "INC-2026-1202-SPECTRA_KR.md",
+    "file": "Korea/INC-2026-1202-SPECTRA_KR.md",
     "pub": "12.02",
     "occurred": "11.30",
     "name": "스펙트라 (기업용 상담 솔루션·구독 서비스)",
@@ -2022,7 +2022,7 @@
   },
   {
     "id": "INC-2026-1202-OPSNOW",
-    "file": "INC-2026-1202-OPSNOW_KR.md",
+    "file": "Korea/INC-2026-1202-OPSNOW_KR.md",
     "pub": "12.02",
     "occurred": "11.25",
     "name": "옵스나우 (클라우드 비용관리 플랫폼)",
@@ -2041,7 +2041,7 @@
   },
   {
     "id": "INC-2026-1202-KEIMYUNG-UNIV",
-    "file": "INC-2026-1202-KEIMYUNG-UNIV_KR.md",
+    "file": "Korea/INC-2026-1202-KEIMYUNG-UNIV_KR.md",
     "pub": "12.02",
     "occurred": "미공개",
     "name": "계명대학교 (학사모바일 서버)",
@@ -2060,7 +2060,7 @@
   },
   {
     "id": "INC-2026-1202-BARUNSON-LETTERB",
-    "file": "INC-2026-1202-BARUNSON-LETTERB_KR.md",
+    "file": "Korea/INC-2026-1202-BARUNSON-LETTERB_KR.md",
     "pub": "12.02",
     "occurred": "11.26",
     "name": "바른컴퍼니 (레터비콤마 모바일 청첩장)",
@@ -2079,7 +2079,7 @@
   },
   {
     "id": "INC-2026-1201-PUBLOG",
-    "file": "INC-2026-1201-PUBLOG_KR.md",
+    "file": "Korea/INC-2026-1201-PUBLOG_KR.md",
     "pub": "12.01",
     "occurred": "11.9",
     "name": "퍼블로그 (사진 인화·포토북 서비스)",
@@ -2098,7 +2098,7 @@
   },
   {
     "id": "INC-2026-1201-PAYSOFT",
-    "file": "INC-2026-1201-PAYSOFT_KR.md",
+    "file": "Korea/INC-2026-1201-PAYSOFT_KR.md",
     "pub": "12.01",
     "occurred": "11.28",
     "name": "페이소프트 (정기결제·후원관리 서비스)",
@@ -2117,7 +2117,7 @@
   },
   {
     "id": "INC-2026-1201-NH-INVEST-SEC",
-    "file": "INC-2026-1201-NH-INVEST-SEC_KR.md",
+    "file": "Korea/INC-2026-1201-NH-INVEST-SEC_KR.md",
     "pub": "12.01",
     "occurred": "11.28",
     "name": "NH투자증권",
@@ -2136,7 +2136,7 @@
   },
   {
     "id": "INC-2026-1201-NC-DINOS",
-    "file": "INC-2026-1201-NC-DINOS_KR.md",
+    "file": "Korea/INC-2026-1201-NC-DINOS_KR.md",
     "pub": "12.01",
     "occurred": "11.29",
     "name": "NC다이노스",
@@ -2155,7 +2155,7 @@
   },
   {
     "id": "INC-2026-1201-KAKAOVX-VXMALL",
-    "file": "INC-2026-1201-KAKAOVX-VXMALL_KR.md",
+    "file": "Korea/INC-2026-1201-KAKAOVX-VXMALL_KR.md",
     "pub": "12.01",
     "occurred": "미공개",
     "name": "카카오브이엑스 (브이엑스몰)",
@@ -2174,7 +2174,7 @@
   },
   {
     "id": "INC-2026-1201-HANWHA-LIFE",
-    "file": "INC-2026-1201-HANWHA-LIFE_KR.md",
+    "file": "Korea/INC-2026-1201-HANWHA-LIFE_KR.md",
     "pub": "12.01",
     "occurred": "11.30",
     "name": "한화생명 (다이렉트 홈페이지)",
@@ -2193,7 +2193,7 @@
   },
   {
     "id": "INC-2026-1201-AMANDA",
-    "file": "INC-2026-1201-AMANDA_KR.md",
+    "file": "Korea/INC-2026-1201-AMANDA_KR.md",
     "pub": "12.01",
     "occurred": "11.25",
     "name": "링크허브 (소개팅 앱 아만다)",
@@ -2212,7 +2212,7 @@
   },
   {
     "id": "INC-2026-1130-SANGSANGIN-PLUS-SB",
-    "file": "INC-2026-1130-SANGSANGIN-PLUS-SB_KR.md",
+    "file": "Korea/INC-2026-1130-SANGSANGIN-PLUS-SB_KR.md",
     "pub": "11.30",
     "occurred": "11.28",
     "name": "상상인플러스저축은행 (모바일 전자결재시스템)",
@@ -2231,7 +2231,7 @@
   },
   {
     "id": "INC-2026-1130-UPHONE",
-    "file": "INC-2026-1130-UPHONE_KR.md",
+    "file": "Korea/INC-2026-1130-UPHONE_KR.md",
     "pub": "11.30",
     "occurred": "11.20",
     "name": "민병철교육그룹 (전화·화상영어 민병철유폰)",
@@ -2250,7 +2250,7 @@
   },
   {
     "id": "INC-2026-1130-KT-SKYLIFE",
-    "file": "INC-2026-1130-KT-SKYLIFE_KR.md",
+    "file": "Korea/INC-2026-1130-KT-SKYLIFE_KR.md",
     "pub": "11.30",
     "occurred": "미공개",
     "name": "KT스카이라이프",
@@ -2269,7 +2269,7 @@
   },
   {
     "id": "INC-2026-1130-KOFIA",
-    "file": "INC-2026-1130-KOFIA_KR.md",
+    "file": "Korea/INC-2026-1130-KOFIA_KR.md",
     "pub": "11.30",
     "occurred": "11.27",
     "name": "금융투자협회 (회원사 업무관리시스템)",
@@ -2288,7 +2288,7 @@
   },
   {
     "id": "INC-2026-1130-JEJU-BANK",
-    "file": "INC-2026-1130-JEJU-BANK_KR.md",
+    "file": "Korea/INC-2026-1130-JEJU-BANK_KR.md",
     "pub": "11.30",
     "occurred": "11.28~11.29",
     "name": "제주은행",
@@ -2307,7 +2307,7 @@
   },
   {
     "id": "INC-2026-1130-FNGUIDE",
-    "file": "INC-2026-1130-FNGUIDE_KR.md",
+    "file": "Korea/INC-2026-1130-FNGUIDE_KR.md",
     "pub": "11.30",
     "occurred": "11.29",
     "name": "에프앤가이드 (WiseReport·QuantiWise 등 웹서비스)",
@@ -2326,7 +2326,7 @@
   },
   {
     "id": "INC-2026-1129-NANUM",
-    "file": "INC-2026-1129-NANUM_KR.md",
+    "file": "Korea/INC-2026-1129-NANUM_KR.md",
     "pub": "11.29",
     "occurred": "11.26",
     "name": "나눔과나눔",
@@ -2345,7 +2345,7 @@
   },
   {
     "id": "INC-2026-1129-BORAM-LEADERS",
-    "file": "INC-2026-1129-BORAM-LEADERS_KR.md",
+    "file": "Korea/INC-2026-1129-BORAM-LEADERS_KR.md",
     "pub": "11.29",
     "occurred": "11.26",
     "name": "보람상조리더스 (업무시스템)",
@@ -2364,7 +2364,7 @@
   },
   {
     "id": "INC-2026-1128-SUNCHANG-LIBRARY",
-    "file": "INC-2026-1128-SUNCHANG-LIBRARY_KR.md",
+    "file": "Korea/INC-2026-1128-SUNCHANG-LIBRARY_KR.md",
     "pub": "11.28",
     "occurred": "11.25",
     "name": "순창군 (군립도서관 도서관리시스템)",
@@ -2383,7 +2383,7 @@
   },
   {
     "id": "INC-2026-1128-PYEONGGANG-CHURCH",
-    "file": "INC-2026-1128-PYEONGGANG-CHURCH_KR.md",
+    "file": "Korea/INC-2026-1128-PYEONGGANG-CHURCH_KR.md",
     "pub": "11.28",
     "occurred": "11.11",
     "name": "평강제일교회 (교인 정보·말씀자료실 서버)",
@@ -2402,7 +2402,7 @@
   },
   {
     "id": "INC-2026-1128-NAONOW",
-    "file": "INC-2026-1128-NAONOW_KR.md",
+    "file": "Korea/INC-2026-1128-NAONOW_KR.md",
     "pub": "11.28",
     "occurred": "11.19",
     "name": "나오나우 (어린이 화상영어 운영시스템)",
@@ -2421,7 +2421,7 @@
   },
   {
     "id": "INC-2026-1128-MANGOPAY",
-    "file": "INC-2026-1128-MANGOPAY_KR.md",
+    "file": "Korea/INC-2026-1128-MANGOPAY_KR.md",
     "pub": "11.28",
     "occurred": "11.16",
     "name": "엠피솔루션스 (망고페이 결제청구 서비스)",
@@ -2440,7 +2440,7 @@
   },
   {
     "id": "INC-2026-1128-JAGEX",
-    "file": "INC-2026-1128-JAGEX_KR.md",
+    "file": "global/INC-2026-1128-JAGEX_KR.md",
     "pub": "11.28",
     "occurred": "11.28",
     "name": "Jagex (룬스케이프, 영국)",
@@ -2462,7 +2462,7 @@
   },
   {
     "id": "INC-2026-1128-E9PAY",
-    "file": "INC-2026-1128-E9PAY_KR.md",
+    "file": "Korea/INC-2026-1128-E9PAY_KR.md",
     "pub": "11.28",
     "occurred": "11.25",
     "name": "이나인페이 (소액해외송금·결제대행)",
@@ -2481,7 +2481,7 @@
   },
   {
     "id": "INC-2026-1128-DAVOS-HOSPITAL",
-    "file": "INC-2026-1128-DAVOS-HOSPITAL_KR.md",
+    "file": "Korea/INC-2026-1128-DAVOS-HOSPITAL_KR.md",
     "pub": "11.28",
     "occurred": "11.22",
     "name": "다보스병원 (홈페이지·임직원용 전산서버)",
@@ -2500,7 +2500,7 @@
   },
   {
     "id": "INC-2026-1127-SAMPRO-TV-2",
-    "file": "INC-2026-1127-SAMPRO-TV-2_KR.md",
+    "file": "Korea/INC-2026-1127-SAMPRO-TV-2_KR.md",
     "pub": "11.27",
     "occurred": "11.10",
     "name": "이브로드캐스팅 (삼프로TV 앱, 2차)",
@@ -2519,7 +2519,7 @@
   },
   {
     "id": "INC-2026-1127-NHN-WAPLAT",
-    "file": "INC-2026-1127-NHN-WAPLAT_KR.md",
+    "file": "Korea/INC-2026-1127-NHN-WAPLAT_KR.md",
     "pub": "11.27",
     "occurred": "11.24",
     "name": "NHN와플랫",
@@ -2538,7 +2538,7 @@
   },
   {
     "id": "INC-2026-1127-MINDA",
-    "file": "INC-2026-1127-MINDA_KR.md",
+    "file": "Korea/INC-2026-1127-MINDA_KR.md",
     "pub": "11.27",
     "occurred": "미공개",
     "name": "민다 (한인민박·투어 예약 플랫폼)",
@@ -2557,7 +2557,7 @@
   },
   {
     "id": "INC-2026-1127-KRX-KIND",
-    "file": "INC-2026-1127-KRX-KIND_KR.md",
+    "file": "Korea/INC-2026-1127-KRX-KIND_KR.md",
     "pub": "11.27",
     "occurred": "11.27",
     "name": "한국거래소 (KIND)",
@@ -2576,7 +2576,7 @@
   },
   {
     "id": "INC-2026-1127-KOREA-LIB-ASSOC",
-    "file": "INC-2026-1127-KOREA-LIB-ASSOC_KR.md",
+    "file": "Korea/INC-2026-1127-KOREA-LIB-ASSOC_KR.md",
     "pub": "11.27",
     "occurred": "미공개",
     "name": "한국도서관협회 (홈페이지 회원)",
@@ -2595,7 +2595,7 @@
   },
   {
     "id": "INC-2026-1127-JB-BANK",
-    "file": "INC-2026-1127-JB-BANK_KR.md",
+    "file": "Korea/INC-2026-1127-JB-BANK_KR.md",
     "pub": "11.27",
     "occurred": "11.24",
     "name": "전북은행",
@@ -2614,7 +2614,7 @@
   },
   {
     "id": "INC-2026-1127-GOODOC",
-    "file": "INC-2026-1127-GOODOC_KR.md",
+    "file": "Korea/INC-2026-1127-GOODOC_KR.md",
     "pub": "11.27",
     "occurred": "11.27",
     "name": "굿닥",
@@ -2633,7 +2633,7 @@
   },
   {
     "id": "INC-2026-1127-EPOST",
-    "file": "INC-2026-1127-EPOST_KR.md",
+    "file": "Korea/INC-2026-1127-EPOST_KR.md",
     "pub": "11.27",
     "occurred": "11.17",
     "name": "우정사업본부 (인터넷우체국)",
@@ -2652,7 +2652,7 @@
   },
   {
     "id": "INC-2026-1126-THEBACKEND",
-    "file": "INC-2026-1126-THEBACKEND_KR.md",
+    "file": "Korea/INC-2026-1126-THEBACKEND_KR.md",
     "pub": "11.26",
     "occurred": "11.26",
     "name": "뒤끝 (게임 서버 BaaS)",
@@ -2671,7 +2671,7 @@
   },
   {
     "id": "INC-2026-1126-SUHYUP-BANK",
-    "file": "INC-2026-1126-SUHYUP-BANK_KR.md",
+    "file": "Korea/INC-2026-1126-SUHYUP-BANK_KR.md",
     "pub": "11.26",
     "occurred": "11.25",
     "name": "Sh수협은행 (홈페이지 본인정보 조회 서비스)",
@@ -2690,7 +2690,7 @@
   },
   {
     "id": "INC-2026-1126-OLIVE-YOUNG",
-    "file": "INC-2026-1126-OLIVE-YOUNG_KR.md",
+    "file": "Korea/INC-2026-1126-OLIVE-YOUNG_KR.md",
     "pub": "11.26",
     "occurred": "11.23",
     "name": "CJ올리브영",
@@ -2709,7 +2709,7 @@
   },
   {
     "id": "INC-2026-1126-HOTELSTORY-2ND",
-    "file": "INC-2026-1126-HOTELSTORY-2ND_KR.md",
+    "file": "Korea/INC-2026-1126-HOTELSTORY-2ND_KR.md",
     "pub": "11.26",
     "occurred": "11.22",
     "name": "호텔스토리 (숙박 예약관리·부킹엔진)",
@@ -2728,7 +2728,7 @@
   },
   {
     "id": "INC-2026-1126-GOGOX",
-    "file": "INC-2026-1126-GOGOX_KR.md",
+    "file": "Korea/INC-2026-1126-GOGOX_KR.md",
     "pub": "11.26",
     "occurred": "미공개",
     "name": "고고밴코리아 (기업 물류 플랫폼 고고엑스)",
@@ -2747,7 +2747,7 @@
   },
   {
     "id": "INC-2026-1126-DONGA-UNIV-EBOOK",
-    "file": "INC-2026-1126-DONGA-UNIV-EBOOK_KR.md",
+    "file": "Korea/INC-2026-1126-DONGA-UNIV-EBOOK_KR.md",
     "pub": "11.26",
     "occurred": "미공개",
     "name": "동아대학교 (도서관 전자책 시스템)",
@@ -2766,7 +2766,7 @@
   },
   {
     "id": "INC-2026-1126-DANAWA",
-    "file": "INC-2026-1126-DANAWA_KR.md",
+    "file": "Korea/INC-2026-1126-DANAWA_KR.md",
     "pub": "11.26",
     "occurred": "11.25",
     "name": "커넥트웨이브 (다나와)",
@@ -2785,7 +2785,7 @@
   },
   {
     "id": "INC-2026-1126-CYBERSTEP-TOREBA",
-    "file": "INC-2026-1126-CYBERSTEP-TOREBA_KR.md",
+    "file": "global/INC-2026-1126-CYBERSTEP-TOREBA_KR.md",
     "pub": "11.26",
     "occurred": "11.8",
     "name": "사이버스텝 (토레바, 일본)",
@@ -2807,7 +2807,7 @@
   },
   {
     "id": "INC-2026-1126-ASYS-CIEN",
-    "file": "INC-2026-1126-ASYS-CIEN_KR.md",
+    "file": "global/INC-2026-1126-ASYS-CIEN_KR.md",
     "pub": "11.26",
     "occurred": "11.24",
     "name": "에이시스 (Ci-en, 일본)",
@@ -2829,7 +2829,7 @@
   },
   {
     "id": "INC-2026-1125-SPATIAL-INFO-AGENCY",
-    "file": "INC-2026-1125-SPATIAL-INFO-AGENCY_KR.md",
+    "file": "Korea/INC-2026-1125-SPATIAL-INFO-AGENCY_KR.md",
     "pub": "11.25",
     "occurred": "미공개",
     "name": "공간정보산업진흥원 (홈페이지 교육신청·컨설팅 접수)",
@@ -2848,7 +2848,7 @@
   },
   {
     "id": "INC-2026-1125-SOFTON-DARKEDEN",
-    "file": "INC-2026-1125-SOFTON-DARKEDEN_KR.md",
+    "file": "Korea/INC-2026-1125-SOFTON-DARKEDEN_KR.md",
     "pub": "11.25",
     "occurred": "11.21",
     "name": "소프톤엔터테인먼트 (다크에덴)",
@@ -2867,7 +2867,7 @@
   },
   {
     "id": "INC-2026-1125-PAMTEK",
-    "file": "INC-2026-1125-PAMTEK_KR.md",
+    "file": "Korea/INC-2026-1125-PAMTEK_KR.md",
     "pub": "11.25",
     "occurred": "11.23",
     "name": "팸텍 (업무시스템 서버)",
@@ -2886,7 +2886,7 @@
   },
   {
     "id": "INC-2026-1125-KPC-EDUTECH",
-    "file": "INC-2026-1125-KPC-EDUTECH_KR.md",
+    "file": "Korea/INC-2026-1125-KPC-EDUTECH_KR.md",
     "pub": "11.25",
     "occurred": "11.22",
     "name": "한국생산성본부 (에듀테크센터 온라인 교육사이트)",
@@ -2905,7 +2905,7 @@
   },
   {
     "id": "INC-2026-1125-DHL-KOREA-CIS",
-    "file": "INC-2026-1125-DHL-KOREA-CIS_KR.md",
+    "file": "Korea/INC-2026-1125-DHL-KOREA-CIS_KR.md",
     "pub": "11.25",
     "occurred": "11.6",
     "name": "DHL코리아 (본사 교육관리 시스템 CIS 포털)",
@@ -2924,7 +2924,7 @@
   },
   {
     "id": "INC-2026-1124-TOKENPOST",
-    "file": "INC-2026-1124-TOKENPOST_KR.md",
+    "file": "Korea/INC-2026-1124-TOKENPOST_KR.md",
     "pub": "11.24",
     "occurred": "11.21",
     "name": "토큰포스트 (가상자산 전문매체 홈페이지)",
@@ -2943,7 +2943,7 @@
   },
   {
     "id": "INC-2026-1124-SUNCHON-UNIV",
-    "file": "INC-2026-1124-SUNCHON-UNIV_KR.md",
+    "file": "Korea/INC-2026-1124-SUNCHON-UNIV_KR.md",
     "pub": "11.24",
     "occurred": "미공개",
     "name": "국립순천대학교 (구 향림통시스템)",
@@ -2962,7 +2962,7 @@
   },
   {
     "id": "INC-2026-1124-NHN-KCP",
-    "file": "INC-2026-1124-NHN-KCP_KR.md",
+    "file": "Korea/INC-2026-1124-NHN-KCP_KR.md",
     "pub": "11.24",
     "occurred": "11.17",
     "name": "NHN KCP",
@@ -2981,7 +2981,7 @@
   },
   {
     "id": "INC-2026-1124-KOREAINV-SAVINGS",
-    "file": "INC-2026-1124-KOREAINV-SAVINGS_KR.md",
+    "file": "Korea/INC-2026-1124-KOREAINV-SAVINGS_KR.md",
     "pub": "11.24",
     "occurred": "11.22",
     "name": "한국투자저축은행 (모바일 홈페이지)",
@@ -3000,7 +3000,7 @@
   },
   {
     "id": "INC-2026-1124-EMONEY-XONE",
-    "file": "INC-2026-1124-EMONEY-XONE_KR.md",
+    "file": "Korea/INC-2026-1124-EMONEY-XONE_KR.md",
     "pub": "11.24",
     "occurred": "미공개",
     "name": "이머니 (주식 정보 서비스 엑스원)",
@@ -3019,7 +3019,7 @@
   },
   {
     "id": "INC-2026-1123-KICC",
-    "file": "INC-2026-1123-KICC_KR.md",
+    "file": "Korea/INC-2026-1123-KICC_KR.md",
     "pub": "11.23",
     "occurred": "11.20",
     "name": "한국정보통신 (KICC)",
@@ -3038,7 +3038,7 @@
   },
   {
     "id": "INC-2026-1123-JEONGDOK-LIBRARY",
-    "file": "INC-2026-1123-JEONGDOK-LIBRARY_KR.md",
+    "file": "Korea/INC-2026-1123-JEONGDOK-LIBRARY_KR.md",
     "pub": "11.23",
     "occurred": "미공개",
     "name": "서울시교육청 정독도서관 (홈페이지 이용자 만족도 설문)",
@@ -3057,7 +3057,7 @@
   },
   {
     "id": "INC-2026-1123-HD-HYUNDAI-ROBOTICS",
-    "file": "INC-2026-1123-HD-HYUNDAI-ROBOTICS_KR.md",
+    "file": "Korea/INC-2026-1123-HD-HYUNDAI-ROBOTICS_KR.md",
     "pub": "11.23",
     "occurred": "11.19",
     "name": "HD현대로보틱스 (공식 홈페이지 회원)",
@@ -3076,7 +3076,7 @@
   },
   {
     "id": "INC-2026-1122-HANKAN",
-    "file": "INC-2026-1122-HANKAN_KR.md",
+    "file": "Korea/INC-2026-1122-HANKAN_KR.md",
     "pub": "11.22",
     "occurred": "11.20",
     "name": "한칸 (행사장비 렌탈 플랫폼)",
@@ -3095,7 +3095,7 @@
   },
   {
     "id": "INC-2026-1121-WINK-COMPANY",
-    "file": "INC-2026-1121-WINK-COMPANY_KR.md",
+    "file": "Korea/INC-2026-1121-WINK-COMPANY_KR.md",
     "pub": "11.21",
     "occurred": "6.20",
     "name": "윙크컴퍼니 (렌즈 앱 윙크·하파크리스틴 홈페이지)",
@@ -3114,7 +3114,7 @@
   },
   {
     "id": "INC-2026-1121-SAMSUNG-SECURITIES",
-    "file": "INC-2026-1121-SAMSUNG-SECURITIES_KR.md",
+    "file": "Korea/INC-2026-1121-SAMSUNG-SECURITIES_KR.md",
     "pub": "11.21",
     "occurred": "11.21",
     "name": "삼성증권",
@@ -3133,7 +3133,7 @@
   },
   {
     "id": "INC-2026-1121-KIS-INFO",
-    "file": "INC-2026-1121-KIS-INFO_KR.md",
+    "file": "Korea/INC-2026-1121-KIS-INFO_KR.md",
     "pub": "11.21",
     "occurred": "11.18",
     "name": "KIS정보통신",
@@ -3152,7 +3152,7 @@
   },
   {
     "id": "INC-2026-1120-WELCOME-PAYMENTS",
-    "file": "INC-2026-1120-WELCOME-PAYMENTS_KR.md",
+    "file": "Korea/INC-2026-1120-WELCOME-PAYMENTS_KR.md",
     "pub": "11.20",
     "occurred": "11.4",
     "name": "웰컴페이먼츠 (PG 가맹점 관리자 페이지)",
@@ -3171,7 +3171,7 @@
   },
   {
     "id": "INC-2026-1120-KURLY",
-    "file": "INC-2026-1120-KURLY_KR.md",
+    "file": "Korea/INC-2026-1120-KURLY_KR.md",
     "pub": "11.20",
     "occurred": "11.17",
     "name": "컬리 (업무 시스템, 컬리 큐레이터)",
@@ -3190,7 +3190,7 @@
   },
   {
     "id": "INC-2026-1120-KEPCO",
-    "file": "INC-2026-1120-KEPCO_KR.md",
+    "file": "Korea/INC-2026-1120-KEPCO_KR.md",
     "pub": "11.20",
     "occurred": "11.19",
     "name": "한국전력",
@@ -3209,7 +3209,7 @@
   },
   {
     "id": "INC-2026-1120-BLACKDIAMOND-KR",
-    "file": "INC-2026-1120-BLACKDIAMOND-KR_KR.md",
+    "file": "Korea/INC-2026-1120-BLACKDIAMOND-KR_KR.md",
     "pub": "11.20",
     "occurred": "미공개",
     "name": "블랙다이아몬드 코리아 (외주 주문·출고 ERP)",
@@ -3228,7 +3228,7 @@
   },
   {
     "id": "INC-2026-1120-AMC-INSURANCE",
-    "file": "INC-2026-1120-AMC-INSURANCE_KR.md",
+    "file": "Korea/INC-2026-1120-AMC-INSURANCE_KR.md",
     "pub": "11.20",
     "occurred": "11.5",
     "name": "에이엠씨손해보험중개 (보험금 청구 앱 AMC air)",
@@ -3247,7 +3247,7 @@
   },
   {
     "id": "INC-2026-1119-POSTECH",
-    "file": "INC-2026-1119-POSTECH_KR.md",
+    "file": "Korea/INC-2026-1119-POSTECH_KR.md",
     "pub": "11.19",
     "occurred": "11.13",
     "name": "포항공과대학교 (연구장비지원포털·IT서비스포털·대학통합포털)",
@@ -3266,7 +3266,7 @@
   },
   {
     "id": "INC-2026-1119-HANA-SAVINGS",
-    "file": "INC-2026-1119-HANA-SAVINGS_KR.md",
+    "file": "Korea/INC-2026-1119-HANA-SAVINGS_KR.md",
     "pub": "11.19",
     "occurred": "11.16",
     "name": "하나저축은행 (모바일 웹 고객확인 재이행 시스템)",
@@ -3285,7 +3285,7 @@
   },
   {
     "id": "INC-2026-1119-CARING",
-    "file": "INC-2026-1119-CARING_KR.md",
+    "file": "Korea/INC-2026-1119-CARING_KR.md",
     "pub": "11.19",
     "occurred": "8.11",
     "name": "케어링 (내부 데이터 조회 도구)",
@@ -3304,7 +3304,7 @@
   },
   {
     "id": "INC-2026-1118-SEMA",
-    "file": "INC-2026-1118-SEMA_KR.md",
+    "file": "Korea/INC-2026-1118-SEMA_KR.md",
     "pub": "11.18",
     "occurred": "11.8",
     "name": "과학기술인공제회",
@@ -3323,7 +3323,7 @@
   },
   {
     "id": "INC-2026-1118-PAICHAI-UNIV",
-    "file": "INC-2026-1118-PAICHAI-UNIV_KR.md",
+    "file": "Korea/INC-2026-1118-PAICHAI-UNIV_KR.md",
     "pub": "11.18",
     "occurred": "11.16",
     "name": "배재대학교 (LMS·학사·그룹웨어)",
@@ -3342,7 +3342,7 @@
   },
   {
     "id": "INC-2026-1118-KG-EDUONE",
-    "file": "INC-2026-1118-KG-EDUONE_KR.md",
+    "file": "Korea/INC-2026-1118-KG-EDUONE_KR.md",
     "pub": "11.18",
     "occurred": "미공개",
     "name": "KG에듀원 (저축은행 교육관리 사이트)",
@@ -3361,7 +3361,7 @@
   },
   {
     "id": "INC-2026-1118-JEONJU-UNIV",
-    "file": "INC-2026-1118-JEONJU-UNIV_KR.md",
+    "file": "Korea/INC-2026-1118-JEONJU-UNIV_KR.md",
     "pub": "11.18",
     "occurred": "11.16",
     "name": "전주대학교 (온라인 교양교육 서비스 AHA)",
@@ -3380,7 +3380,7 @@
   },
   {
     "id": "INC-2026-1118-JBE-SCHOOLBUS",
-    "file": "INC-2026-1118-JBE-SCHOOLBUS_KR.md",
+    "file": "Korea/INC-2026-1118-JBE-SCHOOLBUS_KR.md",
     "pub": "11.18",
     "occurred": "미공개",
     "name": "전북특별자치도교육청 (통학차량 관리시스템)",
@@ -3399,7 +3399,7 @@
   },
   {
     "id": "INC-2026-1118-CJ-LOGISTICS-ONE",
-    "file": "INC-2026-1118-CJ-LOGISTICS-ONE_KR.md",
+    "file": "Korea/INC-2026-1118-CJ-LOGISTICS-ONE_KR.md",
     "pub": "11.18",
     "occurred": "11.16",
     "name": "CJ대한통운 (오네 챗봇)",
@@ -3418,7 +3418,7 @@
   },
   {
     "id": "INC-2026-1117-YEUNGNAM-UNIV",
-    "file": "INC-2026-1117-YEUNGNAM-UNIV_KR.md",
+    "file": "Korea/INC-2026-1117-YEUNGNAM-UNIV_KR.md",
     "pub": "11.17",
     "occurred": "11.16",
     "name": "영남대학교 (도서관 ebook·취업 홈페이지)",
@@ -3437,7 +3437,7 @@
   },
   {
     "id": "INC-2026-1117-METAM",
-    "file": "INC-2026-1117-METAM_KR.md",
+    "file": "Korea/INC-2026-1117-METAM_KR.md",
     "pub": "11.17",
     "occurred": "11.12",
     "name": "메타엠 (상담 위탁사)",
@@ -3456,7 +3456,7 @@
   },
   {
     "id": "INC-2026-1117-DAOU-OFFICE",
-    "file": "INC-2026-1117-DAOU-OFFICE_KR.md",
+    "file": "Korea/INC-2026-1117-DAOU-OFFICE_KR.md",
     "pub": "11.17",
     "occurred": "11.15~11.16",
     "name": "다우기술 (다우오피스)",
@@ -3475,7 +3475,7 @@
   },
   {
     "id": "INC-2026-1116-YEBYEOL-INS",
-    "file": "INC-2026-1116-YEBYEOL-INS_KR.md",
+    "file": "Korea/INC-2026-1116-YEBYEOL-INS_KR.md",
     "pub": "11.16",
     "occurred": "10.25",
     "name": "예별손해보험 (엘케이보험중개 단체보험 청구 시스템)",
@@ -3494,7 +3494,7 @@
   },
   {
     "id": "INC-2026-1116-UPSTAIRS",
-    "file": "INC-2026-1116-UPSTAIRS_KR.md",
+    "file": "Korea/INC-2026-1116-UPSTAIRS_KR.md",
     "pub": "11.16",
     "occurred": "11.14",
     "name": "업스테어스 (중고폰 매입·재고관리 시스템)",
@@ -3513,7 +3513,7 @@
   },
   {
     "id": "INC-2026-1116-UOS-HOMEPAGE",
-    "file": "INC-2026-1116-UOS-HOMEPAGE_KR.md",
+    "file": "Korea/INC-2026-1116-UOS-HOMEPAGE_KR.md",
     "pub": "11.16",
     "occurred": "10.18",
     "name": "서울시립대학교 (홈페이지)",
@@ -3532,7 +3532,7 @@
   },
   {
     "id": "INC-2026-1116-MOIS-WORKMAIL",
-    "file": "INC-2026-1116-MOIS-WORKMAIL_KR.md",
+    "file": "Korea/INC-2026-1116-MOIS-WORKMAIL_KR.md",
     "pub": "11.16",
     "occurred": "미공개",
     "name": "행정안전부 (행정기관 업무용 이메일 시스템)",
@@ -3551,7 +3551,7 @@
   },
   {
     "id": "INC-2026-1116-HANSUNG-UNIV",
-    "file": "INC-2026-1116-HANSUNG-UNIV_KR.md",
+    "file": "Korea/INC-2026-1116-HANSUNG-UNIV_KR.md",
     "pub": "11.16",
     "occurred": "11.16",
     "name": "한성대학교 (종합정보시스템·웹메일)",
@@ -3570,7 +3570,7 @@
   },
   {
     "id": "INC-2026-1116-ENTERIN",
-    "file": "INC-2026-1116-ENTERIN_KR.md",
+    "file": "Korea/INC-2026-1116-ENTERIN_KR.md",
     "pub": "11.16",
     "occurred": "미공개",
     "name": "엔터인 (데모 웹사이트)",
@@ -3589,7 +3589,7 @@
   },
   {
     "id": "INC-2026-1116-DONGSEOUL-UNIV",
-    "file": "INC-2026-1116-DONGSEOUL-UNIV_KR.md",
+    "file": "Korea/INC-2026-1116-DONGSEOUL-UNIV_KR.md",
     "pub": "11.16",
     "occurred": "11.14",
     "name": "동서울대학교 (대학 포털서비스)",
@@ -3608,7 +3608,7 @@
   },
   {
     "id": "INC-2026-1115-PETERPAN",
-    "file": "INC-2026-1115-PETERPAN_KR.md",
+    "file": "Korea/INC-2026-1115-PETERPAN_KR.md",
     "pub": "11.15",
     "occurred": "11.11",
     "name": "두꺼비세상 (부동산 직거래 플랫폼 피터팬의 좋은방 구하기)",
@@ -3627,7 +3627,7 @@
   },
   {
     "id": "INC-2026-1115-MODOOJOBS",
-    "file": "INC-2026-1115-MODOOJOBS_KR.md",
+    "file": "Korea/INC-2026-1115-MODOOJOBS_KR.md",
     "pub": "11.15",
     "occurred": "미공개",
     "name": "모두의잡스 (홈페이지)",
@@ -3646,7 +3646,7 @@
   },
   {
     "id": "INC-2026-1114-UNIV-RERP",
-    "file": "INC-2026-1114-UNIV-RERP_KR.md",
+    "file": "Korea/INC-2026-1114-UNIV-RERP_KR.md",
     "pub": "11.14",
     "occurred": "11.14",
     "name": "대학 28\\~30곳 (rERP)",
@@ -3665,7 +3665,7 @@
   },
   {
     "id": "INC-2026-1114-SERVEONE",
-    "file": "INC-2026-1114-SERVEONE_KR.md",
+    "file": "Korea/INC-2026-1114-SERVEONE_KR.md",
     "pub": "11.14",
     "occurred": "11.10",
     "name": "서브원 (경영지원 시스템)",
@@ -3684,7 +3684,7 @@
   },
   {
     "id": "INC-2026-1114-SAMSUNG-US-ADVENDOR",
-    "file": "INC-2026-1114-SAMSUNG-US-ADVENDOR_KR.md",
+    "file": "Korea/INC-2026-1114-SAMSUNG-US-ADVENDOR_KR.md",
     "pub": "11.14",
     "occurred": "미공개",
     "name": "삼성전자 (북미 광고 벤더)",
@@ -3703,7 +3703,7 @@
   },
   {
     "id": "INC-2026-1114-KOMSCO-CHAK",
-    "file": "INC-2026-1114-KOMSCO-CHAK_KR.md",
+    "file": "Korea/INC-2026-1114-KOMSCO-CHAK_KR.md",
     "pub": "11.14",
     "occurred": "11.13",
     "name": "한국조폐공사 (모바일 지역사랑상품권 '착')",
@@ -3722,7 +3722,7 @@
   },
   {
     "id": "INC-2026-1114-KIPA-IDEARO",
-    "file": "INC-2026-1114-KIPA-IDEARO_KR.md",
+    "file": "Korea/INC-2026-1114-KIPA-IDEARO_KR.md",
     "pub": "11.14",
     "occurred": "11.6",
     "name": "한국발명진흥회 (아이디어로 플랫폼)",
@@ -3741,7 +3741,7 @@
   },
   {
     "id": "INC-2026-1114-KBIZ-NORANUSAN",
-    "file": "INC-2026-1114-KBIZ-NORANUSAN_KR.md",
+    "file": "Korea/INC-2026-1114-KBIZ-NORANUSAN_KR.md",
     "pub": "11.14",
     "occurred": "11.10",
     "name": "중소기업중앙회 (노란우산)",
@@ -3760,7 +3760,7 @@
   },
   {
     "id": "INC-2026-1113-MAPLESTORY-UNIV",
-    "file": "INC-2026-1113-MAPLESTORY-UNIV_KR.md",
+    "file": "Korea/INC-2026-1113-MAPLESTORY-UNIV_KR.md",
     "pub": "11.13",
     "occurred": "11.12",
     "name": "넥스페이스 (메이플스토리 유니버스 오프체인 서버)",
@@ -3779,7 +3779,7 @@
   },
   {
     "id": "INC-2026-1113-LIVEANYWHERE",
-    "file": "INC-2026-1113-LIVEANYWHERE_KR.md",
+    "file": "Korea/INC-2026-1113-LIVEANYWHERE_KR.md",
     "pub": "11.13",
     "occurred": "11.11",
     "name": "리브애니웨어 (한달살기·단기임대 예약 플랫폼)",
@@ -3798,7 +3798,7 @@
   },
   {
     "id": "INC-2026-1113-KYUNGIL-UNIV",
-    "file": "INC-2026-1113-KYUNGIL-UNIV_KR.md",
+    "file": "Korea/INC-2026-1113-KYUNGIL-UNIV_KR.md",
     "pub": "11.13",
     "occurred": "11.12",
     "name": "경일대학교 (교직원 전자문서시스템)",
@@ -3817,7 +3817,7 @@
   },
   {
     "id": "INC-2026-1113-KB-CAPITAL",
-    "file": "INC-2026-1113-KB-CAPITAL_KR.md",
+    "file": "Korea/INC-2026-1113-KB-CAPITAL_KR.md",
     "pub": "11.13",
     "occurred": "11.10",
     "name": "KB캐피탈 (자동차 임대자산관리시스템)",
@@ -3836,7 +3836,7 @@
   },
   {
     "id": "INC-2026-1113-KAKAOWORK",
-    "file": "INC-2026-1113-KAKAOWORK_KR.md",
+    "file": "Korea/INC-2026-1113-KAKAOWORK_KR.md",
     "pub": "11.13",
     "occurred": "11.9",
     "name": "디케이테크인 (카카오워크)",
@@ -3855,7 +3855,7 @@
   },
   {
     "id": "INC-2026-1113-INJE-UNIV",
-    "file": "INC-2026-1113-INJE-UNIV_KR.md",
+    "file": "Korea/INC-2026-1113-INJE-UNIV_KR.md",
     "pub": "11.13",
     "occurred": "미공개",
     "name": "인제대학교 (수업 운영 사이트 서버)",
@@ -3874,7 +3874,7 @@
   },
   {
     "id": "INC-2026-1113-AMICUSLEX-LAWFORM",
-    "file": "INC-2026-1113-AMICUSLEX-LAWFORM_KR.md",
+    "file": "Korea/INC-2026-1113-AMICUSLEX-LAWFORM_KR.md",
     "pub": "11.13",
     "occurred": "미공개",
     "name": "아미쿠스렉스 (로폼)",
@@ -3893,7 +3893,7 @@
   },
   {
     "id": "INC-2026-1112-NHN-DOORAY",
-    "file": "INC-2026-1112-NHN-DOORAY_KR.md",
+    "file": "Korea/INC-2026-1112-NHN-DOORAY_KR.md",
     "pub": "11.12",
     "occurred": "11.12",
     "name": "NHN두레이",
@@ -3912,7 +3912,7 @@
   },
   {
     "id": "INC-2026-1112-NEWGEMS-TBH",
-    "file": "INC-2026-1112-NEWGEMS-TBH_KR.md",
+    "file": "Korea/INC-2026-1112-NEWGEMS-TBH_KR.md",
     "pub": "11.12",
     "occurred": "10.17~11.8",
     "name": "뉴젬스튜디오 (TBH: 태스크바 히어로)",
@@ -3931,7 +3931,7 @@
   },
   {
     "id": "INC-2026-1112-DONGGU-DOBANJANG",
-    "file": "INC-2026-1112-DONGGU-DOBANJANG_KR.md",
+    "file": "Korea/INC-2026-1112-DONGGU-DOBANJANG_KR.md",
     "pub": "11.12",
     "occurred": "미공개",
     "name": "전남광주통합특별시 동구 (우리동네 do반장 앱)",
@@ -3950,7 +3950,7 @@
   },
   {
     "id": "INC-2026-1111-MULTICAMPUS",
-    "file": "INC-2026-1111-MULTICAMPUS_KR.md",
+    "file": "Korea/INC-2026-1111-MULTICAMPUS_KR.md",
     "pub": "11.11",
     "occurred": "11.9",
     "name": "멀티캠퍼스 (러닝플랫폼)",
@@ -3969,7 +3969,7 @@
   },
   {
     "id": "INC-2026-1110-SOCAR",
-    "file": "INC-2026-1110-SOCAR_KR.md",
+    "file": "Korea/INC-2026-1110-SOCAR_KR.md",
     "pub": "11.10",
     "occurred": "11.7",
     "name": "쏘카",
@@ -3988,7 +3988,7 @@
   },
   {
     "id": "INC-2026-1110-HANIL-NETWORKS",
-    "file": "INC-2026-1110-HANIL-NETWORKS_KR.md",
+    "file": "Korea/INC-2026-1110-HANIL-NETWORKS_KR.md",
     "pub": "11.10",
     "occurred": "11.2",
     "name": "한일네트웍스 (유베이스 그룹 IT 인프라 자회사)",
@@ -4007,7 +4007,7 @@
   },
   {
     "id": "INC-2026-1109-TRAVOLUTION",
-    "file": "INC-2026-1109-TRAVOLUTION_KR.md",
+    "file": "Korea/INC-2026-1109-TRAVOLUTION_KR.md",
     "pub": "11.09",
     "occurred": "11.6",
     "name": "트래볼루션 (뱅크오브트립·서울패스 예약 관리 시스템)",
@@ -4026,7 +4026,7 @@
   },
   {
     "id": "INC-2026-1109-SEGA-ARARA",
-    "file": "INC-2026-1109-SEGA-ARARA_KR.md",
+    "file": "global/INC-2026-1109-SEGA-ARARA_KR.md",
     "pub": "11.09",
     "occurred": "11.9",
     "name": "세가·세가 페이브 (일본)",
@@ -4048,7 +4048,7 @@
   },
   {
     "id": "INC-2026-1109-GGSINBO",
-    "file": "INC-2026-1109-GGSINBO_KR.md",
+    "file": "Korea/INC-2026-1109-GGSINBO_KR.md",
     "pub": "11.09",
     "occurred": "6.29",
     "name": "경기신용보증재단 (누리집 상담예약시스템)",
@@ -4067,7 +4067,7 @@
   },
   {
     "id": "INC-2026-1109-FSI",
-    "file": "INC-2026-1109-FSI_KR.md",
+    "file": "Korea/INC-2026-1109-FSI_KR.md",
     "pub": "11.09",
     "occurred": "11.9",
     "name": "금융보안원",
@@ -4086,7 +4086,7 @@
   },
   {
     "id": "INC-2026-1109-BUFS",
-    "file": "INC-2026-1109-BUFS_KR.md",
+    "file": "Korea/INC-2026-1109-BUFS_KR.md",
     "pub": "11.09",
     "occurred": "미공개",
     "name": "부산외국어대학교 (평생교육원 업무용 PC)",
@@ -4105,7 +4105,7 @@
   },
   {
     "id": "INC-2026-1108-SM-ENT",
-    "file": "INC-2026-1108-SM-ENT_KR.md",
+    "file": "Korea/INC-2026-1108-SM-ENT_KR.md",
     "pub": "11.08",
     "occurred": "11.4",
     "name": "SM엔터테인먼트 (전자결재 등 업무시스템, 계열사 포함)",
@@ -4124,7 +4124,7 @@
   },
   {
     "id": "INC-2026-1108-SECTANINE",
-    "file": "INC-2026-1108-SECTANINE_KR.md",
+    "file": "Korea/INC-2026-1108-SECTANINE_KR.md",
     "pub": "11.08",
     "occurred": "11.6",
     "name": "섹타나인 (지급대행서비스)",
@@ -4143,7 +4143,7 @@
   },
   {
     "id": "INC-2026-1107-SIGNALTALK",
-    "file": "INC-2026-1107-SIGNALTALK_KR.md",
+    "file": "global/INC-2026-1107-SIGNALTALK_KR.md",
     "pub": "11.07",
     "occurred": "11.4",
     "name": "시그널토크 (Maru-Jan, 일본)",
@@ -4165,7 +4165,7 @@
   },
   {
     "id": "INC-2026-1107-MIRAE-SECURITIES",
-    "file": "INC-2026-1107-MIRAE-SECURITIES_KR.md",
+    "file": "Korea/INC-2026-1107-MIRAE-SECURITIES_KR.md",
     "pub": "11.07",
     "occurred": "미공개",
     "name": "미래에셋증권",
@@ -4184,7 +4184,7 @@
   },
   {
     "id": "INC-2026-1107-DHL-KOREA-EOS",
-    "file": "INC-2026-1107-DHL-KOREA-EOS_KR.md",
+    "file": "Korea/INC-2026-1107-DHL-KOREA-EOS_KR.md",
     "pub": "11.07",
     "occurred": "8.29",
     "name": "DHL코리아 (본사 임직원 만족도 조사 위탁업체)",
@@ -4203,7 +4203,7 @@
   },
   {
     "id": "INC-2026-1106-ZOOMZOOMTOUR",
-    "file": "INC-2026-1106-ZOOMZOOMTOUR_KR.md",
+    "file": "Korea/INC-2026-1106-ZOOMZOOMTOUR_KR.md",
     "pub": "11.06",
     "occurred": "11.4",
     "name": "줌줌투어 (여행 예약 플랫폼)",
@@ -4222,7 +4222,7 @@
   },
   {
     "id": "INC-2026-1106-NICONNICON",
-    "file": "INC-2026-1106-NICONNICON_KR.md",
+    "file": "Korea/INC-2026-1106-NICONNICON_KR.md",
     "pub": "11.06",
     "occurred": "10.29",
     "name": "더블엔씨 (기프티콘 거래 플랫폼 니콘내콘)",
@@ -4241,7 +4241,7 @@
   },
   {
     "id": "INC-2026-1106-HYPERITHM",
-    "file": "INC-2026-1106-HYPERITHM_KR.md",
+    "file": "Korea/INC-2026-1106-HYPERITHM_KR.md",
     "pub": "11.06",
     "occurred": "10.30",
     "name": "하이퍼리즘 (업무용 서버·클라우드 저장소)",
@@ -4260,7 +4260,7 @@
   },
   {
     "id": "INC-2026-1106-APARTNER",
-    "file": "INC-2026-1106-APARTNER_KR.md",
+    "file": "Korea/INC-2026-1106-APARTNER_KR.md",
     "pub": "11.06",
     "occurred": "10.23",
     "name": "두꺼비세상 (아파트 생활 플랫폼 아파트너)",
@@ -4279,7 +4279,7 @@
   },
   {
     "id": "INC-2026-1105-T1",
-    "file": "INC-2026-1105-T1_KR.md",
+    "file": "Korea/INC-2026-1105-T1_KR.md",
     "pub": "11.05",
     "occurred": "미공개",
     "name": "T1",
@@ -4298,7 +4298,7 @@
   },
   {
     "id": "INC-2026-1105-KAR-EDU",
-    "file": "INC-2026-1105-KAR-EDU_KR.md",
+    "file": "Korea/INC-2026-1105-KAR-EDU_KR.md",
     "pub": "11.05",
     "occurred": "10.30",
     "name": "한국공인중개사협회 (교육원 홈페이지 서버)",
@@ -4317,7 +4317,7 @@
   },
   {
     "id": "INC-2026-1105-JOBIS",
-    "file": "INC-2026-1105-JOBIS_KR.md",
+    "file": "Korea/INC-2026-1105-JOBIS_KR.md",
     "pub": "11.05",
     "occurred": "11.2",
     "name": "세무법인 에스브이 (세무·경리 플랫폼 자비스)",
@@ -4336,7 +4336,7 @@
   },
   {
     "id": "INC-2026-1105-FLYBIT",
-    "file": "INC-2026-1105-FLYBIT_KR.md",
+    "file": "Korea/INC-2026-1105-FLYBIT_KR.md",
     "pub": "11.05",
     "occurred": "11.1",
     "name": "한국디지털거래소 (플라이빗 사내 그룹웨어)",
@@ -4355,7 +4355,7 @@
   },
   {
     "id": "INC-2026-1103-NIKKE-LAUNCHER",
-    "file": "INC-2026-1103-NIKKE-LAUNCHER_KR.md",
+    "file": "Korea/INC-2026-1103-NIKKE-LAUNCHER_KR.md",
     "pub": "11.03",
     "occurred": "9.27",
     "name": "승리의 여신: 니케 PC 런처",
@@ -4374,7 +4374,7 @@
   },
   {
     "id": "INC-2026-1103-HANYANG-SECURITIES",
-    "file": "INC-2026-1103-HANYANG-SECURITIES_KR.md",
+    "file": "Korea/INC-2026-1103-HANYANG-SECURITIES_KR.md",
     "pub": "11.03",
     "occurred": "10.29",
     "name": "한양증권",
@@ -4393,7 +4393,7 @@
   },
   {
     "id": "INC-2026-1103-HANPASS",
-    "file": "INC-2026-1103-HANPASS_KR.md",
+    "file": "Korea/INC-2026-1103-HANPASS_KR.md",
     "pub": "11.03",
     "occurred": "11.1",
     "name": "한패스 (해외송금·한패스모바일)",
@@ -4412,7 +4412,7 @@
   },
   {
     "id": "INC-2026-1103-HANGE",
-    "file": "INC-2026-1103-HANGE_KR.md",
+    "file": "global/INC-2026-1103-HANGE_KR.md",
     "pub": "11.03",
     "occurred": "11.3",
     "name": "한게 (쵸콧토랜드 등, 일본)",
@@ -4434,7 +4434,7 @@
   },
   {
     "id": "INC-2026-1102-SEGA-FAVE-ALLNET",
-    "file": "INC-2026-1102-SEGA-FAVE-ALLNET_KR.md",
+    "file": "global/INC-2026-1102-SEGA-FAVE-ALLNET_KR.md",
     "pub": "11.02",
     "occurred": "11.1",
     "name": "세가 페이브 (ALL.Net·Aime, 일본)",
@@ -4456,7 +4456,7 @@
   },
   {
     "id": "INC-2026-1102-DAEGURO",
-    "file": "INC-2026-1102-DAEGURO_KR.md",
+    "file": "Korea/INC-2026-1102-DAEGURO_KR.md",
     "pub": "11.02",
     "occurred": "10.31",
     "name": "인성데이타 (대구 공공배달앱 대구로)",
@@ -4475,7 +4475,7 @@
   },
   {
     "id": "INC-2026-1101-RSUPPORT-REMOTECALL",
-    "file": "INC-2026-1101-RSUPPORT-REMOTECALL_KR.md",
+    "file": "Korea/INC-2026-1101-RSUPPORT-REMOTECALL_KR.md",
     "pub": "11.01",
     "occurred": "미공개",
     "name": "알서포트 (리모트콜 SaaS 운영 사이트)",
@@ -4494,7 +4494,7 @@
   },
   {
     "id": "INC-2026-1030-VT-COSMETIC",
-    "file": "INC-2026-1030-VT-COSMETIC_KR.md",
+    "file": "Korea/INC-2026-1030-VT-COSMETIC_KR.md",
     "pub": "10.30",
     "occurred": "10.22",
     "name": "브이티코스메틱 (ERP 시스템)",
@@ -4513,7 +4513,7 @@
   },
   {
     "id": "INC-2026-1030-SIDAE-MONEYTODAY",
-    "file": "INC-2026-1030-SIDAE-MONEYTODAY_KR.md",
+    "file": "Korea/INC-2026-1030-SIDAE-MONEYTODAY_KR.md",
     "pub": "10.30",
     "occurred": "9.25",
     "name": "동행미디어 시대 (수탁사 머니투데이 경유)",
@@ -4532,7 +4532,7 @@
   },
   {
     "id": "INC-2026-1030-MOIN",
-    "file": "INC-2026-1030-MOIN_KR.md",
+    "file": "Korea/INC-2026-1030-MOIN_KR.md",
     "pub": "10.30",
     "occurred": "10.23",
     "name": "모인 (기업용 해외송금 모인비즈플러스)",
@@ -4551,7 +4551,7 @@
   },
   {
     "id": "INC-2026-1030-HYUNDAI-EZWEL",
-    "file": "INC-2026-1030-HYUNDAI-EZWEL_KR.md",
+    "file": "Korea/INC-2026-1030-HYUNDAI-EZWEL_KR.md",
     "pub": "10.30",
     "occurred": "미공개",
     "name": "현대이지웰 (복지몰 회원정보 조회 API)",
@@ -4570,7 +4570,7 @@
   },
   {
     "id": "INC-2026-1030-HANWHA-SYSTEMS",
-    "file": "INC-2026-1030-HANWHA-SYSTEMS_KR.md",
+    "file": "Korea/INC-2026-1030-HANWHA-SYSTEMS_KR.md",
     "pub": "10.30",
     "occurred": "미공개",
     "name": "한화시스템 (ICT 부문 내부망)",
@@ -4589,7 +4589,7 @@
   },
   {
     "id": "INC-2026-1030-GS-ENC-XI",
-    "file": "INC-2026-1030-GS-ENC-XI_KR.md",
+    "file": "Korea/INC-2026-1030-GS-ENC-XI_KR.md",
     "pub": "10.30",
     "occurred": "10.28",
     "name": "GS건설 (자이 커뮤니티 시설 예약관리시스템)",
@@ -4608,7 +4608,7 @@
   },
   {
     "id": "INC-2026-1029-SKPLANET-GIFTICON",
-    "file": "INC-2026-1029-SKPLANET-GIFTICON_KR.md",
+    "file": "Korea/INC-2026-1029-SKPLANET-GIFTICON_KR.md",
     "pub": "10.29",
     "occurred": "미공개",
     "name": "SK플래닛 (기프티콘)",
@@ -4627,7 +4627,7 @@
   },
   {
     "id": "INC-2026-1029-MYREALTRIP",
-    "file": "INC-2026-1029-MYREALTRIP_KR.md",
+    "file": "Korea/INC-2026-1029-MYREALTRIP_KR.md",
     "pub": "10.29",
     "occurred": "미공개",
     "name": "마이리얼트립 (여행 플랫폼)",
@@ -4646,7 +4646,7 @@
   },
   {
     "id": "INC-2026-1029-JINAIR",
-    "file": "INC-2026-1029-JINAIR_KR.md",
+    "file": "Korea/INC-2026-1029-JINAIR_KR.md",
     "pub": "10.29",
     "occurred": "미공개",
     "name": "진에어",
@@ -4665,7 +4665,7 @@
   },
   {
     "id": "INC-2026-1028-ONDA-HOTELPLUS",
-    "file": "INC-2026-1028-ONDA-HOTELPLUS_KR.md",
+    "file": "Korea/INC-2026-1028-ONDA-HOTELPLUS_KR.md",
     "pub": "10.28",
     "occurred": "10.12",
     "name": "온다 (호텔플러스 예약관리 API)",
@@ -4684,7 +4684,7 @@
   },
   {
     "id": "INC-2026-1028-MIRAE-ASSET-AM",
-    "file": "INC-2026-1028-MIRAE-ASSET-AM_KR.md",
+    "file": "Korea/INC-2026-1028-MIRAE-ASSET-AM_KR.md",
     "pub": "10.28",
     "occurred": "미공개",
     "name": "미래에셋자산운용 (업무용 웹 시스템)",
@@ -4703,7 +4703,7 @@
   },
   {
     "id": "INC-2026-1028-HOTELSTORY",
-    "file": "INC-2026-1028-HOTELSTORY_KR.md",
+    "file": "Korea/INC-2026-1028-HOTELSTORY_KR.md",
     "pub": "10.28",
     "occurred": "10.26",
     "name": "호텔스토리 (숙박 예약관리 시스템)",
@@ -4722,7 +4722,7 @@
   },
   {
     "id": "INC-2026-1028-GOWID",
-    "file": "INC-2026-1028-GOWID_KR.md",
+    "file": "Korea/INC-2026-1028-GOWID_KR.md",
     "pub": "10.28",
     "occurred": "10.27",
     "name": "고위드 (지출최적화 GWS 구독 결제)",
@@ -4741,7 +4741,7 @@
   },
   {
     "id": "INC-2026-1028-GMARKET",
-    "file": "INC-2026-1028-GMARKET_KR.md",
+    "file": "Korea/INC-2026-1028-GMARKET_KR.md",
     "pub": "10.28",
     "occurred": "10.28",
     "name": "G마켓",
@@ -4760,7 +4760,7 @@
   },
   {
     "id": "INC-2026-1027-WARHORSE",
-    "file": "INC-2026-1027-WARHORSE_KR.md",
+    "file": "global/INC-2026-1027-WARHORSE_KR.md",
     "pub": "10.27",
     "occurred": "10.27",
     "name": "Warhorse Studios (체코)",
@@ -4782,7 +4782,7 @@
   },
   {
     "id": "INC-2026-1027-SPIGEN",
-    "file": "INC-2026-1027-SPIGEN_KR.md",
+    "file": "Korea/INC-2026-1027-SPIGEN_KR.md",
     "pub": "10.27",
     "occurred": "미공개",
     "name": "슈피겐코리아 (해외 고객관리 젠데스크)",
@@ -4801,7 +4801,7 @@
   },
   {
     "id": "INC-2026-1027-BUSHIROAD",
-    "file": "INC-2026-1027-BUSHIROAD_KR.md",
+    "file": "global/INC-2026-1027-BUSHIROAD_KR.md",
     "pub": "10.27",
     "occurred": "10.27",
     "name": "부시로드 (뱅드림! 아워 노츠, 일본)",
@@ -4823,7 +4823,7 @@
   },
   {
     "id": "INC-2026-1027-BITHUMB",
-    "file": "INC-2026-1027-BITHUMB_KR.md",
+    "file": "Korea/INC-2026-1027-BITHUMB_KR.md",
     "pub": "10.27",
     "occurred": "10.12",
     "name": "빗썸",
@@ -4842,7 +4842,7 @@
   },
   {
     "id": "INC-2026-1026-MIRAE-LIFE",
-    "file": "INC-2026-1026-MIRAE-LIFE_KR.md",
+    "file": "Korea/INC-2026-1026-MIRAE-LIFE_KR.md",
     "pub": "10.26",
     "occurred": "미공개",
     "name": "미래에셋생명",
@@ -4861,7 +4861,7 @@
   },
   {
     "id": "INC-2026-1026-BANDAI-NAMCO",
-    "file": "INC-2026-1026-BANDAI-NAMCO_KR.md",
+    "file": "global/INC-2026-1026-BANDAI-NAMCO_KR.md",
     "pub": "10.26",
     "occurred": "10.26",
     "name": "반다이남코 그룹 (일본)",
@@ -4883,7 +4883,7 @@
   },
   {
     "id": "INC-2026-1025-LCSI",
-    "file": "INC-2026-1025-LCSI_KR.md",
+    "file": "Korea/INC-2026-1025-LCSI_KR.md",
     "pub": "10.25",
     "occurred": "10.21",
     "name": "림스연구소 (심리검사 홈페이지)",
@@ -4902,7 +4902,7 @@
   },
   {
     "id": "INC-2026-1025-GIFTYL",
-    "file": "INC-2026-1025-GIFTYL_KR.md",
+    "file": "Korea/INC-2026-1025-GIFTYL_KR.md",
     "pub": "10.25",
     "occurred": "미공개",
     "name": "스푼 (기프티엘 모바일 상품권)",
@@ -4921,7 +4921,7 @@
   },
   {
     "id": "INC-2026-1024-TICKETBAY",
-    "file": "INC-2026-1024-TICKETBAY_KR.md",
+    "file": "Korea/INC-2026-1024-TICKETBAY_KR.md",
     "pub": "10.24",
     "occurred": "10.21",
     "name": "티켓베이",
@@ -4940,7 +4940,7 @@
   },
   {
     "id": "INC-2026-1023-SIMPOL",
-    "file": "INC-2026-1023-SIMPOL_KR.md",
+    "file": "Korea/INC-2026-1023-SIMPOL_KR.md",
     "pub": "10.23",
     "occurred": "미공개",
     "name": "심폴 (식물 전문 쇼핑몰)",
@@ -4959,7 +4959,7 @@
   },
   {
     "id": "INC-2026-1023-PUKYONG-UNIV",
-    "file": "INC-2026-1023-PUKYONG-UNIV_KR.md",
+    "file": "Korea/INC-2026-1023-PUKYONG-UNIV_KR.md",
     "pub": "10.23",
     "occurred": "10.17",
     "name": "국립부경대학교 (등록금 수납 캠퍼스e모아 시스템)",
@@ -4978,7 +4978,7 @@
   },
   {
     "id": "INC-2026-1023-HANJIN-INFO",
-    "file": "INC-2026-1023-HANJIN-INFO_KR.md",
+    "file": "Korea/INC-2026-1023-HANJIN-INFO_KR.md",
     "pub": "10.23",
     "occurred": "미공개",
     "name": "한진정보통신 (ITSM 사이트)",
@@ -4997,7 +4997,7 @@
   },
   {
     "id": "INC-2026-1023-GOOD-SMILE",
-    "file": "INC-2026-1023-GOOD-SMILE_KR.md",
+    "file": "global/INC-2026-1023-GOOD-SMILE_KR.md",
     "pub": "10.23",
     "occurred": "10.19",
     "name": "굿스마일컴퍼니 (일본)",
@@ -5019,7 +5019,7 @@
   },
   {
     "id": "INC-2026-1023-AMADEUS-KAL-ASIANA",
-    "file": "INC-2026-1023-AMADEUS-KAL-ASIANA_KR.md",
+    "file": "Korea/INC-2026-1023-AMADEUS-KAL-ASIANA_KR.md",
     "pub": "10.23",
     "occurred": "미공개",
     "name": "대한항공·아시아나 (아마데우스)",
@@ -5038,7 +5038,7 @@
   },
   {
     "id": "INC-2026-1022-YONSEI-UNIV",
-    "file": "INC-2026-1022-YONSEI-UNIV_KR.md",
+    "file": "Korea/INC-2026-1022-YONSEI-UNIV_KR.md",
     "pub": "10.22",
     "occurred": "10.20",
     "name": "연세대학교 (연세포털서비스)",
@@ -5057,7 +5057,7 @@
   },
   {
     "id": "INC-2026-1022-NOL-UNIVERSE",
-    "file": "INC-2026-1022-NOL-UNIVERSE_KR.md",
+    "file": "Korea/INC-2026-1022-NOL-UNIVERSE_KR.md",
     "pub": "10.22",
     "occurred": "10.19",
     "name": "놀유니버스 (임직원 조회·구 인터파크투어 국내숙소)",
@@ -5076,7 +5076,7 @@
   },
   {
     "id": "INC-2026-1022-MITRI",
-    "file": "INC-2026-1022-MITRI_KR.md",
+    "file": "Korea/INC-2026-1022-MITRI_KR.md",
     "pub": "10.22",
     "occurred": "미공개",
     "name": "미트리 (온라인몰 회원·파트너 회원)",
@@ -5095,7 +5095,7 @@
   },
   {
     "id": "INC-2026-1022-KUKJE-ARTS-UNIV",
-    "file": "INC-2026-1022-KUKJE-ARTS-UNIV_KR.md",
+    "file": "Korea/INC-2026-1022-KUKJE-ARTS-UNIV_KR.md",
     "pub": "10.22",
     "occurred": "미공개",
     "name": "국제예술대학교 (홈페이지)",
@@ -5114,7 +5114,7 @@
   },
   {
     "id": "INC-2026-1022-KOREA-FOUNDATION",
-    "file": "INC-2026-1022-KOREA-FOUNDATION_KR.md",
+    "file": "Korea/INC-2026-1022-KOREA-FOUNDATION_KR.md",
     "pub": "10.22",
     "occurred": "7.29",
     "name": "한국국제교류재단 (홍보 메일 시스템)",
@@ -5133,7 +5133,7 @@
   },
   {
     "id": "INC-2026-1022-CAPCOM",
-    "file": "INC-2026-1022-CAPCOM_KR.md",
+    "file": "global/INC-2026-1022-CAPCOM_KR.md",
     "pub": "10.22",
     "occurred": "10.19",
     "name": "캡콤 (일본)",
@@ -5155,7 +5155,7 @@
   },
   {
     "id": "INC-2026-1021-WOONGJIN-COMPASS",
-    "file": "INC-2026-1021-WOONGJIN-COMPASS_KR.md",
+    "file": "Korea/INC-2026-1021-WOONGJIN-COMPASS_KR.md",
     "pub": "10.21",
     "occurred": "10.18",
     "name": "웅진컴퍼스 (놀이의발견)",
@@ -5174,7 +5174,7 @@
   },
   {
     "id": "INC-2026-1021-KOBAY-AUCTION",
-    "file": "INC-2026-1021-KOBAY-AUCTION_KR.md",
+    "file": "Korea/INC-2026-1021-KOBAY-AUCTION_KR.md",
     "pub": "10.21",
     "occurred": "10.19",
     "name": "코베이옥션 (관리자 사이트)",
@@ -5193,7 +5193,7 @@
   },
   {
     "id": "INC-2026-1019-SQUARE-ENIX",
-    "file": "INC-2026-1019-SQUARE-ENIX_KR.md",
+    "file": "global/INC-2026-1019-SQUARE-ENIX_KR.md",
     "pub": "10.19",
     "occurred": "10.19",
     "name": "스퀘어 에닉스 (일본)",
@@ -5215,7 +5215,7 @@
   },
   {
     "id": "INC-2026-1018-HYBE",
-    "file": "INC-2026-1018-HYBE_KR.md",
+    "file": "Korea/INC-2026-1018-HYBE_KR.md",
     "pub": "10.18",
     "occurred": "9.12~10.5",
     "name": "하이브",
@@ -5234,7 +5234,7 @@
   },
   {
     "id": "INC-2026-1017-TAEKWANG-NETINFO",
-    "file": "INC-2026-1017-TAEKWANG-NETINFO_KR.md",
+    "file": "Korea/INC-2026-1017-TAEKWANG-NETINFO_KR.md",
     "pub": "10.17",
     "occurred": "10.12",
     "name": "태광네트웍정보 (업무용 마이크로소프트 365 원드라이브)",
@@ -5253,7 +5253,7 @@
   },
   {
     "id": "INC-2026-1017-DAISHIN-SECURITIES",
-    "file": "INC-2026-1017-DAISHIN-SECURITIES_KR.md",
+    "file": "Korea/INC-2026-1017-DAISHIN-SECURITIES_KR.md",
     "pub": "10.17",
     "occurred": "10.17",
     "name": "대신증권",
@@ -5272,7 +5272,7 @@
   },
   {
     "id": "INC-2026-1016-HOLLYS",
-    "file": "INC-2026-1016-HOLLYS_KR.md",
+    "file": "Korea/INC-2026-1016-HOLLYS_KR.md",
     "pub": "10.16",
     "occurred": "9.3",
     "name": "KG에프앤비 (할리스 멤버십)",
@@ -5291,7 +5291,7 @@
   },
   {
     "id": "INC-2026-1015-DOUZONE",
-    "file": "INC-2026-1015-DOUZONE_KR.md",
+    "file": "Korea/INC-2026-1015-DOUZONE_KR.md",
     "pub": "10.15",
     "occurred": "10.15~",
     "name": "더존비즈온",
@@ -5310,7 +5310,7 @@
   },
   {
     "id": "INC-2026-1014-MFDS-NEDRUG",
-    "file": "INC-2026-1014-MFDS-NEDRUG_KR.md",
+    "file": "Korea/INC-2026-1014-MFDS-NEDRUG_KR.md",
     "pub": "10.14",
     "occurred": "10.12",
     "name": "식품의약품안전처·한국의약품안전관리원 (의약품안전나라)",
@@ -5329,7 +5329,7 @@
   },
   {
     "id": "INC-2026-1014-FINANCE-16",
-    "file": "INC-2026-1014-FINANCE-16_KR.md",
+    "file": "Korea/INC-2026-1014-FINANCE-16_KR.md",
     "pub": "10.14",
     "occurred": "9월 말",
     "name": "금융권 16개사",
@@ -5348,7 +5348,7 @@
   },
   {
     "id": "INC-2026-1012-SHIPPING-38",
-    "file": "INC-2026-1012-SHIPPING-38_KR.md",
+    "file": "Korea/INC-2026-1012-SHIPPING-38_KR.md",
     "pub": "10.12",
     "occurred": "10.12",
     "name": "해운·항만 38개사",
@@ -5367,7 +5367,7 @@
   },
   {
     "id": "INC-2026-1009-BARUNSON-MCARD",
-    "file": "INC-2026-1009-BARUNSON-MCARD_KR.md",
+    "file": "Korea/INC-2026-1009-BARUNSON-MCARD_KR.md",
     "pub": "10.09",
     "occurred": "2025.11",
     "name": "바른컴퍼니 (바른손M카드 등 모바일 청첩장)",
@@ -5386,7 +5386,7 @@
   },
   {
     "id": "INC-2026-1008-CREEK-SOCIETIES",
-    "file": "INC-2026-1008-CREEK-SOCIETIES_KR.md",
+    "file": "Korea/INC-2026-1008-CREEK-SOCIETIES_KR.md",
     "pub": "10.08",
     "occurred": "10.7",
     "name": "크릭 (학회 회원관리 위탁, 대한건축학회 등 학회 6곳+)",
@@ -5405,7 +5405,7 @@
   },
   {
     "id": "INC-2026-1007-EDU-GOOGLE-ACCT",
-    "file": "INC-2026-1007-EDU-GOOGLE-ACCT_KR.md",
+    "file": "Korea/INC-2026-1007-EDU-GOOGLE-ACCT_KR.md",
     "pub": "10.07",
     "occurred": "9.26",
     "name": "시도교육청·학교 (학습용 구글 워크스페이스)",
@@ -5424,7 +5424,7 @@
   },
   {
     "id": "INC-2026-1006-YOIDO-FGC",
-    "file": "INC-2026-1006-YOIDO-FGC_KR.md",
+    "file": "Korea/INC-2026-1006-YOIDO-FGC_KR.md",
     "pub": "10.06",
     "occurred": "미공개",
     "name": "여의도순복음교회 (ERP·성도 정보)",
@@ -5443,7 +5443,7 @@
   },
   {
     "id": "INC-2026-1006-SARANG-CHURCH",
-    "file": "INC-2026-1006-SARANG-CHURCH_KR.md",
+    "file": "Korea/INC-2026-1006-SARANG-CHURCH_KR.md",
     "pub": "10.06",
     "occurred": "미공개",
     "name": "사랑의교회 (그룹웨어·ERP)",
@@ -5462,7 +5462,7 @@
   },
   {
     "id": "INC-2026-1005-SEOUL-CYBER-UNIV",
-    "file": "INC-2026-1005-SEOUL-CYBER-UNIV_KR.md",
+    "file": "Korea/INC-2026-1005-SEOUL-CYBER-UNIV_KR.md",
     "pub": "10.05",
     "occurred": "미공개",
     "name": "서울사이버대학교 (재학생·교직원 정보)",
@@ -5481,7 +5481,7 @@
   },
   {
     "id": "INC-2026-1005-HYUN-LAW",
-    "file": "INC-2026-1005-HYUN-LAW_KR.md",
+    "file": "Korea/INC-2026-1005-HYUN-LAW_KR.md",
     "pub": "10.05",
     "occurred": "미공개",
     "name": "법무법인(유한) 현 (업무용 이메일)",
@@ -5500,7 +5500,7 @@
   },
   {
     "id": "INC-2026-0930-PARNAS",
-    "file": "INC-2026-0930-PARNAS_KR.md",
+    "file": "Korea/INC-2026-0930-PARNAS_KR.md",
     "pub": "09.30",
     "occurred": "9.24~9.25",
     "name": "파르나스호텔앤리조트 (파르나스 리워즈)",
@@ -5519,7 +5519,7 @@
   },
   {
     "id": "INC-2026-0929-GOV24",
-    "file": "INC-2026-0929-GOV24_KR.md",
+    "file": "Korea/INC-2026-0929-GOV24_KR.md",
     "pub": "09.29",
     "occurred": "8.17",
     "name": "행정안전부 (정부24)",
@@ -5538,7 +5538,7 @@
   },
   {
     "id": "INC-2026-0929-DREAMAGE-ARCHITECT",
-    "file": "INC-2026-0929-DREAMAGE-ARCHITECT_KR.md",
+    "file": "Korea/INC-2026-0929-DREAMAGE-ARCHITECT_KR.md",
     "pub": "09.29",
     "occurred": "미공개",
     "name": "드림에이지 (아키텍트: 랜드 오브 엑자일)",
@@ -5557,7 +5557,7 @@
   },
   {
     "id": "INC-2026-0928-BOK-EDU-VENDOR",
-    "file": "INC-2026-0928-BOK-EDU-VENDOR_KR.md",
+    "file": "Korea/INC-2026-0928-BOK-EDU-VENDOR_KR.md",
     "pub": "09.28",
     "occurred": "5.9",
     "name": "한국은행 (외부 온라인 연수 위탁업체)",
@@ -5576,7 +5576,7 @@
   },
   {
     "id": "INC-2026-0924-MALGNSOFT-LMS",
-    "file": "INC-2026-0924-MALGNSOFT-LMS_KR.md",
+    "file": "Korea/INC-2026-0924-MALGNSOFT-LMS_KR.md",
     "pub": "09.24",
     "occurred": "9.19~9.20",
     "name": "맑은소프트 (교육 LMS)",
@@ -5595,7 +5595,7 @@
   },
   {
     "id": "INC-2026-0923-GABIA",
-    "file": "INC-2026-0923-GABIA_KR.md",
+    "file": "Korea/INC-2026-0923-GABIA_KR.md",
     "pub": "09.23",
     "occurred": "9.21",
     "name": "가비아",
@@ -5614,7 +5614,7 @@
   },
   {
     "id": "INC-2026-0923-BORYUNG-CORDBLOOD",
-    "file": "INC-2026-0923-BORYUNG-CORDBLOOD_KR.md",
+    "file": "Korea/INC-2026-0923-BORYUNG-CORDBLOOD_KR.md",
     "pub": "09.23",
     "occurred": "9.20",
     "name": "보령제대혈은행",
@@ -5633,7 +5633,7 @@
   },
   {
     "id": "INC-2026-0921-FUTURESCHOLE-LIVECLS",
-    "file": "INC-2026-0921-FUTURESCHOLE-LIVECLS_KR.md",
+    "file": "Korea/INC-2026-0921-FUTURESCHOLE-LIVECLS_KR.md",
     "pub": "09.21",
     "occurred": "9.11",
     "name": "퓨쳐스콜레 (라이브클래스)",
@@ -5652,7 +5652,7 @@
   },
   {
     "id": "INC-2026-0918-THINKING-BULL",
-    "file": "INC-2026-0918-THINKING-BULL_KR.md",
+    "file": "Korea/INC-2026-0918-THINKING-BULL_KR.md",
     "pub": "09.18",
     "occurred": "9.17",
     "name": "생각하는황소 (시험 예약 사이트)",
@@ -5671,7 +5671,7 @@
   },
   {
     "id": "INC-2026-0917-ETOMATO",
-    "file": "INC-2026-0917-ETOMATO_KR.md",
+    "file": "Korea/INC-2026-0917-ETOMATO_KR.md",
     "pub": "09.17",
     "occurred": "7.13",
     "name": "이토마토 (뉴스토마토·토마토TV 로그인)",
@@ -5690,7 +5690,7 @@
   },
   {
     "id": "INC-2026-0916-KLID-WEBMAIL",
-    "file": "INC-2026-0916-KLID-WEBMAIL_KR.md",
+    "file": "Korea/INC-2026-0916-KLID-WEBMAIL_KR.md",
     "pub": "09.16",
     "occurred": "미공개",
     "name": "한국지역정보개발원 (웹메일)",
@@ -5709,7 +5709,7 @@
   },
   {
     "id": "INC-2026-0916-KAKAOGAMES",
-    "file": "INC-2026-0916-KAKAOGAMES_KR.md",
+    "file": "Korea/INC-2026-0916-KAKAOGAMES_KR.md",
     "pub": "09.16",
     "occurred": "9.12~9.13",
     "name": "카카오게임즈 (파트너스·RINK)",
@@ -5728,7 +5728,7 @@
   },
   {
     "id": "INC-2026-0916-DCENT",
-    "file": "INC-2026-0916-DCENT_KR.md",
+    "file": "Korea/INC-2026-0916-DCENT_KR.md",
     "pub": "09.16",
     "occurred": "9.15~9.20",
     "name": "아이오트러스트 (디센트)",
@@ -5747,7 +5747,7 @@
   },
   {
     "id": "INC-2026-0910-INCHEON-CITY",
-    "file": "INC-2026-0910-INCHEON-CITY_KR.md",
+    "file": "Korea/INC-2026-0910-INCHEON-CITY_KR.md",
     "pub": "09.10",
     "occurred": "미공개",
     "name": "인천광역시 (물품관리 용역 협력사 A사)",
@@ -5766,7 +5766,7 @@
   },
   {
     "id": "INC-2026-0910-HITAI",
-    "file": "INC-2026-0910-HITAI_KR.md",
+    "file": "Korea/INC-2026-0910-HITAI_KR.md",
     "pub": "09.10",
     "occurred": "9.3",
     "name": "앱튜브 (하이타이 앱)",
@@ -5785,7 +5785,7 @@
   },
   {
     "id": "INC-2026-0909-TOSS-PAYMENTS",
-    "file": "INC-2026-0909-TOSS-PAYMENTS_KR.md",
+    "file": "Korea/INC-2026-0909-TOSS-PAYMENTS_KR.md",
     "pub": "09.09",
     "occurred": "미공개",
     "name": "토스페이먼츠",
@@ -5804,7 +5804,7 @@
   },
   {
     "id": "INC-2026-0909-KOEM-PAYMENTS",
-    "file": "INC-2026-0909-KOEM-PAYMENTS_KR.md",
+    "file": "Korea/INC-2026-0909-KOEM-PAYMENTS_KR.md",
     "pub": "09.09",
     "occurred": "8.30",
     "name": "코엠페이먼츠 (PG 결제 시스템)",
@@ -5823,7 +5823,7 @@
   },
   {
     "id": "INC-2026-0909-GOJIN-MOTORS",
-    "file": "INC-2026-0909-GOJIN-MOTORS_KR.md",
+    "file": "Korea/INC-2026-0909-GOJIN-MOTORS_KR.md",
     "pub": "09.09",
     "occurred": "9.6",
     "name": "고진모터스 (아우디 공식 딜러 사내 서버)",
@@ -5842,7 +5842,7 @@
   },
   {
     "id": "INC-2026-0906-WEVERSE",
-    "file": "INC-2026-0906-WEVERSE_KR.md",
+    "file": "Korea/INC-2026-0906-WEVERSE_KR.md",
     "pub": "09.06",
     "occurred": "미공개",
     "name": "위버스컴퍼니 (위버스)",
@@ -5861,7 +5861,7 @@
   },
   {
     "id": "INC-2026-0902-SK-INNOVATION",
-    "file": "INC-2026-0902-SK-INNOVATION_KR.md",
+    "file": "Korea/INC-2026-0902-SK-INNOVATION_KR.md",
     "pub": "09.02",
     "occurred": "미공개",
     "name": "SK이노베이션 (사내 업무 시스템)",
@@ -5880,7 +5880,7 @@
   },
   {
     "id": "INC-2026-0831-LOTTE-CHEMICAL",
-    "file": "INC-2026-0831-LOTTE-CHEMICAL_KR.md",
+    "file": "Korea/INC-2026-0831-LOTTE-CHEMICAL_KR.md",
     "pub": "08.31",
     "occurred": "8.27",
     "name": "롯데케미칼 (공사관리시스템 ECOMS)",
@@ -5899,7 +5899,7 @@
   },
   {
     "id": "INC-2026-0830-29CM",
-    "file": "INC-2026-0830-29CM_KR.md",
+    "file": "Korea/INC-2026-0830-29CM_KR.md",
     "pub": "08.30",
     "occurred": "8.27",
     "name": "무신사 (29CM)",
@@ -5918,7 +5918,7 @@
   },
   {
     "id": "INC-2026-0827-DAEHANG-HOSPITAL",
-    "file": "INC-2026-0827-DAEHANG-HOSPITAL_KR.md",
+    "file": "Korea/INC-2026-0827-DAEHANG-HOSPITAL_KR.md",
     "pub": "08.27",
     "occurred": "미공개",
     "name": "대항병원 (홈페이지)",
@@ -5937,7 +5937,7 @@
   },
   {
     "id": "INC-2026-0826-KCAT",
-    "file": "INC-2026-0826-KCAT_KR.md",
+    "file": "Korea/INC-2026-0826-KCAT_KR.md",
     "pub": "08.26",
     "occurred": "미공개",
     "name": "한국도심공항 (공식 홈페이지)",
@@ -5956,7 +5956,7 @@
   },
   {
     "id": "INC-2026-0825-MECROSS",
-    "file": "INC-2026-0825-MECROSS_KR.md",
+    "file": "Korea/INC-2026-0825-MECROSS_KR.md",
     "pub": "08.25",
     "occurred": "8.22",
     "name": "메크로스 (통합관리자 시스템)",
@@ -5975,7 +5975,7 @@
   },
   {
     "id": "INC-2026-0821-JUNGSANG-JLS",
-    "file": "INC-2026-0821-JUNGSANG-JLS_KR.md",
+    "file": "Korea/INC-2026-0821-JUNGSANG-JLS_KR.md",
     "pub": "08.21",
     "occurred": "8.17",
     "name": "정상제이엘에스 (정상어학원 회원 시스템)",
@@ -5994,7 +5994,7 @@
   },
   {
     "id": "INC-2026-0818-PLY",
-    "file": "INC-2026-0818-PLY_KR.md",
+    "file": "Korea/INC-2026-0818-PLY_KR.md",
     "pub": "08.18",
     "occurred": "8.14",
     "name": "플라이 (배달대행 재수탁사)",
@@ -6013,7 +6013,7 @@
   },
   {
     "id": "INC-2026-0817-POKEMON-CENTER",
-    "file": "INC-2026-0817-POKEMON-CENTER_KR.md",
+    "file": "global/INC-2026-0817-POKEMON-CENTER_KR.md",
     "pub": "08.17",
     "occurred": "7.30",
     "name": "포켓몬센터 영국·독일 온라인 스토어 (CEVA Logistics 경유, 영국·독일)",
@@ -6036,7 +6036,7 @@
   },
   {
     "id": "INC-2026-0815-SOGANG-UNIV",
-    "file": "INC-2026-0815-SOGANG-UNIV_KR.md",
+    "file": "Korea/INC-2026-0815-SOGANG-UNIV_KR.md",
     "pub": "08.15",
     "occurred": "8.11",
     "name": "서강대학교 (통합 로그인·포털 SAINT)",
@@ -6055,7 +6055,7 @@
   },
   {
     "id": "INC-2026-0810-VALVE-STEAM",
-    "file": "INC-2026-0810-VALVE-STEAM_KR.md",
+    "file": "global/INC-2026-0810-VALVE-STEAM_KR.md",
     "pub": "08.10",
     "occurred": "7.29~8.1",
     "name": "Valve (Steam 하드웨어 유럽 구매자, 미국)",
@@ -6078,7 +6078,7 @@
   },
   {
     "id": "INC-2026-0809-SOLMORO-CC",
-    "file": "INC-2026-0809-SOLMORO-CC_KR.md",
+    "file": "Korea/INC-2026-0809-SOLMORO-CC_KR.md",
     "pub": "08.09",
     "occurred": "미공개",
     "name": "한일레저 (솔모로CC)",
@@ -6097,7 +6097,7 @@
   },
   {
     "id": "INC-2026-0809-SAMPRO-TV",
-    "file": "INC-2026-0809-SAMPRO-TV_KR.md",
+    "file": "Korea/INC-2026-0809-SAMPRO-TV_KR.md",
     "pub": "08.09",
     "occurred": "미공개",
     "name": "이브로드캐스팅 (삼프로TV 앱)",
@@ -6116,7 +6116,7 @@
   },
   {
     "id": "INC-2026-0805-KUKJE-PHARMA",
-    "file": "INC-2026-0805-KUKJE-PHARMA_KR.md",
+    "file": "Korea/INC-2026-0805-KUKJE-PHARMA_KR.md",
     "pub": "08.05",
     "occurred": "미공개",
     "name": "국제약품 (사내 전산)",
@@ -6135,7 +6135,7 @@
   },
   {
     "id": "INC-2026-0730-CHEONRYONG-CC",
-    "file": "INC-2026-0730-CHEONRYONG-CC_KR.md",
+    "file": "Korea/INC-2026-0730-CHEONRYONG-CC_KR.md",
     "pub": "07.30",
     "occurred": "미공개",
     "name": "천룡컨트리클럽 (회원 시스템·홈페이지)",
@@ -6154,7 +6154,7 @@
   },
   {
     "id": "INC-2026-0728-TAKARA-TOMY-DM-APP",
-    "file": "INC-2026-0728-TAKARA-TOMY-DM-APP_KR.md",
+    "file": "global/INC-2026-0728-TAKARA-TOMY-DM-APP_KR.md",
     "pub": "07.28",
     "occurred": "2025.8.1",
     "name": "타카라토미 (듀얼 마스터즈 서포트 앱, 일본)",
@@ -6177,7 +6177,7 @@
   },
   {
     "id": "INC-2026-0728-MELLOMING",
-    "file": "INC-2026-0728-MELLOMING_KR.md",
+    "file": "Korea/INC-2026-0728-MELLOMING_KR.md",
     "pub": "07.28",
     "occurred": "7.27",
     "name": "멜로밍",
@@ -6196,7 +6196,7 @@
   },
   {
     "id": "INC-2026-0727-WEMADE-WEMIX",
-    "file": "INC-2026-0727-WEMADE-WEMIX_KR.md",
+    "file": "Korea/INC-2026-0727-WEMADE-WEMIX_KR.md",
     "pub": "07.27",
     "occurred": "7.26",
     "name": "위메이드 (위믹스재단 WEMIX$)",
@@ -6215,7 +6215,7 @@
   },
   {
     "id": "INC-2026-0726-CHAEVI",
-    "file": "INC-2026-0726-CHAEVI_KR.md",
+    "file": "Korea/INC-2026-0726-CHAEVI_KR.md",
     "pub": "07.26",
     "occurred": "미공개",
     "name": "채비 (전기차 충전 앱·회원 시스템)",
@@ -6234,7 +6234,7 @@
   },
   {
     "id": "INC-2026-0724-AFMC-PACS",
-    "file": "INC-2026-0724-AFMC-PACS_KR.md",
+    "file": "Korea/INC-2026-0724-AFMC-PACS_KR.md",
     "pub": "07.24",
     "occurred": "2025.11~12",
     "name": "국군의무사령부 (모바일 의료영상시스템 PACS)",
@@ -6253,7 +6253,7 @@
   },
   {
     "id": "INC-2026-0722-IITP",
-    "file": "INC-2026-0722-IITP_KR.md",
+    "file": "Korea/INC-2026-0722-IITP_KR.md",
     "pub": "07.22",
     "occurred": "6.10",
     "name": "정보통신기획평가원 (개인정보 접속기록관리 시스템 등 5개 시스템)",
@@ -6272,7 +6272,7 @@
   },
   {
     "id": "INC-2026-0720-MOFA-KNDA",
-    "file": "INC-2026-0720-MOFA-KNDA_KR.md",
+    "file": "Korea/INC-2026-0720-MOFA-KNDA_KR.md",
     "pub": "07.20",
     "occurred": "2025.4~2026.2",
     "name": "외교부 (국립외교원)",
@@ -6291,7 +6291,7 @@
   },
   {
     "id": "INC-2026-0711-NEWSYSTOCK",
-    "file": "INC-2026-0711-NEWSYSTOCK_KR.md",
+    "file": "Korea/INC-2026-0711-NEWSYSTOCK_KR.md",
     "pub": "07.11",
     "occurred": "3.3",
     "name": "뉴지스탁",
@@ -6310,7 +6310,7 @@
   },
   {
     "id": "INC-2026-0710-CRESOTI",
-    "file": "INC-2026-0710-CRESOTI_KR.md",
+    "file": "Korea/INC-2026-0710-CRESOTI_KR.md",
     "pub": "07.10",
     "occurred": "7.1",
     "name": "크레소티 (이지스캐너·팜다큐)",
@@ -6329,7 +6329,7 @@
   },
   {
     "id": "INC-2026-0630-PANELPOWER",
-    "file": "INC-2026-0630-PANELPOWER_KR.md",
+    "file": "Korea/INC-2026-0630-PANELPOWER_KR.md",
     "pub": "06.30",
     "occurred": "미공개",
     "name": "마크로밀엠브레인 (패널파워)",
@@ -6348,7 +6348,7 @@
   },
   {
     "id": "INC-2026-0626-KFIA-LMS",
-    "file": "INC-2026-0626-KFIA-LMS_KR.md",
+    "file": "Korea/INC-2026-0626-KFIA-LMS_KR.md",
     "pub": "06.26",
     "occurred": "미공개",
     "name": "한국식품산업협회 (교육 사이트 LMS)",
@@ -6367,7 +6367,7 @@
   },
   {
     "id": "INC-2026-0617-MSS-MODU-STARTUP",
-    "file": "INC-2026-0617-MSS-MODU-STARTUP_KR.md",
+    "file": "Korea/INC-2026-0617-MSS-MODU-STARTUP_KR.md",
     "pub": "06.17",
     "occurred": "6.15",
     "name": "중소벤처기업부·창업진흥원 (모두의 창업 플랫폼)",
@@ -6386,7 +6386,7 @@
   },
   {
     "id": "INC-2026-0615-NINTENDO-TINYPULSE",
-    "file": "INC-2026-0615-NINTENDO-TINYPULSE_KR.md",
+    "file": "global/INC-2026-0615-NINTENDO-TINYPULSE_KR.md",
     "pub": "06.15",
     "occurred": "6.13",
     "name": "닌텐도 오브 아메리카 (TinyPulse 직원 설문, 미국)",
@@ -6409,7 +6409,7 @@
   },
   {
     "id": "INC-2026-0611-DAY1-FASTCAMPUS",
-    "file": "INC-2026-0611-DAY1-FASTCAMPUS_KR.md",
+    "file": "Korea/INC-2026-0611-DAY1-FASTCAMPUS_KR.md",
     "pub": "06.11",
     "occurred": "5.9",
     "name": "데이원컴퍼니 (패스트캠퍼스)",
@@ -6428,7 +6428,7 @@
   },
   {
     "id": "INC-2026-0605-CU-POST",
-    "file": "INC-2026-0605-CU-POST_KR.md",
+    "file": "Korea/INC-2026-0605-CU-POST_KR.md",
     "pub": "06.05",
     "occurred": "미공개",
     "name": "BGF네트웍스 (CU 택배)",
@@ -6447,7 +6447,7 @@
   },
   {
     "id": "INC-2026-0604-VISUAL-ARTS",
-    "file": "INC-2026-0604-VISUAL-ARTS_KR.md",
+    "file": "global/INC-2026-0604-VISUAL-ARTS_KR.md",
     "pub": "06.04",
     "occurred": "4.19",
     "name": "비주얼아츠 (Key 『anemoi』, 일본)",
@@ -6470,7 +6470,7 @@
   },
   {
     "id": "INC-2026-0604-PLASTIC-SURGERY-0604",
-    "file": "INC-2026-0604-PLASTIC-SURGERY-0604_KR.md",
+    "file": "Korea/INC-2026-0604-PLASTIC-SURGERY-0604_KR.md",
     "pub": "06.04",
     "occurred": "미공개",
     "name": "국내 유명 성형외과 (실명 미공개, 환자 정보)",
@@ -6489,7 +6489,7 @@
   },
   {
     "id": "INC-2026-0603-TVING",
-    "file": "INC-2026-0603-TVING_KR.md",
+    "file": "Korea/INC-2026-0603-TVING_KR.md",
     "pub": "06.03",
     "occurred": "5.29~5.31",
     "name": "티빙",
@@ -6508,7 +6508,7 @@
   },
   {
     "id": "INC-2026-0521-1365-PORTAL",
-    "file": "INC-2026-0521-1365-PORTAL_KR.md",
+    "file": "Korea/INC-2026-0521-1365-PORTAL_KR.md",
     "pub": "05.21",
     "occurred": "5.19",
     "name": "행정안전부 (1365 자원봉사포털)",
@@ -6527,7 +6527,7 @@
   },
   {
     "id": "INC-2026-0511-SOOMGO",
-    "file": "INC-2026-0511-SOOMGO_KR.md",
+    "file": "Korea/INC-2026-0511-SOOMGO_KR.md",
     "pub": "05.11",
     "occurred": "4.27",
     "name": "브레이브모바일 (숨고)",
@@ -6546,7 +6546,7 @@
   },
   {
     "id": "INC-2026-0508-GFN-AM-GEFORCE-NOW",
-    "file": "INC-2026-0508-GFN-AM-GEFORCE-NOW_KR.md",
+    "file": "global/INC-2026-0508-GFN-AM-GEFORCE-NOW_KR.md",
     "pub": "05.08",
     "occurred": "3.20",
     "name": "GFN.am (지포스 나우 아르메니아 운영사, 아르메니아)",
@@ -6569,7 +6569,7 @@
   },
   {
     "id": "INC-2026-0418-LEE-N-LEE-CC",
-    "file": "INC-2026-0418-LEE-N-LEE-CC_KR.md",
+    "file": "Korea/INC-2026-0418-LEE-N-LEE-CC_KR.md",
     "pub": "04.18",
     "occurred": "2025.10.21",
     "name": "리앤리컨트리클럽 (홈페이지)",
@@ -6588,7 +6588,7 @@
   },
   {
     "id": "INC-2026-0417-MOFA-DDOS",
-    "file": "INC-2026-0417-MOFA-DDOS_KR.md",
+    "file": "Korea/INC-2026-0417-MOFA-DDOS_KR.md",
     "pub": "04.17",
     "occurred": "4.17",
     "name": "외교부 (DDoS)",
@@ -6607,7 +6607,7 @@
   },
   {
     "id": "INC-2026-0411-ROCKSTAR-GAMES",
-    "file": "INC-2026-0411-ROCKSTAR-GAMES_KR.md",
+    "file": "global/INC-2026-0411-ROCKSTAR-GAMES_KR.md",
     "pub": "04.11",
     "occurred": "",
     "name": "Rockstar Games (미국)",
@@ -6630,7 +6630,7 @@
   },
   {
     "id": "INC-2026-0409-SK-INNOVATION-ES",
-    "file": "INC-2026-0409-SK-INNOVATION-ES_KR.md",
+    "file": "Korea/INC-2026-0409-SK-INNOVATION-ES_KR.md",
     "pub": "04.09",
     "occurred": "2022.9.30",
     "name": "SK이노베이션 E&S (내부 서버)",
@@ -6649,7 +6649,7 @@
   },
   {
     "id": "INC-2026-0409-JOYCITY",
-    "file": "INC-2026-0409-JOYCITY_KR.md",
+    "file": "Korea/INC-2026-0409-JOYCITY_KR.md",
     "pub": "04.09",
     "occurred": "미공개",
     "name": "조이시티",
@@ -6668,7 +6668,7 @@
   },
   {
     "id": "INC-2026-0408-DAGLO",
-    "file": "INC-2026-0408-DAGLO_KR.md",
+    "file": "Korea/INC-2026-0408-DAGLO_KR.md",
     "pub": "04.08",
     "occurred": "3.22",
     "name": "액션파워 (다글로)",
@@ -6687,7 +6687,7 @@
   },
   {
     "id": "INC-2026-0327-MSI-LOAN",
-    "file": "INC-2026-0327-MSI-LOAN_KR.md",
+    "file": "Korea/INC-2026-0327-MSI-LOAN_KR.md",
     "pub": "03.27",
     "occurred": "2.13",
     "name": "엠에스아이대부 (내부 시스템)",
@@ -6706,7 +6706,7 @@
   },
   {
     "id": "INC-2026-0327-BAEMIN",
-    "file": "INC-2026-0327-BAEMIN_KR.md",
+    "file": "Korea/INC-2026-0327-BAEMIN_KR.md",
     "pub": "03.27",
     "occurred": "미공개",
     "name": "우아한형제들 (배달의민족)",
@@ -6725,7 +6725,7 @@
   },
   {
     "id": "INC-2026-0324-CATCH",
-    "file": "INC-2026-0324-CATCH_KR.md",
+    "file": "Korea/INC-2026-0324-CATCH_KR.md",
     "pub": "03.24",
     "occurred": "3.20~3.23",
     "name": "진학사 (캐치)",
@@ -6744,7 +6744,7 @@
   },
   {
     "id": "INC-2026-0322-NR-CAPITAL",
-    "file": "INC-2026-0322-NR-CAPITAL_KR.md",
+    "file": "Korea/INC-2026-0322-NR-CAPITAL_KR.md",
     "pub": "03.22",
     "occurred": "미공개",
     "name": "앤알캐피탈대부 (고객 관리 서버)",
@@ -6763,7 +6763,7 @@
   },
   {
     "id": "INC-2026-0312-SSF-SHOP",
-    "file": "INC-2026-0312-SSF-SHOP_KR.md",
+    "file": "Korea/INC-2026-0312-SSF-SHOP_KR.md",
     "pub": "03.12",
     "occurred": "3.11",
     "name": "삼성물산 (SSF샵)",
@@ -6782,7 +6782,7 @@
   },
   {
     "id": "INC-2026-0306-SUNWOO-COUPLENET",
-    "file": "INC-2026-0306-SUNWOO-COUPLENET_KR.md",
+    "file": "Korea/INC-2026-0306-SUNWOO-COUPLENET_KR.md",
     "pub": "03.06",
     "occurred": "3.4",
     "name": "선우 (결혼정보 서비스 커플닷넷)",
@@ -6801,7 +6801,7 @@
   },
   {
     "id": "INC-2026-0303-CLOUD-IMPERIUM",
-    "file": "INC-2026-0303-CLOUD-IMPERIUM_KR.md",
+    "file": "global/INC-2026-0303-CLOUD-IMPERIUM_KR.md",
     "pub": "03.03",
     "occurred": "1.21",
     "name": "Cloud Imperium Games (스타 시티즌, 영국)",
@@ -6824,7 +6824,7 @@
   },
   {
     "id": "INC-2026-0301-KYUNGHEE-UNIV",
-    "file": "INC-2026-0301-KYUNGHEE-UNIV_KR.md",
+    "file": "Korea/INC-2026-0301-KYUNGHEE-UNIV_KR.md",
     "pub": "03.01",
     "occurred": "2.12",
     "name": "경희대학교 (포털 인포21)",
@@ -6843,7 +6843,7 @@
   },
   {
     "id": "INC-2026-0204-PURE-SURFACE-TECH",
-    "file": "INC-2026-0204-PURE-SURFACE-TECH_KR.md",
+    "file": "Korea/INC-2026-0204-PURE-SURFACE-TECH_KR.md",
     "pub": "02.04",
     "occurred": "1.10",
     "name": "피에스테크놀러지 (Pure Surface Technology, ULVAC 한국 자회사)",
@@ -6862,7 +6862,7 @@
   },
   {
     "id": "INC-2026-0130-SEOUL-BIKE-DDAREUNGI",
-    "file": "INC-2026-0130-SEOUL-BIKE-DDAREUNGI_KR.md",
+    "file": "Korea/INC-2026-0130-SEOUL-BIKE-DDAREUNGI_KR.md",
     "pub": "01.30",
     "occurred": "2024.6.28",
     "name": "서울시설공단 (공공자전거 따릉이)",
@@ -6881,7 +6881,7 @@
   },
   {
     "id": "INC-2026-0129-KNUH-GANGWON",
-    "file": "INC-2026-0129-KNUH-GANGWON_KR.md",
+    "file": "Korea/INC-2026-0129-KNUH-GANGWON_KR.md",
     "pub": "01.29",
     "occurred": "1.26",
     "name": "강원대학교병원",
@@ -6900,7 +6900,7 @@
   },
   {
     "id": "INC-2026-0127-CNUH",
-    "file": "INC-2026-0127-CNUH_KR.md",
+    "file": "Korea/INC-2026-0127-CNUH_KR.md",
     "pub": "01.27",
     "occurred": "1.26",
     "name": "전남대학교병원",
@@ -6919,7 +6919,7 @@
   },
   {
     "id": "INC-2026-0112-KYOWON",
-    "file": "INC-2026-0112-KYOWON_KR.md",
+    "file": "Korea/INC-2026-0112-KYOWON_KR.md",
     "pub": "01.12",
     "occurred": "1.10",
     "name": "교원그룹",
@@ -6938,7 +6938,7 @@
   },
   {
     "id": "INC-2026-0105-INHA-UNIV",
-    "file": "INC-2026-0105-INHA-UNIV_KR.md",
+    "file": "Korea/INC-2026-0105-INHA-UNIV_KR.md",
     "pub": "01.05",
     "occurred": "2025.12.28",
     "name": "인하대학교 (학사정보시스템·대표 홈페이지)",

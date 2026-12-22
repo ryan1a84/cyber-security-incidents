@@ -1,6 +1,6 @@
 # [Deep Analysis] Wemade (위메이드) WEMIX Foundation (위믹스재단) WEMIX$ unauthorized minting (initialize re-call)
 
-> Incident record: [INC-2026-0727-WEMADE-WEMIX](../INC-2026-0727-WEMADE-WEMIX_EN.md) · Written as of 2026-12-15
+> Incident record: [INC-2026-0727-WEMADE-WEMIX](../Korea/INC-2026-0727-WEMADE-WEMIX_EN.md) · Written as of 2026-12-15
 
 | Field | Value |
 |---|---|

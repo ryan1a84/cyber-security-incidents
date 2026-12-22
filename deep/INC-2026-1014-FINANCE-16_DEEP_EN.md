@@ -1,6 +1,6 @@
 # [Deep Analysis] Compromise of Peripheral Systems at 16 Financial Companies (ARTEX)
 
-> Incident record: [INC-2026-1014-FINANCE-16](../INC-2026-1014-FINANCE-16_EN.md) · Written as of 2026-12-15
+> Incident record: [INC-2026-1014-FINANCE-16](../Korea/INC-2026-1014-FINANCE-16_EN.md) · Written as of 2026-12-15
 
 | Field | Value |
 |---|---|

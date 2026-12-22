@@ -1,6 +1,6 @@
 # [Deep Analysis] Leak at delivery agency sub-processor PLY (플라이) (claimed unauthenticated Firebase)
 
-> Incident record: [INC-2026-0818-PLY](../INC-2026-0818-PLY_EN.md) · Written as of 2026-12-15
+> Incident record: [INC-2026-0818-PLY](../Korea/INC-2026-0818-PLY_EN.md) · Written as of 2026-12-15
 
 | Field | Value |
 |---|---|

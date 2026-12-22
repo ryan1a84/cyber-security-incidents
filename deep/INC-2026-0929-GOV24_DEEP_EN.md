@@ -1,6 +1,6 @@
 # [Deep Analysis] Gov24 intrusion via the Kids Portal and memory dump leak
 
-> Incident record: [INC-2026-0929-GOV24](../INC-2026-0929-GOV24_EN.md) · Written as of 2026-12-15
+> Incident record: [INC-2026-0929-GOV24](../Korea/INC-2026-0929-GOV24_EN.md) · Written as of 2026-12-15
 
 | Field | Value |
 |---|---|

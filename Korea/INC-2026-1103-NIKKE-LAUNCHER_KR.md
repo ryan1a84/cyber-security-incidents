@@ -60,14 +60,14 @@
 - 설치 폴더 debug.log의 k2f_chan 문자열이 Lua 에이전트 실행 흔적입니다. [보도] ([BleepingComputer, NIKKE launcher hacked (2026.11.4)](https://www.bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware/))
 - 10월 24일부터 일부 PC에서 악성코드가 실제로 실행된 것으로 확인됐습니다. [보도] ([MTN, 시프트업 니케 해킹 의혹 확산 (2026.11.4)](https://news.mtn.co.kr/article/2026110410574629035))
 - 독립 연구자 MotherSphere의 GitHub 보고서로 드러났고, 11월 4일 02:30 수정본이 배포됐습니다. [보도] ([BleepingComputer, NIKKE launcher hacked (2026.11.4)](https://www.bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware/))
-- 심층 분석: [deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_KR.md](deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_KR.md)
+- 심층 분석: [deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_KR.md](../deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_KR.md)
 
 ## 3. 재발 방지 점검 포인트
 
 - **런처 원격 JS:** CDN에서 받은 JS는 서명·해시 검증을 통과해야 실행합니다.
 - **CDN 원본 파일:** 런처용 JS 해시 변경을 감시해 외부 제보 전에 잡습니다.
 - **런처 실행 권한:** 런처가 관리자 권한 없이 실행되게 바꿉니다.
-- 개발·운영·경영별 권고: [심층 분석 6장](deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_KR.md#6-탐지재발-방지-권고)
+- 개발·운영·경영별 권고: [심층 분석 6장](../deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_KR.md#6-탐지재발-방지-권고)
 
 ## 참고 자료
 

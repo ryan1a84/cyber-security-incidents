@@ -1,6 +1,6 @@
 # [심층 분석] 승리의 여신: 니케 PC 런처 변조 (CDN JS → LuaJIT 원격제어)
 
-> 사고 기록: [INC-2026-1103-NIKKE-LAUNCHER](../INC-2026-1103-NIKKE-LAUNCHER_KR.md) · 작성 기준일 2026-12-15
+> 사고 기록: [INC-2026-1103-NIKKE-LAUNCHER](../Korea/INC-2026-1103-NIKKE-LAUNCHER_KR.md) · 작성 기준일 2026-12-15
 
 | 항목 | 내용 |
 |---|---|

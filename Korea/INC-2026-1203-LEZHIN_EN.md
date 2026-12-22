@@ -32,13 +32,13 @@
 - The company said the leaked data was stored in a legacy repository unrelated to the current system. [Official] ([Money Today (published on Supple), Lezhin Entertainment confirms personal data leak (2026.12.3)](https://supple.kr/news/cmx6uy52s98amqv7i65lbk6d8))
 - It included 3.24 million records of users who signed up before June 2024 and about 49,000 customer inquiry records. [Official] ([Money Today (published on Supple), Lezhin Entertainment confirms personal data leak (2026.12.3)](https://supple.kr/news/cmx6uy52s98amqv7i65lbk6d8))
 - The company said it was re-reviewing its entire data transfer and storage history. [Official] ([Money Today (published on Supple), Lezhin Entertainment confirms personal data leak (2026.12.3)](https://supple.kr/news/cmx6uy52s98amqv7i65lbk6d8))
-- Deep analysis: [deep/INC-2026-1203-LEZHIN_DEEP_EN.md](deep/INC-2026-1203-LEZHIN_DEEP_EN.md)
+- Deep analysis: [deep/INC-2026-1203-LEZHIN_DEEP_EN.md](../deep/INC-2026-1203-LEZHIN_DEEP_EN.md)
 
 ## 3. Prevention Checkpoints
 
 - **Cause undisclosed:** First check public settings and access permissions of repositories used for cloud migration.
 - **Legacy repositories:** Add legacy repositories that have finished migration to the asset inventory and destroy them. (based on inferred path)
-- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](deep/INC-2026-1203-LEZHIN_DEEP_EN.md#6-detection-and-prevention-recommendations)
+- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](../deep/INC-2026-1203-LEZHIN_DEEP_EN.md#6-detection-and-prevention-recommendations)
 
 ## References
 

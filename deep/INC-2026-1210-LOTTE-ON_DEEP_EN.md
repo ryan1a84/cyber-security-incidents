@@ -1,6 +1,6 @@
 # [Deep Analysis] Lotte ON leak of 7.14 million members (abnormal system calls)
 
-> Incident record: [INC-2026-1210-LOTTE-ON](../INC-2026-1210-LOTTE-ON_EN.md) · Written as of 2026-12-15
+> Incident record: [INC-2026-1210-LOTTE-ON](../Korea/INC-2026-1210-LOTTE-ON_EN.md) · Written as of 2026-12-15
 
 | Field | Value |
 |---|---|

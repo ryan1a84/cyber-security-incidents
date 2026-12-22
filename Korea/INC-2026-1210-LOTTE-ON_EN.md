@@ -33,14 +33,14 @@
 - Due to technical limitations it could not identify the leaked items per customer, so it notified all possible items. [Official] ([Herald Economy, Lotte On suffers data breach affecting 7.14M (2026.12.10)](https://biz.heraldcorp.com/article/10965811))
 - Of the 7.14 million leaked, 3.36 million had only their connecting information (CI) leaked. [Official] ([Weekly Kyunghyang (주간경향), CI of 3.36 million Lotte ON users leaked (2026.12.13)](https://weekly.khan.co.kr/article/202612132228001))
 - Lotte ON did not answer specific questions such as whether CI was encrypted. [Reported] ([Weekly Kyunghyang, CI of 3.36 million Lotte ON users leaked (2026.12.13)](https://weekly.khan.co.kr/article/202612132228001))
-- Deep-dive analysis: [deep/INC-2026-1210-LOTTE-ON_DEEP_EN.md](deep/INC-2026-1210-LOTTE-ON_DEEP_EN.md)
+- Deep-dive analysis: [deep/INC-2026-1210-LOTTE-ON_DEEP_EN.md](../deep/INC-2026-1210-LOTTE-ON_DEEP_EN.md)
 
 ## 3. Prevention Checkpoints
 
 - **Login API:** Check for bypass paths that let a login pass through abnormal calls. (based on inferred path)
 - **Weekend monitoring:** Alert on abnormal login calls in real time, including on weekends.
 - **Building entrance door codes:** Delete building entrance door codes for orders whose delivery is complete.
-- Recommendations by Development/Operations/Management: [Deep-dive analysis Chapter 6](deep/INC-2026-1210-LOTTE-ON_DEEP_EN.md#6-detection-and-prevention-recommendations)
+- Recommendations by Development/Operations/Management: [Deep-dive analysis Chapter 6](../deep/INC-2026-1210-LOTTE-ON_DEEP_EN.md#6-detection-and-prevention-recommendations)
 
 ## References
 

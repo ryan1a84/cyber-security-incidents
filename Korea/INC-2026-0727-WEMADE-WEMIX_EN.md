@@ -36,14 +36,14 @@
 - DIOS and AMA were unused contracts slated for retirement under the WEMIX$ wind-down plan. [Official] ([Digital Today, WEMIX$ authority takeover caused by proxy contract initialize flaw (2026.7.30)](https://www.digitaltoday.co.kr/en/view/87476/wemix-dollar-authority-takeover-caused-by-proxy-contract-initialize-flaw))
 - Internal monitoring first caught the game token price anomaly and identified the attack address. [Official] ([Digital Today, WEMIX$ authority takeover caused by proxy contract initialize flaw (2026.7.30)](https://www.digitaltoday.co.kr/en/view/87476/wemix-dollar-authority-takeover-caused-by-proxy-contract-initialize-flaw))
 - The Chainlink CCIP bridge and Play Bridge were halted with Chainlink's cooperation. [Official] ([Digital Today, WEMIX$ authority takeover caused by proxy contract initialize flaw (2026.7.30)](https://www.digitaltoday.co.kr/en/view/87476/wemix-dollar-authority-takeover-caused-by-proxy-contract-initialize-flaw))
-- Deep analysis: [deep/INC-2026-0727-WEMADE-WEMIX_DEEP_EN.md](deep/INC-2026-0727-WEMADE-WEMIX_DEEP_EN.md)
+- Deep analysis: [deep/INC-2026-0727-WEMADE-WEMIX_DEEP_EN.md](../deep/INC-2026-0727-WEMADE-WEMIX_DEEP_EN.md)
 
 ## 3. Prevention Checkpoints
 
 - **Proxy initialization:** Verify that initialize cannot be called again after an upgrade.
 - **Admin address:** Get real-time alerts on contract admin address changes.
 - **Unused contracts:** Revoke admin and minting authority on contracts slated for retirement first.
-- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](deep/INC-2026-0727-WEMADE-WEMIX_DEEP_EN.md#6-detection-and-prevention-recommendations)
+- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](../deep/INC-2026-0727-WEMADE-WEMIX_DEEP_EN.md#6-detection-and-prevention-recommendations)
 
 ## References
 

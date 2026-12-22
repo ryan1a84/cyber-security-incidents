@@ -1,6 +1,6 @@
 # [Deep Analysis] Weverse payment information API breach (423,000 accounts)
 
-> Incident record: [INC-2026-0906-WEVERSE](../INC-2026-0906-WEVERSE_EN.md) · Written as of 2026-12-15
+> Incident record: [INC-2026-0906-WEVERSE](../Korea/INC-2026-0906-WEVERSE_EN.md) · Written as of 2026-12-15
 
 | Field | Value |
 |---|---|

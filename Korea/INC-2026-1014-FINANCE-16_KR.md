@@ -61,14 +61,14 @@
 - 공격자 서버의 열린 디렉터리에서 세션 기록·설정·메모리 파일이 노출됐습니다. [추정] ([CrowdStrike, Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance (2026.10.7)](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/))
 - Recorded Future는 행위자를 TAG-217로 추적하며 8월 17일부터 인프라 시험·스캔을 했다고 봤습니다. [추정] ([Recorded Future, TAG-217 Targets South Korean Financial Services with ARTEX](https://www.recordedfuture.com/blog/tag-217-artex-south-korean-banks))
 - 두 업체 모두 금전 목적의 중국어 사용자로 보되 특정 그룹으로 귀속하지 않았습니다. [추정] ([Recorded Future, TAG-217 Targets South Korean Financial Services with ARTEX](https://www.recordedfuture.com/blog/tag-217-artex-south-korean-banks))
-- 심층 분석: [deep/INC-2026-1014-FINANCE-16_DEEP_KR.md](deep/INC-2026-1014-FINANCE-16_DEEP_KR.md)
+- 심층 분석: [deep/INC-2026-1014-FINANCE-16_DEEP_KR.md](../deep/INC-2026-1014-FINANCE-16_DEEP_KR.md)
 
 ## 4. 재발 방지 점검 포인트
 
 - **모집인 조회 서비스:** 본인확인을 마친 고객만 조회되게 서버에서 검증합니다.
 - **개발 테스트 페이지:** 운영 오픈 전에 무인증 테스트 페이지를 지웁니다.
 - **외부 노출 페이지:** 고객 식별값을 바꿔 가는 반복 조회를 실시간 탐지합니다.
-- 개발·운영·경영별 권고: [심층 분석 6장](deep/INC-2026-1014-FINANCE-16_DEEP_KR.md#6-탐지재발-방지-권고)
+- 개발·운영·경영별 권고: [심층 분석 6장](../deep/INC-2026-1014-FINANCE-16_DEEP_KR.md#6-탐지재발-방지-권고)
 
 ## 참고 자료
 

@@ -1,6 +1,6 @@
 # [Deep Analysis] Newgem Studio (뉴젬스튜디오) TBH: Taskbar Hero (leak via management tool of an external game server service)
 
-> Incident record: [INC-2026-1112-NEWGEMS-TBH](../INC-2026-1112-NEWGEMS-TBH_EN.md) · Written as of 2026-12-15
+> Incident record: [INC-2026-1112-NEWGEMS-TBH](../Korea/INC-2026-1112-NEWGEMS-TBH_EN.md) · Written as of 2026-12-15
 
 | Field | Value |
 |---|---|

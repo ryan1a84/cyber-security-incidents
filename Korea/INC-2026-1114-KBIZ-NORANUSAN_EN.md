@@ -32,14 +32,14 @@
 - Queried items included even bank account numbers, business registration numbers and payment history. [Official] ([Supple, Yellow Umbrella personal data of 362,000 people leaked [Roundup] (2026.11)](https://supple.kr/news/cmwltzkak1z4atevd19r55a9x))
 - After blocking the attack IPs, it analyzed the attack records and strengthened access control on the lookup screen. [Official] ([Supple, Yellow Umbrella personal data of 362,000 people leaked [Roundup] (2026.11)](https://supple.kr/news/cmwltzkak1z4atevd19r55a9x))
 - The Korea Federation of SMEs' first notice gave November 11 as the date of abnormal access. [Reported] ([Money Today Network (머니투데이방송), Signs of Yellow Umbrella personal data leak (2026.11.14)](https://news.mtn.co.kr/article/2026111416393615682))
-- Deep analysis: [deep/INC-2026-1114-KBIZ-NORANUSAN_DEEP_EN.md](deep/INC-2026-1114-KBIZ-NORANUSAN_DEEP_EN.md)
+- Deep analysis: [deep/INC-2026-1114-KBIZ-NORANUSAN_DEEP_EN.md](../deep/INC-2026-1114-KBIZ-NORANUSAN_DEEP_EN.md)
 
 ## 3. Prevention Checkpoints
 
 - **Lookup screen:** Verify that the lookup screen returns only the logged-in subscriber's own information. (based on inferred path)
 - **Cross-lookups:** Catch, with real-time alerts, patterns where one account queries multiple subscribers. (based on inferred path)
 - **Account exposure:** Mask bank account numbers and business registration numbers on the lookup screen.
-- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](deep/INC-2026-1114-KBIZ-NORANUSAN_DEEP_EN.md#6-detection-and-prevention-recommendations)
+- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](../deep/INC-2026-1114-KBIZ-NORANUSAN_DEEP_EN.md#6-detection-and-prevention-recommendations)
 
 ## References
 

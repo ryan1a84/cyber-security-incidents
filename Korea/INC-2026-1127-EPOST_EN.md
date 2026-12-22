@@ -39,14 +39,14 @@
 - The non-member login service was suspended temporarily along with that service. [Official] ([Segye Ilbo (세계일보), Helpless against public, financial and telecom hacking (2026.11.30)](https://www.segye.com/newsView/20261130519376))
 - It said the security vulnerability was fixed through an emergency inspection by the Ministry of Science and ICT (MSIT). [Official] ([Yonhap News (연합뉴스) (posted by Korean Center), Korea Post completes leak notification, strengthens checks (2026.12)](https://www.koreancenter.or.kr/news/articleView.html?idxno=1447795))
 - The government decided to fully rebuild the Internet Post Office. [Official] ([Yonhap News (posted by Korean Center), Korea Post completes leak notification, strengthens checks (2026.12)](https://www.koreancenter.or.kr/news/articleView.html?idxno=1447795))
-- Deep analysis: [deep/INC-2026-1127-EPOST_DEEP_EN.md](deep/INC-2026-1127-EPOST_DEEP_EN.md)
+- Deep analysis: [deep/INC-2026-1127-EPOST_DEEP_EN.md](../deep/INC-2026-1127-EPOST_DEEP_EN.md)
 
 ## 4. Prevention Checkpoints
 
 - **Delivery location change:** Require recipient verification and per-IP lookup limits for non-member lookups. (based on inferred path)
 - **Registered mail lookup volume:** Detect bulk lookups of recipient information from overseas IPs the same day.
 - **Lookup responses:** Return only the recipient information strictly needed on the delivery location change screen.
-- Recommendations by Development/Operations/Management: [Deep analysis chapter 6](deep/INC-2026-1127-EPOST_DEEP_EN.md#6-detection-and-prevention-recommendations)
+- Recommendations by Development/Operations/Management: [Deep analysis chapter 6](../deep/INC-2026-1127-EPOST_DEEP_EN.md#6-detection-and-prevention-recommendations)
 
 ## References
 

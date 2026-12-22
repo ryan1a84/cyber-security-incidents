@@ -34,13 +34,13 @@
 - The developer strengthened security on all developer accounts with access to the game server. [Official] ([4Gamers, Task Bar Hero player data leak (玩家資料外洩) (2026.11.12)](https://www.4gamers.com.tw/news/detail/83268/task-bar-hero-player-data-breach))
 - Exposed items also included motherboard model, computer name and account status (sanctioned/deleted). [Official] ([Gaming ST, Task Bar Hero information leak (2026.11)](https://gaming-st.com/pc-games/taskbar-hero-data-breach-scam-guide/))
 - The developer warned that the data could be used for scams impersonating operators and urged caution with Steam friend requests and trade offers. [Official] ([4Gamers, Task Bar Hero player data leak (2026.11.12)](https://www.4gamers.com.tw/news/detail/83268/task-bar-hero-player-data-breach))
-- Deep analysis: [deep/INC-2026-1112-NEWGEMS-TBH_DEEP_EN.md](deep/INC-2026-1112-NEWGEMS-TBH_DEEP_EN.md)
+- Deep analysis: [deep/INC-2026-1112-NEWGEMS-TBH_DEEP_EN.md](../deep/INC-2026-1112-NEWGEMS-TBH_DEEP_EN.md)
 
 ## 3. Prevention Checkpoints
 
 - **BaaS management tool:** Verify the provider's management tool access controls and patch history at contract time.
 - **User data exfiltration:** Receive alerts on bulk downloads of user data from the BaaS.
-- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](deep/INC-2026-1112-NEWGEMS-TBH_DEEP_EN.md#6-detection-and-prevention-recommendations)
+- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](../deep/INC-2026-1112-NEWGEMS-TBH_DEEP_EN.md#6-detection-and-prevention-recommendations)
 
 ## References
 

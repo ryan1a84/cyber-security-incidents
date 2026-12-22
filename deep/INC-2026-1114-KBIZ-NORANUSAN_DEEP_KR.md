@@ -1,6 +1,6 @@
 # [심층 분석] 중소기업중앙회 노란우산 홈페이지 조회 화면 유출
 
-> 사고 기록: [INC-2026-1114-KBIZ-NORANUSAN](../INC-2026-1114-KBIZ-NORANUSAN_KR.md) · 작성 기준일 2026-12-15
+> 사고 기록: [INC-2026-1114-KBIZ-NORANUSAN](../Korea/INC-2026-1114-KBIZ-NORANUSAN_KR.md) · 작성 기준일 2026-12-15
 
 | 항목 | 내용 |
 |---|---|

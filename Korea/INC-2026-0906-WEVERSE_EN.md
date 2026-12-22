@@ -34,14 +34,14 @@
 - Authorities are investigating on the view that the hacker accessed a payment-related API and extracted the data. [Reported] ([Money Today (머니투데이) (via Supple), Musinsa, Gangnam Unni, Weverse: "this" is where they were breached (2026.9.28)](https://supple.kr/news/cmul7y9r6000m50cgcziuqb0l))
 - The company said it would remove internal identifiers from externally exposed data and strengthen its deployment process. [Official] ([Bitdefender, Weverse data breach affects 422,584 user accounts (2026.9.7)](https://www.bitdefender.com/en-us/blog/hotforsecurity/weverse-data-breach-422584-users))
 - Classification change (2026-12-15): Initial access path Direct web/API attack (inferred) → Direct web/API attack
-- Deep analysis: [deep/INC-2026-0906-WEVERSE_DEEP_EN.md](deep/INC-2026-0906-WEVERSE_DEEP_EN.md)
+- Deep analysis: [deep/INC-2026-0906-WEVERSE_DEEP_EN.md](../deep/INC-2026-0906-WEVERSE_DEEP_EN.md)
 
 ## 3. Prevention Checkpoints
 
 - **Payment API:** Check on the server that the payment history API returns only the requesting account's history. (based on inferred path)
 - **Payment API query volume:** Detect bulk payment history queries from a single source before an outside tip arrives.
 - **Internal identifiers:** Remove internal identifiers from external API responses.
-- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](deep/INC-2026-0906-WEVERSE_DEEP_EN.md#6-detection-and-prevention-recommendations)
+- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](../deep/INC-2026-0906-WEVERSE_DEEP_EN.md#6-detection-and-prevention-recommendations)
 
 ## References
 

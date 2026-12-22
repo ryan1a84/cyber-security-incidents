@@ -1,6 +1,6 @@
 # [Deep Analysis] Lezhin Comics Legacy Storage Leak (during cloud migration)
 
-> Incident record: [INC-2026-1203-LEZHIN](../INC-2026-1203-LEZHIN_EN.md) · Written as of 2026-12-15
+> Incident record: [INC-2026-1203-LEZHIN](../Korea/INC-2026-1203-LEZHIN_EN.md) · Written as of 2026-12-15
 
 | Field | Value |
 |---|---|

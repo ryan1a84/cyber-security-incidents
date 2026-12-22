@@ -33,14 +33,14 @@
 - 기술적 한계로 고객별 유출 항목을 특정하지 못해 가능 항목을 모두 통지했습니다. [공식] ([헤럴드경제, Lotte On suffers data breach affecting 7.14M (2026.12.10)](https://biz.heraldcorp.com/article/10965811))
 - 유출 714만 명 중 336만 명은 연계정보(CI)만 나갔습니다. [공식] ([주간경향, 롯데온 336만 명 CI 유출 (2026.12.13)](https://weekly.khan.co.kr/article/202612132228001))
 - 롯데온은 CI 암호화 여부 등 구체 질의에 답하지 않았습니다. [보도] ([주간경향, 롯데온 336만 명 CI 유출 (2026.12.13)](https://weekly.khan.co.kr/article/202612132228001))
-- 심층 분석: [deep/INC-2026-1210-LOTTE-ON_DEEP_KR.md](deep/INC-2026-1210-LOTTE-ON_DEEP_KR.md)
+- 심층 분석: [deep/INC-2026-1210-LOTTE-ON_DEEP_KR.md](../deep/INC-2026-1210-LOTTE-ON_DEEP_KR.md)
 
 ## 3. 재발 방지 점검 포인트
 
 - **로그인 API:** 비정상 호출로 로그인이 통과되는 우회 경로를 점검합니다. (추정 경로 기준)
 - **주말 관제:** 주말에도 로그인 이상 호출을 실시간으로 알립니다.
 - **공동현관 비밀번호:** 배송이 끝난 주문의 공동현관 비밀번호는 지웁니다.
-- 개발·운영·경영별 권고: [심층 분석 6장](deep/INC-2026-1210-LOTTE-ON_DEEP_KR.md#6-탐지재발-방지-권고)
+- 개발·운영·경영별 권고: [심층 분석 6장](../deep/INC-2026-1210-LOTTE-ON_DEEP_KR.md#6-탐지재발-방지-권고)
 
 ## 참고 자료
 

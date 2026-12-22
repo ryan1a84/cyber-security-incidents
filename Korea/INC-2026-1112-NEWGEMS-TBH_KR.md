@@ -34,13 +34,13 @@
 - 개발사는 게임 서버에 접근 가능한 개발자 계정 전체에 보안을 강화했습니다. [공식] ([4Gamers, Task Bar Hero 玩家資料外洩 (2026.11.12)](https://www.4gamers.com.tw/news/detail/83268/task-bar-hero-player-data-breach))
 - 노출 항목에는 메인보드 모델·컴퓨터 이름, 계정 상태(제재·삭제)도 포함됐습니다. [공식] ([게이밍ST, タスクバーヒーローの情報漏えい (2026.11)](https://gaming-st.com/pc-games/taskbar-hero-data-breach-scam-guide/))
 - 개발사는 운영자 사칭 사기에 쓰일 수 있다며 스팀 친구신청·거래 제안 주의를 당부했습니다. [공식] ([4Gamers, Task Bar Hero 玩家資料外洩 (2026.11.12)](https://www.4gamers.com.tw/news/detail/83268/task-bar-hero-player-data-breach))
-- 심층 분석: [deep/INC-2026-1112-NEWGEMS-TBH_DEEP_KR.md](deep/INC-2026-1112-NEWGEMS-TBH_DEEP_KR.md)
+- 심층 분석: [deep/INC-2026-1112-NEWGEMS-TBH_DEEP_KR.md](../deep/INC-2026-1112-NEWGEMS-TBH_DEEP_KR.md)
 
 ## 3. 재발 방지 점검 포인트
 
 - **BaaS 관리 도구:** 공급사 관리 도구의 접근 통제와 패치 이력을 계약 때 확인합니다.
 - **이용자 데이터 반출:** BaaS의 이용자 데이터 대량 다운로드를 알림으로 받습니다.
-- 개발·운영·경영별 권고: [심층 분석 6장](deep/INC-2026-1112-NEWGEMS-TBH_DEEP_KR.md#6-탐지재발-방지-권고)
+- 개발·운영·경영별 권고: [심층 분석 6장](../deep/INC-2026-1112-NEWGEMS-TBH_DEEP_KR.md#6-탐지재발-방지-권고)
 
 ## 참고 자료
 

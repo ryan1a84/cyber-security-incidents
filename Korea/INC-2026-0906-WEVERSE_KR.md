@@ -34,14 +34,14 @@
 - 해커가 결제 관련 API에 접근해 정보를 빼낸 것으로 보고 당국이 조사 중입니다. [보도] ([머니투데이(서플 게재), 무신사·강남언니·위버스 '이곳'이 뚫렸다 (2026.9.28)](https://supple.kr/news/cmul7y9r6000m50cgcziuqb0l))
 - 외부 노출 데이터에서 내부 식별자를 빼고 배포 절차를 강화하겠다고 밝혔습니다. [공식] ([Bitdefender, Weverse data breach affects 422,584 user accounts (2026.9.7)](https://www.bitdefender.com/en-us/blog/hotforsecurity/weverse-data-breach-422584-users))
 - 분류 변경(2026-12-15): 최초 침투 경로 웹·API 직접 공략 (추정) → 웹·API 직접 공략
-- 심층 분석: [deep/INC-2026-0906-WEVERSE_DEEP_KR.md](deep/INC-2026-0906-WEVERSE_DEEP_KR.md)
+- 심층 분석: [deep/INC-2026-0906-WEVERSE_DEEP_KR.md](../deep/INC-2026-0906-WEVERSE_DEEP_KR.md)
 
 ## 3. 재발 방지 점검 포인트
 
 - **결제 API:** 결제내역 API가 요청 계정의 내역만 돌려주는지 서버에서 확인합니다. (추정 경로 기준)
 - **결제 API 조회량:** 한 출처의 결제내역 대량 조회를 외부 제보 전에 탐지합니다.
 - **내부식별번호:** 외부 API 응답에서 내부식별번호를 뺍니다.
-- 개발·운영·경영별 권고: [심층 분석 6장](deep/INC-2026-0906-WEVERSE_DEEP_KR.md#6-탐지재발-방지-권고)
+- 개발·운영·경영별 권고: [심층 분석 6장](../deep/INC-2026-0906-WEVERSE_DEEP_KR.md#6-탐지재발-방지-권고)
 
 ## 참고 자료
 

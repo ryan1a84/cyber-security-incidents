@@ -38,14 +38,14 @@
 
 - The intrusion method and vulnerability type are undisclosed.
   - Where we looked: BizWatch (비즈워치) (12.9); Kyunghyang Shinmun (경향신문) (12.8); ZDNet Korea (지디넷코리아) (12.9); SBS Biz on FSS on-site inspection; 2 articles republished by Korean Center — how owner data leaked and the collection period are undisclosed; only the Financial Supervisory Service (FSS) on-site inspection of 12.10~16 additionally confirmed
-- Deep analysis: [deep/INC-2026-1208-HYUNDAI-CARD_DEEP_EN.md](deep/INC-2026-1208-HYUNDAI-CARD_DEEP_EN.md)
+- Deep analysis: [deep/INC-2026-1208-HYUNDAI-CARD_DEEP_EN.md](../deep/INC-2026-1208-HYUNDAI-CARD_DEEP_EN.md)
 
 ## 4. Prevention Checkpoints
 
 - **Reward rate lookup page:** Put per-IP and per-session lookup volume limits on non-login lookups.
 - **Non-login lookup volume:** Detect automated mass lookups from bypass IPs by lookup pattern.
 - **Lookup responses:** Do not include owner contacts, addresses or accounts that the screen does not need in responses.
-- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](deep/INC-2026-1208-HYUNDAI-CARD_DEEP_EN.md#6-detection-and-prevention-recommendations)
+- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](../deep/INC-2026-1208-HYUNDAI-CARD_DEEP_EN.md#6-detection-and-prevention-recommendations)
 
 ## References
 

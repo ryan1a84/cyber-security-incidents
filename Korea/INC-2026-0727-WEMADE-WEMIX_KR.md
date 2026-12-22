@@ -36,14 +36,14 @@
 - DIOS·AMA는 WEMIX$ 정리 계획으로 폐기 예정인 미사용 컨트랙트였습니다. [공식] ([디지털투데이, WEMIX$ authority takeover caused by proxy contract initialize flaw (2026.7.30)](https://www.digitaltoday.co.kr/en/view/87476/wemix-dollar-authority-takeover-caused-by-proxy-contract-initialize-flaw))
 - 게임 토큰 가격 이상을 내부 모니터링이 먼저 잡아 공격 주소를 찾았습니다. [공식] ([디지털투데이, WEMIX$ authority takeover caused by proxy contract initialize flaw (2026.7.30)](https://www.digitaltoday.co.kr/en/view/87476/wemix-dollar-authority-takeover-caused-by-proxy-contract-initialize-flaw))
 - Chainlink CCIP 브리지와 Play Bridge를 Chainlink 협조로 멈췄습니다. [공식] ([디지털투데이, WEMIX$ authority takeover caused by proxy contract initialize flaw (2026.7.30)](https://www.digitaltoday.co.kr/en/view/87476/wemix-dollar-authority-takeover-caused-by-proxy-contract-initialize-flaw))
-- 심층 분석: [deep/INC-2026-0727-WEMADE-WEMIX_DEEP_KR.md](deep/INC-2026-0727-WEMADE-WEMIX_DEEP_KR.md)
+- 심층 분석: [deep/INC-2026-0727-WEMADE-WEMIX_DEEP_KR.md](../deep/INC-2026-0727-WEMADE-WEMIX_DEEP_KR.md)
 
 ## 3. 재발 방지 점검 포인트
 
 - **프록시 초기화:** 업그레이드 뒤 initialize가 다시 호출되지 않는지 검증합니다.
 - **관리자 주소:** 컨트랙트 관리자 주소 변경을 실시간 경보로 받습니다.
 - **미사용 컨트랙트:** 폐기 예정 컨트랙트의 관리자·발행 권한부터 회수합니다.
-- 개발·운영·경영별 권고: [심층 분석 6장](deep/INC-2026-0727-WEMADE-WEMIX_DEEP_KR.md#6-탐지재발-방지-권고)
+- 개발·운영·경영별 권고: [심층 분석 6장](../deep/INC-2026-0727-WEMADE-WEMIX_DEEP_KR.md#6-탐지재발-방지-권고)
 
 ## 참고 자료
 

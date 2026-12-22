@@ -1,6 +1,6 @@
 # [심층 분석] 위메이드 위믹스재단 WEMIX$ 부정 발행 (initialize 재호출)
 
-> 사고 기록: [INC-2026-0727-WEMADE-WEMIX](../INC-2026-0727-WEMADE-WEMIX_KR.md) · 작성 기준일 2026-12-15
+> 사고 기록: [INC-2026-0727-WEMADE-WEMIX](../Korea/INC-2026-0727-WEMADE-WEMIX_KR.md) · 작성 기준일 2026-12-15
 
 | 항목 | 내용 |
 |---|---|

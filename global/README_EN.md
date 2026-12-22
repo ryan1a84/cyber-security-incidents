@@ -2,7 +2,7 @@
 
 # 2026 Overseas Security Incident Records (per incident)
 
-These records store, one per incident, the overseas incidents used in the Chapter 5 comparison and Appendix C of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)". Overseas game company incidents are kept in the parent folder together with domestic game companies.
+These records store, one per incident, the overseas incidents used in the Chapter 5 comparison and Appendix C of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)". The 23 overseas game company records are also in this folder; they are listed with domestic incidents in the [parent README](../README_EN.md) table.
 
 - 422 overseas incidents: North America 152, Asia-Pacific/Middle East 117, Europe 97, Campaign 56
 - Record date: 2026-12-16 (by disclosure date, newest first)

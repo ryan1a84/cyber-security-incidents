@@ -1,6 +1,6 @@
 # [Deep Analysis] Kyowon Group (교원그룹) Ransomware (via exposed server, about 600 virtual servers)
 
-> Incident record: [INC-2026-0112-KYOWON](../INC-2026-0112-KYOWON_EN.md) · Written as of 2026-12-15
+> Incident record: [INC-2026-0112-KYOWON](../Korea/INC-2026-0112-KYOWON_EN.md) · Written as of 2026-12-15
 
 | Field | Value |
 |---|---|

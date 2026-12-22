@@ -36,14 +36,14 @@
 - Some logs were deleted during the attack, delaying damage assessment. [Reported] ([Byline Network (바이라인네트워크), Signs of leakage in Kyowon Group traffic analysis (2026.1.13)](https://byline.network/2026/01/13-587/))
 - The 80GB figure was an error from summing per-IP cumulative values in firewall logs; reanalysis found 2GB. [Reported] ([Money Today (머니투데이), Gumon/Kyowon hacked data is 3% of first report (2026.2.8)](https://www.mt.co.kr/policy/2026/02/08/2026020516314178968))
 - Reclassification (2026-12-15): Initial access path Undisclosed → Direct web/API attack (inferred), Failed control Undisclosed → Assets/data (inferred), Attack cost Unknown → Low (inferred)
-- Deep analysis: [deep/INC-2026-0112-KYOWON_DEEP_EN.md](deep/INC-2026-0112-KYOWON_DEEP_EN.md)
+- Deep analysis: [deep/INC-2026-0112-KYOWON_DEEP_EN.md](../deep/INC-2026-0112-KYOWON_DEEP_EN.md)
 
 ## 3. Prevention Checkpoints
 
 - **Externally exposed ports:** Inventory all server ports open to the internet and close them. (based on inferred path)
 - **Log retention:** Ship firewall and server logs to a separate store the attacker cannot delete.
 - **Affiliate network:** Allow access between affiliate networks only on the segments that need it. (based on inferred path)
-- Recommendations by Development/Operations/Management: [Deep analysis, Chapter 6](deep/INC-2026-0112-KYOWON_DEEP_EN.md#6-detection-and-prevention-recommendations)
+- Recommendations by Development/Operations/Management: [Deep analysis, Chapter 6](../deep/INC-2026-0112-KYOWON_DEEP_EN.md#6-detection-and-prevention-recommendations)
 
 ## References
 

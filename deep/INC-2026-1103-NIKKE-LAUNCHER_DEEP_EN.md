@@ -1,6 +1,6 @@
 # [Deep Analysis] GODDESS OF VICTORY: NIKKE (승리의 여신: 니케) PC Launcher Tampering (CDN JS → LuaJIT Remote Control)
 
-> Incident record: [INC-2026-1103-NIKKE-LAUNCHER](../INC-2026-1103-NIKKE-LAUNCHER_EN.md) · As of 2026-12-15
+> Incident record: [INC-2026-1103-NIKKE-LAUNCHER](../Korea/INC-2026-1103-NIKKE-LAUNCHER_EN.md) · As of 2026-12-15
 
 | Field | Value |
 |---|---|

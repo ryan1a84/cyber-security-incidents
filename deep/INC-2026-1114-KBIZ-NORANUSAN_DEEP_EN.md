@@ -1,6 +1,6 @@
 # [Deep Analysis] Korea Federation of SMEs (중소기업중앙회) Yellow Umbrella (노란우산) website lookup screen leak
 
-> Incident record: [INC-2026-1114-KBIZ-NORANUSAN](../INC-2026-1114-KBIZ-NORANUSAN_EN.md) · Written as of 2026-12-15
+> Incident record: [INC-2026-1114-KBIZ-NORANUSAN](../Korea/INC-2026-1114-KBIZ-NORANUSAN_EN.md) · Written as of 2026-12-15
 
 | Field | Value |
 |---|---|

@@ -60,14 +60,14 @@
 - The k2f_chan string in debug.log in the install folder is a trace of the Lua agent running. [Reported] ([BleepingComputer, NIKKE launcher hacked (2026.11.4)](https://www.bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware/))
 - The malware was confirmed to have actually run on some PCs from October 24. [Reported] ([MTN, Shift Up NIKKE hacking suspicions spread (2026.11.4)](https://news.mtn.co.kr/article/2026110410574629035))
 - It came to light through a GitHub report by independent researcher MotherSphere, and a fixed version was released at 02:30 on November 4. [Reported] ([BleepingComputer, NIKKE launcher hacked (2026.11.4)](https://www.bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware/))
-- Deep analysis: [deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_EN.md](deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_EN.md)
+- Deep analysis: [deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_EN.md](../deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_EN.md)
 
 ## 3. Prevention Checkpoints
 
 - **Launcher remote JS:** JS fetched from the CDN must pass signature/hash verification before it runs.
 - **Original CDN files:** Monitor hash changes to launcher JS to catch tampering before an external tip.
 - **Launcher privileges:** Change the launcher to run without administrator privileges.
-- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_EN.md#6-detection-and-prevention-recommendations)
+- Recommendations by Development/Operations/Management: [Deep analysis Chapter 6](../deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_EN.md#6-detection-and-prevention-recommendations)
 
 ## References
 

@@ -1,6 +1,6 @@
 # [Deep Analysis] Hyundai Card (현대카드) Merchant Owner Data Leak (bulk collection from a no-login lookup page)
 
-> Incident record: [INC-2026-1208-HYUNDAI-CARD](../INC-2026-1208-HYUNDAI-CARD_EN.md) · Written as of 2026-12-15
+> Incident record: [INC-2026-1208-HYUNDAI-CARD](../Korea/INC-2026-1208-HYUNDAI-CARD_EN.md) · Written as of 2026-12-15
 
 | Field | Value |
 |---|---|

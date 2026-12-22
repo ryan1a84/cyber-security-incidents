@@ -1,6 +1,6 @@
 # [Deep Analysis] SOOP (숲) SOOPTORE (숲토어) partner management function SQL injection (integration token exposure)
 
-> Incident record: [INC-2026-1209-SOOP](../INC-2026-1209-SOOP_EN.md) · Written as of 2026-12-15
+> Incident record: [INC-2026-1209-SOOP](../Korea/INC-2026-1209-SOOP_EN.md) · Written as of 2026-12-15
 
 | Field | Value |
 |---|---|
