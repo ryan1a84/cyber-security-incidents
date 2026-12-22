@@ -2,13 +2,13 @@
 
 # 2026 Security Incident Records (per incident)
 
-These records split the 373 incidents in the Chapter 2 table and the 422 overseas incidents in Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident.
+These records split the 382 incidents in the Chapter 2 table and the 422 overseas incidents in Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident.
 
-- 334 domestic, 16 domestic game companies, 23 overseas game companies (list below)
+- 342 domestic, 16 domestic game companies, 24 overseas game companies (list below)
 - The list of 422 overseas incidents is in [global/README_EN.md](global/README_EN.md). `index.json` contains both, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
 - Incidents left out of the table (attacker claims, not hacking, original source unconfirmed) and the reasons are in [analysis/](analysis/).
 - Counts and shares are in [STATS_EN.md](STATS_EN.md), regenerated daily from `index.json` by `scripts/make_stats.py`.
-- Record date: 2026-12-22 (by disclosure date, newest first)
+- Record date: 2026-12-23 (by disclosure date, newest first)
 
 ## Folder Layout
 
@@ -62,6 +62,11 @@ Attack techniques: confirmed from public sources 217, undisclosed 156
 
 | Disclosed | Target | Category | Attack Cost | Initial Access Path | Record | Deep |
 |---|---|---|---|---|---|---|
+| 12.22 | IKEA Korea (이케아코리아) (review vendor Yotpo) | Domestic | Medium | Via vendor/cloud | [INC-2026-1222-IKEA-KOREA-YOTPO](Korea/INC-2026-1222-IKEA-KOREA-YOTPO_EN.md) |  |
+| 12.22 | Ardian (아디안) (Korean clients, French HQ CRM) | Domestic | Unknown | Undisclosed | [INC-2026-1222-ARDIAN-KOREA](Korea/INC-2026-1222-ARDIAN-KOREA_EN.md) |  |
+| 12.22 | Read&Talk (리드앤톡) (English learning program) | Domestic | Unknown | Undisclosed | [INC-2026-1222-READ-AND-TALK](Korea/INC-2026-1222-READ-AND-TALK_EN.md) |  |
+| 12.22 | Rolex Korea (한국로렉스) (Swiss headquarters IT systems) | Domestic | Unknown | Undisclosed | [INC-2026-1222-ROLEX-KOREA](Korea/INC-2026-1222-ROLEX-KOREA_EN.md) |  |
+| 12.22 | NineView (나인뷰) (stock education platform Najuda / Najuda School) | Domestic | Low (inferred) | Direct web/API attack | [INC-2026-1222-NINEVIEW-NAJUDA](Korea/INC-2026-1222-NINEVIEW-NAJUDA_EN.md) |  |
 | 12.22 | Megazone (메가존) (HostingKR domain service) | Domestic | Unknown | Undisclosed | [INC-2026-1222-MEGAZONE-HOSTINGKR](Korea/INC-2026-1222-MEGAZONE-HOSTINGKR_EN.md) |  |
 | 12.21 | SQIsoft (에스큐아이소프트) (Eligaorder, cafeteria and in-house cafe ordering and payment) | Domestic | Unknown | Undisclosed | [INC-2026-1221-SQISOFT-ELIGAORDER](Korea/INC-2026-1221-SQISOFT-ELIGAORDER_EN.md) |  |
 | 12.21 | Tidesquare (타이드스퀘어) (travel platform Tourvis) | Domestic | Low | Direct web/API attack | [INC-2026-1221-TOURVIS](Korea/INC-2026-1221-TOURVIS_EN.md) |  |
@@ -71,7 +76,7 @@ Attack techniques: confirmed from public sources 217, undisclosed 156
 | 12.21 | Hyundai Motor Securities (현대차증권) (non-login lookup on mobile website) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1221-HYUNDAI-CAR-SECURITIES](Korea/INC-2026-1221-HYUNDAI-CAR-SECURITIES_EN.md) |  |
 | 12.20 | Juno Beauty (준오뷰티) (Juno Hair official website) | Domestic | Unknown | Undisclosed | [INC-2026-1220-JUNO-HAIR](Korea/INC-2026-1220-JUNO-HAIR_EN.md) |  |
 | 12.20 | HRD Korea (한국산업인력공단) (NCS and Job Competency Bank websites) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1220-HRDK-NCS](Korea/INC-2026-1220-HRDK-NCS_EN.md) |  |
-| 12.20 | Korea Hydro & Nuclear Power (한국수력원자력; e-procurement web system) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1220-KHNP](Korea/INC-2026-1220-KHNP_EN.md) |  |
+| 12.20 | Korea Hydro & Nuclear Power (한국수력원자력; Qualified Supplier Management System website) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1220-KHNP](Korea/INC-2026-1220-KHNP_EN.md) |  |
 | 12.19 | Babaground (바바그라운드) (travel platform Noneunbeop, 노는법) | Domestic | Medium | Use of accounts/keys | [INC-2026-1219-NONEUNBEOP](Korea/INC-2026-1219-NONEUNBEOP_EN.md) |  |
 | 12.19 | Seoul National University TEPS Committee (서울대 텝스관리위원회; TEPS website) | Domestic | Unknown | Undisclosed | [INC-2026-1219-SNU-TEPS](Korea/INC-2026-1219-SNU-TEPS_EN.md) |  |
 | 12.18 | The Korea Economic Daily (한국경제신문; KED Global) | Domestic | Unknown | Undisclosed | [INC-2026-1218-HANKYUNG-KED-GLOBAL](Korea/INC-2026-1218-HANKYUNG-KED-GLOBAL_EN.md) |  |
@@ -83,6 +88,8 @@ Attack techniques: confirmed from public sources 217, undisclosed 156
 | 12.18 | Webzen (웹젠; MU Monarch operations server, external contractor) | Domestic Game | Medium | Via vendor/cloud | [INC-2026-1218-WEBZEN-MU-MONARCH](Korea/INC-2026-1218-WEBZEN-MU-MONARCH_EN.md) |  |
 | 12.18 | Korea Water Resources Corporation (한국수자원공사; e-procurement, HR, waterworks systems) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1218-KWATER](Korea/INC-2026-1218-KWATER_EN.md) |  |
 | 12.18 | Hancom WITH (한컴위드; homepage and unused email backup server) | Domestic | Unknown | Undisclosed | [INC-2026-1218-HANCOM-WITH](Korea/INC-2026-1218-HANCOM-WITH_EN.md) |  |
+| 12.17 | KONAMI (official store Konami Style, Japan) | Overseas Game Company | Unknown | Undisclosed | [INC-2026-1217-KONAMI-STYLE](global/INC-2026-1217-KONAMI-STYLE_EN.md) |  |
+| 12.17 | Ikais (이카이스) (language learning platform MYPOOL) | Domestic | Low (inferred) | Direct web/API attack | [INC-2026-1217-MYPOOL](Korea/INC-2026-1217-MYPOOL_EN.md) |  |
 | 12.17 | Fanbox (팬박스) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1217-FANBOX](Korea/INC-2026-1217-FANBOX_EN.md) |  |
 | 12.17 | Nimblebites (님블바이츠; Super-B) | Domestic Game | Unknown | Direct web/API attack (inferred) | [INC-2026-1217-NIMBLEBITES-SUPERB](Korea/INC-2026-1217-NIMBLEBITES-SUPERB_EN.md) |  |
 | 12.17 | Fastview (패스트뷰; content distribution platform Viewus) | Domestic | Unknown | Undisclosed | [INC-2026-1217-FASTVIEW-VIEWUS](Korea/INC-2026-1217-FASTVIEW-VIEWUS_EN.md) |  |
@@ -106,6 +113,7 @@ Attack techniques: confirmed from public sources 217, undisclosed 156
 | 12.13 | Aimbilab (에임비랩; feed management platform MyFeed) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1213-AIMBLAB-MYFEED](Korea/INC-2026-1213-AIMBLAB-MYFEED_EN.md) |  |
 | 12.13 | Press Arbitration Commission (언론중재위원회) | Domestic | Low | Direct web/API attack | [INC-2026-1213-PRESS-ARBITRATION](Korea/INC-2026-1213-PRESS-ARBITRATION_EN.md) |  |
 | 12.13 | NICE Information & Telecommunication (나이스정보통신; VAN company) | Domestic | Unknown | Undisclosed | [INC-2026-1213-NICE-INFO](Korea/INC-2026-1213-NICE-INFO_EN.md) |  |
+| 12.12 | Nestlé Korea (네슬레코리아) (headquarters systems) | Domestic | Unknown | Undisclosed | [INC-2026-1212-NESTLE-KOREA](Korea/INC-2026-1212-NESTLE-KOREA_EN.md) |  |
 | 12.12 | Woongjin Thinkbig (웅진씽크빅; Smart All) | Domestic | Medium | Use of accounts/keys | [INC-2026-1212-WOONGJIN-THINKBIG](Korea/INC-2026-1212-WOONGJIN-THINKBIG_EN.md) |  |
 | 12.12 | Pulmuone (풀무원; Shop Pulmuone) | Domestic | Unknown | Undisclosed | [INC-2026-1212-PULMUONE](Korea/INC-2026-1212-PULMUONE_EN.md) |  |
 | 12.12 | Incheon International Airport Security (인천국제공항보안; Douzone Bizon cloud ERP) | Domestic | Medium | Via vendor/cloud | [INC-2026-1212-IIAC-SECURITY](Korea/INC-2026-1212-IIAC-SECURITY_EN.md) |  |
@@ -131,6 +139,7 @@ Attack techniques: confirmed from public sources 217, undisclosed 156
 | 12.10 | Cygames (5 titles incl. Umamusume, Japan) | Overseas Game Company | Medium | Via vendor/cloud | [INC-2026-1210-CYGAMES](global/INC-2026-1210-CYGAMES_EN.md) |  |
 | 12.10 | Coway (코웨이) | Domestic | Low | Direct web/API attack | [INC-2026-1210-COWAY](Korea/INC-2026-1210-COWAY_EN.md) |  |
 | 12.10 | Seoul National University of Science and Technology (서울과학기술대학교; integrated information system for faculty and staff) | Domestic | Unknown | Undisclosed | [INC-2026-1210-SEOULTECH](Korea/INC-2026-1210-SEOULTECH_EN.md) |  |
+| 12.09 | Sono Station (소노스테이션) (funeral-service membership, I'm Ready Mall) | Domestic | Unknown | Undisclosed | [INC-2026-1209-SONO-STATION](Korea/INC-2026-1209-SONO-STATION_EN.md) |  |
 | 12.09 | Woongjin Preedlife (웅진프리드라이프; information system) | Domestic | Unknown | Undisclosed | [INC-2026-1209-WOONGJIN-PREEDLIFE](Korea/INC-2026-1209-WOONGJIN-PREEDLIFE_EN.md) |  |
 | 12.09 | SOOP (SOOP Store / 숲토어) | Domestic Game | Low | Direct web/API attack | [INC-2026-1209-SOOP](Korea/INC-2026-1209-SOOP_EN.md) | [View](deep/INC-2026-1209-SOOP_DEEP_EN.md) |
 | 12.09 | Seoul Integrated Health Promotion Program Support Group (서울시 통합건강증진사업지원단; website) | Domestic | Medium(inferred) | Use of accounts/keys | [INC-2026-1209-SEOUL-HEALTH-SUPPORT](Korea/INC-2026-1209-SEOUL-HEALTH-SUPPORT_EN.md) |  |
