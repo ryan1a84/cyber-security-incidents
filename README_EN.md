@@ -8,6 +8,7 @@ These records split the 382 incidents in the Chapter 2 table and the 422 oversea
 - The list of 422 overseas incidents is in [global/README_EN.md](global/README_EN.md). `index.json` contains both, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
 - Incidents left out of the table (attacker claims, not hacking, original source unconfirmed) and the reasons are in [analysis/](analysis/).
 - Counts and shares are in [STATS_EN.md](STATS_EN.md), regenerated daily from `index.json` by `scripts/make_stats.py`.
+- License: records and data are CC BY 4.0, scripts are MIT. Please [credit the source](#license-and-attribution) whenever you use them.
 - Record date: 2026-12-23 (by disclosure date, newest first)
 
 ## Folder Layout
@@ -452,3 +453,41 @@ Attack techniques: confirmed from public sources 217, undisclosed 156
 3. Find attack techniques in public sources and fill the "Attack Techniques" section. If none, write undisclosed and where we looked.
 4. Based on the attack techniques and failed control, write 2–3 lines of prevention checkpoints.
 5. Add one line each to this list and `index.json` (newest first).
+
+## License and Attribution
+
+| Material | License |
+|---|---|
+| Records (`Korea/`, `global/`, `deep/`, `analysis/`), README, STATS, `index.json` | [CC BY 4.0](LICENSE) |
+| Scripts (`scripts/`) | [MIT](scripts/LICENSE) |
+
+Commercial use, modification and redistribution are all allowed, but **you must credit the source whenever you use this material** (the attribution condition of CC BY 4.0).
+
+### How to Credit
+
+Include these four items.
+
+1. Creator: ryan1a84
+2. Title and link: "2026 Security Incident Records (per incident)", https://github.com/ryan1a84/cyber-security-incidents
+3. License: CC BY 4.0
+4. Changes: say so if you edited or reworked the material
+
+Example:
+
+```
+Source: ryan1a84, "2026 Security Incident Records (per incident)", https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0)
+```
+
+When quoting a single record, add its incident ID and file link.
+
+```
+Source: ryan1a84, "2026 Security Incident Records (per incident)" INC-2026-0112-KYOWON, https://github.com/ryan1a84/cyber-security-incidents/blob/main/Korea/INC-2026-0112-KYOWON_EN.md (CC BY 4.0)
+```
+
+If you processed the figures or redrew them as tables or charts, add `modified` at the end. For papers and reports, use the repository's [CITATION.cff](CITATION.cff) ("Cite this repository" on GitHub).
+
+### Not Covered by the License
+
+- Articles, notices and reports linked under "References" in each record belong to their copyright holders and are not covered by this license. Follow the original source's terms when you reproduce them.
+- Company and organization names and trademarks belong to their owners.
+- These records are compiled from public sources and their accuracy is not guaranteed (Section 5 of the license). Please check the evidence tags (`[Official]`, `[Reported]`, `[Claimed]`, `[Inferred]`) as well.

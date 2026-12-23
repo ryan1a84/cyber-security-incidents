@@ -8,6 +8,7 @@ English: [README_EN.md](README_EN.md)
 - 해외 422건 목록은 [global/README.md](global/README.md)에 따로 있습니다. `index.json`에는 둘 다 들어 있고 `kind`로 구분합니다(국내 / 국내 게임 / 해외 게임사 / 해외).
 - 표에 넣지 않은 건(공격자 주장, 해킹 아님, 원출처 미확인)과 그 이유는 [analysis/](analysis/)에 있습니다.
 - 건수·비율 집계는 [STATS.md](STATS.md)에 있습니다. `index.json`에서 `scripts/make_stats.py`로 매일 다시 만듭니다.
+- 라이선스: 기록·데이터는 CC BY 4.0, 스크립트는 MIT입니다. 가져다 쓸 때는 [출처를 꼭 표기](#라이선스와-출처-표기)해 주세요.
 - 기준일: 2026-12-23 (공개일 기준, 최신순)
 
 ## 폴더 구성
@@ -452,3 +453,41 @@ English: [README_EN.md](README_EN.md)
 3. 공개 자료에서 공격 기법을 찾아 "공격 기법" 섹션을 채웁니다. 없으면 미공개와 찾아본 곳을 적습니다.
 4. 공격 기법과 무너진 통제를 보고 재발 방지 점검 포인트를 2~3줄 씁니다.
 5. 이 목록과 `index.json`에 한 줄씩 추가합니다 (최신순).
+
+## 라이선스와 출처 표기
+
+| 대상 | 라이선스 |
+|---|---|
+| 기록(`Korea/`, `global/`, `deep/`, `analysis/`), README, STATS, `index.json` | [CC BY 4.0](LICENSE) |
+| 스크립트(`scripts/`) | [MIT](scripts/LICENSE) |
+
+상업적 이용·수정·재배포 모두 됩니다. 단, **활용할 때는 반드시 출처를 표기**해야 합니다(CC BY 4.0의 저작자 표시 조건).
+
+### 출처 표기 방법
+
+다음 네 가지를 넣어 주세요.
+
+1. 저작자: ryan1a84
+2. 자료 이름과 링크: 「2026년 보안사고 기록 (건별)」, https://github.com/ryan1a84/cyber-security-incidents
+3. 라이선스: CC BY 4.0
+4. 수정 여부: 내용을 고치거나 다시 가공했다면 그 사실
+
+표기 예시:
+
+```
+출처: ryan1a84, 「2026년 보안사고 기록 (건별)」, https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0)
+```
+
+기록 한 건만 인용할 때는 사고 ID와 파일 링크를 붙입니다.
+
+```
+출처: ryan1a84, 「2026년 보안사고 기록 (건별)」 INC-2026-0112-KYOWON, https://github.com/ryan1a84/cyber-security-incidents/blob/main/Korea/INC-2026-0112-KYOWON_KR.md (CC BY 4.0)
+```
+
+수치를 가공하거나 표·차트로 다시 그렸을 때는 끝에 `일부 수정`(또는 `재가공`)을 덧붙입니다. 논문·보고서에서 인용할 때는 저장소의 [CITATION.cff](CITATION.cff)를 쓰면 됩니다(GitHub 오른쪽 "Cite this repository").
+
+### 라이선스 밖의 것
+
+- 각 기록의 "참고 자료"에 링크한 기사·공지·보고서 원문은 각 저작권자의 것이며 이 라이선스 대상이 아닙니다. 원문을 옮겨 쓸 때는 원 출처의 조건을 따르세요.
+- 회사·기관 이름과 상표는 각 소유자의 것입니다.
+- 이 기록은 공개 자료를 바탕으로 정리했으며 정확성을 보증하지 않습니다(라이선스 5조). 근거 태그(`[공식]`·`[보도]`·`[주장]`·`[추정]`)를 함께 확인해 주세요.

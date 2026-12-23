@@ -109,3 +109,5 @@ Low attack cost with large impact: **29**. Low = unauthenticated lookup, brute f
 - Korean chain damage is appended to the original incident record and not counted separately.
 - Days to disclosure count only incidents whose occurrence date is `M.D` or `YYYY.M.D`. Ranges (~), 'detected' notes and month-only dates are left out.
 - Days to disclosure include incidents that occurred in an earlier year. Report section 5.4 uses the same basis.
+
+Source: ryan1a84, "2026 Security Incident Records (per incident)", https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0). Please credit this source when you use it. See the [README](README_EN.md#license-and-attribution).

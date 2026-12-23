@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 ryan1a84
 """index.json 하나만 읽어 STATS.md(한국어)와 STATS_EN.md(영어)를 만든다.
 
 실행: python3 -I scripts/make_stats.py [저장소 루트] [기준일 YYYY-MM-DD]
@@ -245,6 +247,11 @@ def render(s, lang):
         w("- Korean chain damage is appended to the original incident record and not counted separately.")
         w("- Days to disclosure count only incidents whose occurrence date is `M.D` or `YYYY.M.D`. Ranges (~), 'detected' notes and month-only dates are left out.")
         w("- Days to disclosure include incidents that occurred in an earlier year. Report section 5.4 uses the same basis.")
+    w("")
+    if ko:
+        w("출처: ryan1a84, 「2026년 보안사고 기록 (건별)」, https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0). 활용 시 출처를 표기해 주세요. 자세한 방법은 [README](README.md#라이선스와-출처-표기)에 있습니다.")
+    else:
+        w("Source: ryan1a84, \"2026 Security Incident Records (per incident)\", https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0). Please credit this source when you use it. See the [README](README_EN.md#license-and-attribution).")
     return "\n".join(L) + "\n"
 
 
