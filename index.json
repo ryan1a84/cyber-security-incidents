@@ -19,6 +19,25 @@
     "deep": false
   },
   {
+    "id": "INC-2026-1221-SQISOFT-ELIGAORDER",
+    "file": "Korea/INC-2026-1221-SQISOFT-ELIGAORDER_KR.md",
+    "pub": "12.21",
+    "occurred": "12.17",
+    "name": "에스큐아이소프트 (사내식당·카페 주문 결제 엘리가오더)",
+    "kind": "국내",
+    "type": "관리자 시스템·키오스크 무단 접근",
+    "damage": "임직원 이름·이메일·사원증 RFID 번호·결제 정보 일부, 규모 미공개",
+    "cause": "무단 생성 관리자 계정으로 접근, 키오스크 원격 접속으로 정보 복사",
+    "scale": "중간",
+    "attack_cost": "미상",
+    "path": "미공개",
+    "control": "인증·인가 (추정)",
+    "evidence": "보도",
+    "refs": 1,
+    "technique": "found",
+    "deep": false
+  },
+  {
     "id": "INC-2026-1221-TOURVIS",
     "file": "Korea/INC-2026-1221-TOURVIS_KR.md",
     "pub": "12.21",

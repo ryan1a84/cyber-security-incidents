@@ -11,13 +11,13 @@
 
 | Category | Incidents |
 |---|---:|
-| Domestic | 333 |
+| Domestic | 334 |
 | Domestic game | 16 |
 | Overseas game company | 23 |
 | Overseas | 422 |
-| **Korea (domestic + domestic game)** | **349** |
+| **Korea (domestic + domestic game)** | **350** |
 | **Overseas (overseas + overseas game company)** | **445** |
-| Total | 794 |
+| Total | 795 |
 
 Korea covers every disclosed incident; overseas is a broad collection of company-confirmed or widely reported incidents. The overseas count is what we found, not the number of overseas incidents.
 
@@ -36,24 +36,24 @@ Korea covers every disclosed incident; overseas is a broad collection of company
 | 9 | 18 | 2 | 20 |
 | 10 | 46 | 0 | 46 |
 | 11 | 106 | 6 | 112 |
-| 12 | 118 | 6 | 124 |
+| 12 | 119 | 6 | 125 |
 
-## 3. Initial Access Path (attacker view, 372 incidents)
+## 3. Initial Access Path (attacker view, 373 incidents)
 
 | Category | Incidents | Share | Of which inferred |
 |---|---:|---:|---:|
 | Direct web/API attack | 138 | 37% | 50 |
 | Use of accounts/keys | 46 | 12% | 10 |
 | Via vendor/cloud | 46 | 12% | 6 |
-| Undisclosed | 142 | 38% | - |
+| Undisclosed | 143 | 38% | - |
 
 Domestic + domestic game + overseas game company. Same basis as report section 4.1.
 
-## 4. Failed Control (practitioner view, 372 incidents)
+## 4. Failed Control (practitioner view, 373 incidents)
 
 | Category | Incidents | Share | Of which inferred |
 |---|---:|---:|---:|
-| Authentication/authorization | 92 | 25% | 48 |
+| Authentication/authorization | 93 | 25% | 49 |
 | Accounts/keys/sessions | 44 | 12% | 9 |
 | Vendor/cloud access | 39 | 10% | 4 |
 | Patching | 27 | 7% | 22 |
@@ -64,27 +64,27 @@ Domestic + domestic game + overseas game company. Same basis as report section 4
 
 Same basis as report section 4.2.
 
-## 5. Attack Cost (Korea, 349 incidents)
+## 5. Attack Cost (Korea, 350 incidents)
 
 | Category | Incidents | Share | Of which inferred |
 |---|---:|---:|---:|
 | Low | 119 | 34% | 74 |
 | Medium | 62 | 18% | 20 |
 | High | 5 | 1% | 3 |
-| Unknown | 163 | 47% | - |
+| Unknown | 164 | 47% | - |
 
 Low attack cost with large impact: **29**. Low = unauthenticated lookup, brute force, exposed keys, unpatched; Medium = stolen accounts/sessions or via vendor/cloud; High = zero-day or isolation bypass; Unknown = path undisclosed.
 
 ## 6. Korea vs Overseas
 
-| Measure | Korea (349) | Overseas (445) |
+| Measure | Korea (350) | Overseas (445) |
 |---|---:|---:|
 | Path: Direct web/API attack | 134 (38%) | 98 (22%) |
 | Path: Use of accounts/keys | 43 (12%) | 78 (18%) |
 | Path: Via vendor/cloud | 36 (10%) | 74 (17%) |
-| Path: Undisclosed | 136 (39%) | 195 (44%) |
-| Incidents with known failed control | 201 | 258 |
-| Control: Authentication/authorization (share of known) | 88 (44%) | 27 (10%) |
+| Path: Undisclosed | 137 (39%) | 195 (44%) |
+| Incidents with known failed control | 202 | 258 |
+| Control: Authentication/authorization (share of known) | 89 (44%) | 27 (10%) |
 | Control: Accounts/keys/sessions (share of known) | 41 (20%) | 76 (29%) |
 | Control: Vendor/cloud access (share of known) | 30 (15%) | 61 (24%) |
 | Control: Patching (share of known) | 27 (13%) | 54 (21%) |
@@ -94,13 +94,13 @@ Low attack cost with large impact: **29**. Low = unauthenticated lookup, brute f
 | Attack cost Low | 119 (34%) | 93 (21%) |
 | Attack cost Medium | 62 (18%) | 133 (30%) |
 | Attack cost High | 5 (1%) | 19 (4%) |
-| Attack cost Unknown | 163 (47%) | 200 (45%) |
+| Attack cost Unknown | 164 (47%) | 200 (45%) |
 | Low cost with large impact | 29 | 52 |
-| Large impact | 89 (26%) | 227 (51%) |
+| Large impact | 89 (25%) | 227 (51%) |
 | Ransomware | 20 (6%) | 66 (15%) |
 | Chain mark (one breach, many victims) | - | 87 (20%) |
-| Median days from occurrence to disclosure | 3 days | 6 days |
-| └ Incidents with an exact occurrence date | 235 | 212 |
+| Median days from occurrence to disclosure | 3.5 days | 6 days |
+| └ Incidents with an exact occurrence date | 236 | 212 |
 | Disclosed within 30 days | 91% | 81% |
 | Disclosed after 180 days | 1% | 6% |
 

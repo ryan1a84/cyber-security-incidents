@@ -2,9 +2,9 @@
 
 # 2026 Security Incident Records (per incident)
 
-These records split the 372 incidents in the Chapter 2 table and the 422 overseas incidents in Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident.
+These records split the 373 incidents in the Chapter 2 table and the 422 overseas incidents in Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident.
 
-- 333 domestic, 16 domestic game companies, 23 overseas game companies (list below)
+- 334 domestic, 16 domestic game companies, 23 overseas game companies (list below)
 - The list of 422 overseas incidents is in [global/README_EN.md](global/README_EN.md). `index.json` contains both, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
 - Incidents left out of the table (attacker claims, not hacking, original source unconfirmed) and the reasons are in [analysis/](analysis/).
 - Counts and shares are in [STATS_EN.md](STATS_EN.md), regenerated daily from `index.json` by `scripts/make_stats.py`.
@@ -55,14 +55,15 @@ Major incidents are analyzed separately in `deep/{Incident ID}_DEEP_KR.md` / `_D
 - Evidence level and damage size are marked separately. Even if damage is large, if the only evidence is [Reported], it stays that way.
 - The disclosure date is the earliest of the company notice, the report to authorities, and the first media report. On 2026-12-15, 5 incidents were corrected and their incident IDs changed (Hyundai Card 1206→1208, Internet Post Office 1125→1127, Yellow Umbrella 1110→1114, Lezhin Comics 1130→1203, SOOP 1206→1209). On 2026-12-16, 3 more were corrected (KEPCO 1122→1120, Happy ICT 1211→1207, Cashwalk 1101→1203: the occurrence date had been recorded as the disclosure date).
 
-Attack cost distribution (domestic and game companies, incl. inferred): Low 124, Medium 74, High 5, Unknown 169
-Attack techniques: confirmed from public sources 216, undisclosed 156
+Attack cost distribution (domestic and game companies, incl. inferred): Low 124, Medium 74, High 5, Unknown 170
+Attack techniques: confirmed from public sources 217, undisclosed 156
 
 ## List
 
 | Disclosed | Target | Category | Attack Cost | Initial Access Path | Record | Deep |
 |---|---|---|---|---|---|---|
 | 12.22 | Megazone (메가존) (HostingKR domain service) | Domestic | Unknown | Undisclosed | [INC-2026-1222-MEGAZONE-HOSTINGKR](Korea/INC-2026-1222-MEGAZONE-HOSTINGKR_EN.md) |  |
+| 12.21 | SQIsoft (에스큐아이소프트) (Eligaorder, cafeteria and in-house cafe ordering and payment) | Domestic | Unknown | Undisclosed | [INC-2026-1221-SQISOFT-ELIGAORDER](Korea/INC-2026-1221-SQISOFT-ELIGAORDER_EN.md) |  |
 | 12.21 | Tidesquare (타이드스퀘어) (travel platform Tourvis) | Domestic | Low | Direct web/API attack | [INC-2026-1221-TOURVIS](Korea/INC-2026-1221-TOURVIS_EN.md) |  |
 | 12.21 | 9 agencies funded by Jeonbuk State (전북특별자치도 산하 출연기관) (shared public-agency work system, messenger server) | Domestic | Unknown | Undisclosed | [INC-2026-1221-JEONBUK-AGENCIES-MESSENGER](Korea/INC-2026-1221-JEONBUK-AGENCIES-MESSENGER_EN.md) |  |
 | 12.21 | Hankyung.com (한경닷컴) (integrated member management system) | Domestic | Unknown | Undisclosed | [INC-2026-1221-HANKYUNG-COM](Korea/INC-2026-1221-HANKYUNG-COM_EN.md) |  |
