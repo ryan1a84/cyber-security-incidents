@@ -10,6 +10,41 @@ These records split the 382 incidents in the Chapter 2 table and the 422 oversea
 - License: records and data are CC BY 4.0, scripts are MIT. Please [credit the source](#license-and-attribution) whenever you use them.
 - Record date: 2026-12-23 (by disclosure date, newest first)
 
+## How Non-Experts Can Use This
+
+You don't need to be a security expert to use these records. There are two common cases.
+
+### Checking whether a service you use was breached
+
+1. Search [LIST_EN.md](LIST_EN.md) for the service or company name (Ctrl+F). The Target column shows both the company and the service, and the vendor's name when a vendor was the cause.
+2. Open the record and check the **Damage** row of the metadata table to see what data was exposed.
+3. Check the evidence tag. `[Official]` is the company's statement, `[Reported]` is media reporting, and `[Claimed]` is an unverified attacker claim.
+
+These records **cannot tell you whether your own data was included.** Check the company's individual notice or announcement.
+
+| Exposed data | What to do |
+|---|---|
+| Password | Change it everywhere you reused it, and turn on two-factor authentication. |
+| Phone number, email | Don't tap links in "compensation" or "refund" messages about the incident. Check in the official app or site instead. |
+| Resident registration number, ID card | (Korea) Apply for identity-theft prevention and mobile sign-up blocking at [M-Safer](https://www.msafer.or.kr), and register with the Financial Supervisory Service's exposed-data accident prevention system on [FINE](https://fine.fss.or.kr). |
+| Card or account number | Tell your card company or bank and ask for a reissue or payment alerts. |
+| Name, address | Watch for fake delivery or postal contacts. |
+
+In Korea, you can get advice or file a report with KISA's Personal Information Infringement Report Center (call 118, [privacy.kisa.or.kr](https://privacy.kisa.or.kr)). For damage involving banks, cards or insurance, contact the Financial Supervisory Service (1332).
+
+### Running a system without security staff
+
+For example an online shop, a school or clinic website, or a members' database run without security staff.
+
+1. **Start with your vendors:** search [LIST_EN.md](LIST_EN.md) for your hosting, shop, LMS or groupware solution, and payment provider. Many incidents spread from one breached vendor to many of its customers (Initial Access Path `Via vendor/cloud`).
+2. **Close the `Low` attack-cost gaps first:** `Low` means the breach needed little skill. Check these four first.
+   - No admin page or API opens without logging in
+   - Admin login has attempt limits and two-factor authentication
+   - No keys or passwords are exposed in source code, config files or repositories
+   - Solutions, plugins and servers are fully patched
+3. **Reuse the checkpoints:** pick records similar to your system and use their "Prevention Checkpoints" as a checklist.
+4. **Get help:** in Korea, small and medium businesses can apply for KISA's security vulnerability check on [KISA Boho](https://boho.or.kr/kr/subPage.do?menuNo=205009). If you suspect a hack, call 118.
+
 ## Folder Layout
 
 | Location | Contents |
