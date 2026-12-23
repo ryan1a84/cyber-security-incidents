@@ -4,8 +4,7 @@ English: [README_EN.md](README_EN.md)
 
 보고서 "2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월)"의 2장 표 382건과 5장·부록의 해외 사고 422건을 한 건씩 나눠 저장한 기록입니다.
 
-- 국내 342건, 국내 게임사 16건, 해외 게임사 24건 ([LIST.md](LIST.md))
-- 해외 422건 목록은 [global/README.md](global/README.md)에 따로 있습니다. `index.json`에는 둘 다 들어 있고 `kind`로 구분합니다(국내 / 국내 게임 / 해외 게임사 / 해외).
+- 국내 342건, 국내 게임사 16건, 해외 게임사 24건, 해외 422건, 전체 목록은 [LIST.md](LIST.md)에 있습니다. `index.json`에도 모두 들어 있고 `kind`로 구분합니다(국내 / 국내 게임 / 해외 게임사 / 해외).
 - 표에 넣지 않은 건(공격자 주장, 해킹 아님, 원출처 미확인)과 그 이유는 [analysis/](analysis/)에 있습니다.
 - 건수·비율 집계는 [STATS.md](STATS.md)에 있습니다. `index.json`에서 `scripts/make_stats.py`로 매일 다시 만듭니다.
 - 라이선스: 기록·데이터는 CC BY 4.0, 스크립트는 MIT입니다. 가져다 쓸 때는 [출처를 꼭 표기](#라이선스와-출처-표기)해 주세요.
@@ -20,7 +19,7 @@ English: [README_EN.md](README_EN.md)
 | [deep/](deep/) | 주요 건 심층 분석 |
 | [analysis/](analysis/) | 표에 넣지 않은 건과 이유 |
 | [scripts/](scripts/) | 집계 스크립트 |
-| [LIST.md](LIST.md) | 국내·국내 게임사·해외 게임사 사고 목록 |
+| [LIST.md](LIST.md) | 국내·해외 전체 사고 목록 |
 | `index.json` | 전체 목록(기계 판독용), `file`에 기록 경로 |
 | [STATS.md](STATS.md) | 건수·비율 집계 |
 
@@ -62,7 +61,7 @@ English: [README_EN.md](README_EN.md)
 
 ## 목록
 
-국내·국내 게임사·해외 게임사 사고 목록은 [LIST.md](LIST.md)에 있습니다.
+국내·해외 전체 사고 목록은 [LIST.md](LIST.md)에 있습니다.
 
 ## 새 사고 추가 방법
 

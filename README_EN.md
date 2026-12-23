@@ -4,8 +4,7 @@
 
 These records split the 382 incidents in the Chapter 2 table and the 422 overseas incidents in Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident.
 
-- 342 domestic, 16 domestic game companies, 24 overseas game companies ([LIST_EN.md](LIST_EN.md))
-- The list of 422 overseas incidents is in [global/README_EN.md](global/README_EN.md). `index.json` contains both, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
+- 342 domestic, 16 domestic game companies, 24 overseas game companies and 422 overseas incidents; the full list is in [LIST_EN.md](LIST_EN.md). `index.json` contains them all, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
 - Incidents left out of the table (attacker claims, not hacking, original source unconfirmed) and the reasons are in [analysis/](analysis/).
 - Counts and shares are in [STATS_EN.md](STATS_EN.md), regenerated daily from `index.json` by `scripts/make_stats.py`.
 - License: records and data are CC BY 4.0, scripts are MIT. Please [credit the source](#license-and-attribution) whenever you use them.
@@ -20,7 +19,7 @@ These records split the 382 incidents in the Chapter 2 table and the 422 oversea
 | [deep/](deep/) | Deep analysis of major incidents |
 | [analysis/](analysis/) | Incidents left out of the table, with reasons |
 | [scripts/](scripts/) | Statistics script |
-| [LIST_EN.md](LIST_EN.md) | Domestic, domestic game and overseas game company incident list |
+| [LIST_EN.md](LIST_EN.md) | Full list of domestic and overseas incidents |
 | `index.json` | Full list (machine-readable); `file` holds each record's path |
 | [STATS_EN.md](STATS_EN.md) | Counts and shares |
 
@@ -62,7 +61,7 @@ Attack techniques: confirmed from public sources 217, undisclosed 156
 
 ## List
 
-The list of domestic, domestic game company and overseas game company incidents is in [LIST_EN.md](LIST_EN.md).
+The full list of domestic and overseas incidents is in [LIST_EN.md](LIST_EN.md).
 
 ## How to Add a New Incident
 
