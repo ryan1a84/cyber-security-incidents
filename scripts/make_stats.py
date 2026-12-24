@@ -120,7 +120,7 @@ def fills(items, lang):
                  f"{by[OV_GAME]} overseas game companies and {by[OV]} overseas incidents")
         total = f"{kinds}, {len(items)} in all"
         techs = f"confirmed from public sources {tech['found']}, undisclosed {tech['undisclosed']}"
-        regions = f"{by[OV]} overseas incidents: {regions}"
+        regions = f"{by[OV]} overseas incidents ({regions})"
         ov_game, overseas = str(by[OV_GAME]), str(by[OV])
     end = ".md" if ko else "_EN.md"
     return {
@@ -145,6 +145,9 @@ def fill(name, text, values, errors):
             errors.append(f"{name}: '{k}' 자리(<!--n:{k}-->…<!--/n-->)가 {seen[k]}개입니다. 1개여야 합니다.")
     for k in seen.keys() - values.keys():
         errors.append(f"{name}: '{k}'는 스크립트가 모르는 자리입니다.")
+    # 줄이나 목록 항목이 주석으로 시작하면 GitHub가 그 줄의 링크·서식을 풀지 않는다.
+    for k in re.findall(r"(?m)^\s*(?:[-*]\s+|\d+\.\s+)?<!--n:(\w+)-->", text):
+        errors.append(f"{name}: '{k}' 자리 앞에 글자가 있어야 합니다(예: '- 건수: <!--n:{k}-->').")
     return out
 
 

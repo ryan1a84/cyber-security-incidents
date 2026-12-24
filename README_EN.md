@@ -4,7 +4,7 @@
 
 These records split the incidents covered in the Chapter 2 table, Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident. The records are updated daily and the report every Sunday, so their counts can differ in between.
 
-- <!--n:kinds-->373 domestic, 17 domestic game companies, 26 overseas game companies and 423 overseas incidents<!--/n-->; the full list is in [LIST_EN.md](LIST_EN.md). `index.json` contains them all, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
+- Counts: <!--n:kinds-->373 domestic, 17 domestic game companies, 26 overseas game companies and 423 overseas incidents<!--/n-->. The full list is in [LIST_EN.md](LIST_EN.md). `index.json` contains them all, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
 - Incidents left out of the table (attacker claims, not hacking, original source unconfirmed) and the reasons are in [analysis/](analysis/).
 - Counts and shares are in [STATS_EN.md](STATS_EN.md), regenerated daily from `index.json` by `scripts/make_stats.py`. The same script fills in the counts and record date in this README and LIST.
 - License: records and data are CC BY 4.0, scripts are MIT. Please [credit the source](#license-and-attribution) whenever you use them.
