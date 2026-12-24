@@ -3,29 +3,59 @@
 # 2026 Security Incident List (all domestic and overseas)
 
 - By disclosure date, newest first. The record date and classification criteria are in the [README](README_EN.md).
-- 342 domestic, 16 domestic game companies, 24 overseas game companies and 422 overseas incidents, 804 in all. Use the `Category` column to filter.
+- 373 domestic, 17 domestic game companies, 26 overseas game companies and 423 overseas incidents, 839 in all. Use the `Category` column to filter.
 - Region and failed control for overseas incidents are in each record and in `index.json` (`region`, `control`).
 - License: CC BY 4.0. Please [credit the source](README_EN.md#license-and-attribution) whenever you use it.
 
 | Disclosed | Target | Category | Attack Cost | Initial Access Path | Record | Deep |
 |---|---|---|---|---|---|---|
+| 12.23 | Ministry of Foreign Affairs (외교부) (consular call center social-media consultation system) | Domestic | Unknown | Undisclosed | [INC-2026-1223-MOFA-CONSULAR-CALLCENTER](Korea/INC-2026-1223-MOFA-CONSULAR-CALLCENTER_EN.md) |  |
+| 12.23 | Bandai Namco Entertainment (THE IDOLM@STER Million Live! Theater Days, Japan) | Overseas Game Company | Unknown | Undisclosed | [INC-2026-1223-BANDAI-NAMCO-MILLISHITA](global/INC-2026-1223-BANDAI-NAMCO-MILLISHITA_EN.md) |  |
+| 12.22 | The White Communication (더화이트커뮤니케이션) (customer support SaaS) | Domestic | Medium (inferred) | Use of accounts/keys (inferred) | [INC-2026-1222-TWC-EASYAI](Korea/INC-2026-1222-TWC-EASYAI_EN.md) |  |
+| 12.22 | Featuring (피처링) (influencer marketing platform) | Domestic | Unknown | Undisclosed | [INC-2026-1222-FEATURING](Korea/INC-2026-1222-FEATURING_EN.md) |  |
+| 12.22 | Wad (와드) (restaurant booking service CatchTable) | Domestic | Low | Use of accounts/keys | [INC-2026-1222-CATCHTABLE](Korea/INC-2026-1222-CATCHTABLE_EN.md) |  |
+| 12.22 | Buread (뷰리드) (Makangs) | Domestic | Low | Direct web/API attack | [INC-2026-1222-BUREAD-MAKANGS](Korea/INC-2026-1222-BUREAD-MAKANGS_EN.md) |  |
 | 12.22 | IKEA Korea (이케아코리아) (review vendor Yotpo) | Domestic | Medium | Via vendor/cloud | [INC-2026-1222-IKEA-KOREA-YOTPO](Korea/INC-2026-1222-IKEA-KOREA-YOTPO_EN.md) |  |
 | 12.22 | Ardian (아디안) (Korean clients, French HQ CRM) | Domestic | Unknown | Undisclosed | [INC-2026-1222-ARDIAN-KOREA](Korea/INC-2026-1222-ARDIAN-KOREA_EN.md) |  |
 | 12.22 | Read&Talk (리드앤톡) (English learning program) | Domestic | Unknown | Undisclosed | [INC-2026-1222-READ-AND-TALK](Korea/INC-2026-1222-READ-AND-TALK_EN.md) |  |
 | 12.22 | Rolex Korea (한국로렉스) (Swiss headquarters IT systems) | Domestic | Unknown | Undisclosed | [INC-2026-1222-ROLEX-KOREA](Korea/INC-2026-1222-ROLEX-KOREA_EN.md) |  |
 | 12.22 | NineView (나인뷰) (stock education platform Najuda / Najuda School) | Domestic | Low (inferred) | Direct web/API attack | [INC-2026-1222-NINEVIEW-NAJUDA](Korea/INC-2026-1222-NINEVIEW-NAJUDA_EN.md) |  |
 | 12.22 | Megazone (메가존) (HostingKR domain service) | Domestic | Unknown | Undisclosed | [INC-2026-1222-MEGAZONE-HOSTINGKR](Korea/INC-2026-1222-MEGAZONE-HOSTINGKR_EN.md) |  |
+| 12.21 | KT Cloud (KT클라우드) (groupware BizOffice) | Domestic | Low | Direct web/API attack | [INC-2026-1221-KTCLOUD-BIZOFFICE](Korea/INC-2026-1221-KTCLOUD-BIZOFFICE_EN.md) |  |
+| 12.21 | Creek & River Entertainment (크릭앤리버엔터테인먼트) (media staffing) | Domestic | Unknown | Undisclosed | [INC-2026-1221-CREEK-AND-RIVER-ENT](Korea/INC-2026-1221-CREEK-AND-RIVER-ENT_EN.md) |  |
+| 12.21 | SmartCara (스마트카라) (food waste disposer service request system) | Domestic | Low | Use of accounts/keys | [INC-2026-1221-SMARTCARA-AS](Korea/INC-2026-1221-SMARTCARA-AS_EN.md) |  |
+| 12.21 | National Institute for International Education (국립국제교육원) (Study in Korea) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1221-NIIED-STUDY-IN-KOREA](Korea/INC-2026-1221-NIIED-STUDY-IN-KOREA_EN.md) |  |
+| 12.21 | ShiftOne (시프트원) (political participation platform PolPoll) | Domestic | Medium (inferred) | Use of accounts/keys | [INC-2026-1221-SHIFTONE-POLPOLL](Korea/INC-2026-1221-SHIFTONE-POLPOLL_EN.md) |  |
+| 12.21 | LS Innovation (엘에스이노베이션) (massage booking app Matong) | Domestic | Unknown | Undisclosed | [INC-2026-1221-LS-INNOVATION-MATONG](Korea/INC-2026-1221-LS-INNOVATION-MATONG_EN.md) |  |
+| 12.21 | Inswave (인스웨이브) (official website inquiry form) | Domestic | Low (inferred) | Direct web/API attack | [INC-2026-1221-INSWAVE-HOMEPAGE](Korea/INC-2026-1221-INSWAVE-HOMEPAGE_EN.md) |  |
+| 12.21 | Turnitin (턴잇인) (plagiarism checker; Korea University and other Korean universities) | Domestic | Medium | Via vendor/cloud | [INC-2026-1221-TURNITIN-KOREA](Korea/INC-2026-1221-TURNITIN-KOREA_EN.md) |  |
 | 12.21 | SQIsoft (에스큐아이소프트) (Eligaorder, cafeteria and in-house cafe ordering and payment) | Domestic | Unknown | Undisclosed | [INC-2026-1221-SQISOFT-ELIGAORDER](Korea/INC-2026-1221-SQISOFT-ELIGAORDER_EN.md) |  |
 | 12.21 | Tidesquare (타이드스퀘어) (travel platform Tourvis) | Domestic | Low | Direct web/API attack | [INC-2026-1221-TOURVIS](Korea/INC-2026-1221-TOURVIS_EN.md) |  |
 | 12.21 | 9 agencies funded by Jeonbuk State (전북특별자치도 산하 출연기관) (shared public-agency work system, messenger server) | Domestic | Unknown | Undisclosed | [INC-2026-1221-JEONBUK-AGENCIES-MESSENGER](Korea/INC-2026-1221-JEONBUK-AGENCIES-MESSENGER_EN.md) |  |
 | 12.21 | Hankyung.com (한경닷컴) (integrated member management system) | Domestic | Unknown | Undisclosed | [INC-2026-1221-HANKYUNG-COM](Korea/INC-2026-1221-HANKYUNG-COM_EN.md) |  |
 | 12.21 | Upstage (업스테이지) (Upstage Console developer portal) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1221-UPSTAGE-CONSOLE](Korea/INC-2026-1221-UPSTAGE-CONSOLE_EN.md) |  |
 | 12.21 | Hyundai Motor Securities (현대차증권) (non-login lookup on mobile website) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1221-HYUNDAI-CAR-SECURITIES](Korea/INC-2026-1221-HYUNDAI-CAR-SECURITIES_EN.md) |  |
+| 12.20 | Homeplus (홈플러스) (internal information system) | Domestic | Unknown | Undisclosed | [INC-2026-1220-HOMEPLUS](Korea/INC-2026-1220-HOMEPLUS_EN.md) |  |
+| 12.20 | H&M Korea (vendor return service) | Domestic | Medium | Via vendor/cloud | [INC-2026-1220-HM-KOREA-RETURNS](Korea/INC-2026-1220-HM-KOREA-RETURNS_EN.md) |  |
+| 12.20 | Landing Jeju Development (람정제주개발) (Jeju Shinhwa World booking system) | Domestic | Unknown | Undisclosed | [INC-2026-1220-SHINHWAWORLD](Korea/INC-2026-1220-SHINHWAWORLD_EN.md) |  |
 | 12.20 | Juno Beauty (준오뷰티) (Juno Hair official website) | Domestic | Unknown | Undisclosed | [INC-2026-1220-JUNO-HAIR](Korea/INC-2026-1220-JUNO-HAIR_EN.md) |  |
 | 12.20 | HRD Korea (한국산업인력공단) (NCS and Job Competency Bank websites) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1220-HRDK-NCS](Korea/INC-2026-1220-HRDK-NCS_EN.md) |  |
 | 12.20 | Korea Hydro & Nuclear Power (한국수력원자력; Qualified Supplier Management System website) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1220-KHNP](Korea/INC-2026-1220-KHNP_EN.md) |  |
+| 12.19 | Rebellions (리벨리온) (AI chips) | Domestic | Medium | Use of accounts/keys | [INC-2026-1219-REBELLIONS](Korea/INC-2026-1219-REBELLIONS_EN.md) |  |
+| 12.19 | ZIPAIR (airline, chat support system, Japan) | Overseas | Medium | Via vendor/cloud | [INC-2026-1219-ZIPAIR-CHAT](global/INC-2026-1219-ZIPAIR-CHAT_EN.md) |  |
 | 12.19 | Babaground (바바그라운드) (travel platform Noneunbeop, 노는법) | Domestic | Medium | Use of accounts/keys | [INC-2026-1219-NONEUNBEOP](Korea/INC-2026-1219-NONEUNBEOP_EN.md) |  |
 | 12.19 | Seoul National University TEPS Committee (서울대 텝스관리위원회; TEPS website) | Domestic | Unknown | Undisclosed | [INC-2026-1219-SNU-TEPS](Korea/INC-2026-1219-SNU-TEPS_EN.md) |  |
+| 12.18 | Sartorius Korea Biotech (싸토리우스코리아바이오텍) (bioprocess equipment) | Domestic | Unknown | Undisclosed | [INC-2026-1218-SARTORIUS-KOREA-BIOTECH](Korea/INC-2026-1218-SARTORIUS-KOREA-BIOTECH_EN.md) |  |
+| 12.18 | Inixsoft (아이닉스소프트) (KalOnline) | Domestic Game | Unknown | Undisclosed | [INC-2026-1218-INIXSOFT-KALONLINE](Korea/INC-2026-1218-INIXSOFT-KALONLINE_EN.md) |  |
+| 12.18 | Daou Technology (다우기술) (online store management Sabangnet) | Domestic | Medium | Use of accounts/keys | [INC-2026-1218-DAOU-SABANGNET](Korea/INC-2026-1218-DAOU-SABANGNET_EN.md) |  |
+| 12.18 | MediAge (메디에이지) (health checkup booking and questionnaire) | Domestic | Low (inferred) | Direct web/API attack (inferred) | [INC-2026-1218-MEDIAGE](Korea/INC-2026-1218-MEDIAGE_EN.md) |  |
+| 12.18 | U1 University (유원대학교) (learning management system) | Domestic | Unknown | Direct web/API attack | [INC-2026-1218-U1-UNIV-LMS](Korea/INC-2026-1218-U1-UNIV-LMS_EN.md) |  |
+| 12.18 | Ministry of the Interior and Safety (행정안전부) (AI Government Lab public GitLab) | Domestic | Unknown | Undisclosed | [INC-2026-1218-MOIS-AI-LAB-GITLAB](Korea/INC-2026-1218-MOIS-AI-LAB-GITLAB_EN.md) |  |
+| 12.18 | Kick the Hurdle (킥더허들) (personalized supplements Fitamin) | Domestic | Medium (inferred) | Direct web/API attack (inferred) | [INC-2026-1218-KICKTHEHURDLE-FITAMIN](Korea/INC-2026-1218-KICKTHEHURDLE-FITAMIN_EN.md) |  |
+| 12.18 | Hoban Group (호반그룹) (golf club H1 Club website) | Domestic | Unknown | Undisclosed | [INC-2026-1218-H1CLUB](Korea/INC-2026-1218-H1CLUB_EN.md) |  |
+| 12.18 | Myongji Hospital (명지병원) (mobile program) | Domestic | Unknown | Undisclosed | [INC-2026-1218-MYONGJI-HOSPITAL](Korea/INC-2026-1218-MYONGJI-HOSPITAL_EN.md) |  |
+| 12.18 | Inswave (인스웨이브) (support site W-Tech) | Domestic | Low (inferred) | Direct web/API attack | [INC-2026-1218-INSWAVE-WTECH](Korea/INC-2026-1218-INSWAVE-WTECH_EN.md) |  |
+| 12.18 | Rocket Studio (game developer, Japan) | Overseas Game Company | Unknown | Undisclosed | [INC-2026-1218-ROCKET-STUDIO](global/INC-2026-1218-ROCKET-STUDIO_EN.md) |  |
 | 12.18 | The Korea Economic Daily (한국경제신문; KED Global) | Domestic | Unknown | Undisclosed | [INC-2026-1218-HANKYUNG-KED-GLOBAL](Korea/INC-2026-1218-HANKYUNG-KED-GLOBAL_EN.md) |  |
 | 12.18 | Dongsung Pharmaceutical (동성제약) | Domestic | Unknown | Undisclosed | [INC-2026-1218-DONGSUNG-PHARM](Korea/INC-2026-1218-DONGSUNG-PHARM_EN.md) |  |
 | 12.18 | POSCO E&C (포스코이앤씨) (The Sharp website) | Domestic | Unknown | Undisclosed | [INC-2026-1218-POSCO-ENC-THESHARP](Korea/INC-2026-1218-POSCO-ENC-THESHARP_EN.md) |  |
@@ -35,6 +65,7 @@
 | 12.18 | Webzen (웹젠; MU Monarch operations server, external contractor) | Domestic Game | Medium | Via vendor/cloud | [INC-2026-1218-WEBZEN-MU-MONARCH](Korea/INC-2026-1218-WEBZEN-MU-MONARCH_EN.md) |  |
 | 12.18 | Korea Water Resources Corporation (한국수자원공사; e-procurement, HR, waterworks systems) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1218-KWATER](Korea/INC-2026-1218-KWATER_EN.md) |  |
 | 12.18 | Hancom WITH (한컴위드; homepage and unused email backup server) | Domestic | Unknown | Undisclosed | [INC-2026-1218-HANCOM-WITH](Korea/INC-2026-1218-HANCOM-WITH_EN.md) |  |
+| 12.17 | Korea Credit Card Electronic Settlement (한국신용카드결제, KOCES) (merchant settlement SmartRPA) | Domestic | Medium | Use of accounts/keys | [INC-2026-1217-KOCES-SMARTRPA](Korea/INC-2026-1217-KOCES-SMARTRPA_EN.md) |  |
 | 12.17 | KONAMI (official store Konami Style, Japan) | Overseas Game Company | Unknown | Undisclosed | [INC-2026-1217-KONAMI-STYLE](global/INC-2026-1217-KONAMI-STYLE_EN.md) |  |
 | 12.17 | Ikais (이카이스) (language learning platform MYPOOL) | Domestic | Low (inferred) | Direct web/API attack | [INC-2026-1217-MYPOOL](Korea/INC-2026-1217-MYPOOL_EN.md) |  |
 | 12.17 | Fanbox (팬박스) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1217-FANBOX](Korea/INC-2026-1217-FANBOX_EN.md) |  |
@@ -49,6 +80,7 @@
 | 12.16 | Xinics (자이닉스) (content management system, PUTS e-classroom) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1216-XINICS-CMS](Korea/INC-2026-1216-XINICS-CMS_EN.md) |  |
 | 12.16 | GetSmart (겟스마트; corporate training platform admin site) | Domestic | Medium | Via vendor/cloud | [INC-2026-1216-GETSMART](Korea/INC-2026-1216-GETSMART_EN.md) |  |
 | 12.16 | Smilegate (스마일게이트) | Domestic Game | Unknown | Undisclosed | [INC-2026-1216-SMILEGATE](Korea/INC-2026-1216-SMILEGATE_EN.md) |  |
+| 12.15 | ConnectWave (커넥트웨이브) (store builders MakeShop and Mysoho) | Domestic | Unknown | Undisclosed | [INC-2026-1215-CONNECTWAVE-MAKESHOP](Korea/INC-2026-1215-CONNECTWAVE-MAKESHOP_EN.md) |  |
 | 12.15 | Snow Peak Korea (스노우피크코리아; Japanese headquarters membership system GMP) | Domestic | Unknown | Via vendor/cloud | [INC-2026-1215-SNOWPEAK-KOREA](Korea/INC-2026-1215-SNOWPEAK-KOREA_EN.md) |  |
 | 12.15 | Artbox (아트박스; online mall Poom) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1215-ARTBOX-POOM](Korea/INC-2026-1215-ARTBOX-POOM_EN.md) |  |
 | 12.15 | Nonghyup Mall (농협몰; NH싱씽몰) | Domestic | Unknown | Undisclosed | [INC-2026-1215-NH-MALL](Korea/INC-2026-1215-NH-MALL_EN.md) |  |
@@ -68,6 +100,7 @@
 | 12.12 | Incheon International Airport Security (인천국제공항보안; Douzone Bizon cloud ERP) | Domestic | Medium | Via vendor/cloud | [INC-2026-1212-IIAC-SECURITY](Korea/INC-2026-1212-IIAC-SECURITY_EN.md) |  |
 | 12.12 | Air Premia (에어프레미아; Mixpanel) | Domestic | Medium | Via vendor/cloud | [INC-2026-1212-AIR-PREMIA-MIXPANEL](Korea/INC-2026-1212-AIR-PREMIA-MIXPANEL_EN.md) |  |
 | 12.12 | LOT Polish Airlines (Poland) | Overseas | Medium | Use of accounts/keys | [INC-2026-1212-LOT-POLISH-AIRLINES](global/INC-2026-1212-LOT-POLISH-AIRLINES_EN.md) |  |
+| 12.11 | VIVER (바이버) (luxury watch marketplace) | Domestic | Unknown | Undisclosed | [INC-2026-1211-VIVER](Korea/INC-2026-1211-VIVER_EN.md) |  |
 | 12.11 | Samsung Electronics (삼성전자; cloud work system) | Domestic | Medium | Via vendor/cloud | [INC-2026-1211-SAMSUNG-CLOUD](Korea/INC-2026-1211-SAMSUNG-CLOUD_EN.md) |  |
 | 12.11 | Korea Securities Depository (한국예탁결제원) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1211-KSD](Korea/INC-2026-1211-KSD_EN.md) |  |
 | 12.11 | Kia (기아; Kia Shop) | Domestic | Medium | Via vendor/cloud | [INC-2026-1211-KIA-SHOP](Korea/INC-2026-1211-KIA-SHOP_EN.md) |  |
@@ -114,6 +147,7 @@
 | 12.08 | Montbell (outdoor online store, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1208-MONTBELL](global/INC-2026-1208-MONTBELL_EN.md) |  |
 | 12.08 | Australia Post (postal service, Australia) | Overseas | Unknown | Undisclosed | [INC-2026-1208-AUSTRALIA-POST](global/INC-2026-1208-AUSTRALIA-POST_EN.md) |  |
 | 12.08 | AG Insurance (Belgium) | Overseas | Unknown | Undisclosed | [INC-2026-1208-AG-INSURANCE](global/INC-2026-1208-AG-INSURANCE_EN.md) |  |
+| 12.07 | Haezoom and Kuru (해줌·쿠루) (energy services) | Domestic | Unknown | Undisclosed | [INC-2026-1207-HAEZOOM-KURU](Korea/INC-2026-1207-HAEZOOM-KURU_EN.md) |  |
 | 12.07 | LF (LF Mall) | Domestic | Unknown | Undisclosed | [INC-2026-1207-LF-MALL](Korea/INC-2026-1207-LF-MALL_EN.md) |  |
 | 12.07 | Legoland Korea Resort (레고랜드 코리아 리조트) | Domestic | Medium | Via vendor/cloud | [INC-2026-1207-LEGOLAND-KOREA](Korea/INC-2026-1207-LEGOLAND-KOREA_EN.md) |  |
 | 12.07 | Korea Science Academy of KAIST (한국과학영재학교; academic system and campus messenger) | Domestic | Low | Direct web/API attack | [INC-2026-1207-KSA-ACADEMIC](Korea/INC-2026-1207-KSA-ACADEMIC_EN.md) |  |
@@ -159,6 +193,7 @@
 | 12.03 | Avalon Education (아발론교육; website) | Domestic | Unknown | Undisclosed | [INC-2026-1203-AVALON-EDU](Korea/INC-2026-1203-AVALON-EDU_EN.md) |  |
 | 12.03 | AIRS Medical (에어스메디컬) | Domestic | Medium(inferred) | Use of accounts/keys (inferred) | [INC-2026-1203-AIRS-MEDICAL](Korea/INC-2026-1203-AIRS-MEDICAL_EN.md) |  |
 | 12.03 | DoorDash (delivery platform, USA) | Overseas | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1203-DOORDASH](global/INC-2026-1203-DOORDASH_EN.md) |  |
+| 12.02 | Segye Ilbo (세계일보) (recruiting system) | Domestic | Unknown | Direct web/API attack | [INC-2026-1202-SEGYE-RECRUIT](Korea/INC-2026-1202-SEGYE-RECRUIT_EN.md) |  |
 | 12.02 | T'order (티오더) | Domestic | Unknown | Undisclosed | [INC-2026-1202-TORDER](Korea/INC-2026-1202-TORDER_EN.md) |  |
 | 12.02 | Spectra (스펙트라; enterprise customer service solution and subscription service) | Domestic | Unknown | Undisclosed | [INC-2026-1202-SPECTRA](Korea/INC-2026-1202-SPECTRA_EN.md) |  |
 | 12.02 | OpsNow (옵스나우; cloud cost management platform) | Domestic | Medium(inferred) | Use of accounts/keys (inferred) | [INC-2026-1202-OPSNOW](Korea/INC-2026-1202-OPSNOW_EN.md) |  |

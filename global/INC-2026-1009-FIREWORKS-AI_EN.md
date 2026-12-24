@@ -18,12 +18,13 @@
 | Failed Control (practitioner view) | Vendor/cloud access |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-24 |
 
 ## 1. Incident Overview
 
 - AI inference provider Fireworks AI issued a security notice on October 9 and later said two breaches led to access to customers' secrets, datasets and billing information [Official].
 - Customer Uber confirmed a leak of driver license information, and Notion confirmed a leak of some users' AI chat transcripts [Reported]. According to the Texas filing, 149,346 people were affected at Uber [Reported].
+- Knock-on damage: COVER (hololive operator, Japan) announced on 12.23 a possible leak of 784 pieces of business text (12 about customers) entered into Notion AI from 10.5 to 10.24. [Official]
 
 ## 2. Attack Techniques
 
@@ -46,6 +47,7 @@
 - TechCrunch, Uber confirms hackers stole thousands of drivers' license information in data breach (2026.11.13): https://techcrunch.com/2026/11/13/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/
 - IANS, Notion chat transcripts, Uber drivers' data exposed in Fireworks AI breach (2026.11): https://www.ians.com/news/notion-chat-transcripts-uber-drivers-data-exposed-in-fireworks-ai-breach
 - Panorays, Uber Data Breach via Fireworks AI (2026.11): https://panorays.com/blog/uber-data-breach/
+- COVER notice (2026.12.23): https://cover-corp.com/news/detail/c2026122301
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

@@ -1,5 +1,28 @@
 [
  {
+  "id": "INC-2026-1219-ZIPAIR-CHAT",
+  "file": "global/INC-2026-1219-ZIPAIR-CHAT_KR.md",
+  "pub": "12.19",
+  "occurred": "2026.12 (접근 시점 미공개)",
+  "name": "ZIPAIR (항공, 채팅 상담 시스템, 일본)",
+  "kind": "해외",
+  "region": "아태·중동",
+  "country": "일본",
+  "type": "위탁 채팅 시스템 비인가 접근",
+  "damage": "채팅 상담 약 9만 7천 건 성명·이메일·예약번호, 한국어 상담 포함",
+  "cause": "외부 채팅 상담 시스템에 제3자 무단 접근",
+  "scale": "중간",
+  "attack_cost": "중간",
+  "path": "협력사·클라우드 경유",
+  "control": "협력사·클라우드 접근",
+  "evidence": "공식",
+  "ransomware": false,
+  "chain": false,
+  "refs": 1,
+  "technique": "undisclosed",
+  "deep": false
+ },
+ {
   "id": "INC-2026-1214-WIZZ-AIR",
   "file": "global/INC-2026-1214-WIZZ-AIR_KR.md",
   "pub": "12.14",
@@ -3077,7 +3100,7 @@
   "evidence": "공식·보도",
   "ransomware": false,
   "chain": true,
-  "refs": 4,
+  "refs": 5,
   "technique": "found",
   "deep": false
  },

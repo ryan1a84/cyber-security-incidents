@@ -3,29 +3,59 @@ English: [LIST_EN.md](LIST_EN.md)
 # 2026년 보안사고 목록 (국내·해외 전체)
 
 - 공개일 기준, 최신순입니다. 기준일과 분류 기준은 [README](README.md)에 있습니다.
-- 국내 342건, 국내 게임사 16건, 해외 게임사 24건, 해외 422건, 모두 804건입니다. `구분`으로 나눠 볼 수 있습니다.
+- 국내 373건, 국내 게임사 17건, 해외 게임사 26건, 해외 423건, 모두 839건입니다. `구분`으로 나눠 볼 수 있습니다.
 - 해외 건의 지역·무너진 통제는 각 기록과 `index.json`(`region`, `control`)에 있습니다.
 - 라이선스: CC BY 4.0. 활용할 때는 [출처를 꼭 표기](README.md#라이선스와-출처-표기)해 주세요.
 
 | 공개일 | 대상 | 구분 | 공격 비용 | 최초 침투 경로 | 기록 | 심층 |
 |---|---|---|---|---|---|---|
+| 12.23 | 외교부 (영사안전콜센터 SNS 상담시스템) | 국내 | 미상 | 미공개 | [INC-2026-1223-MOFA-CONSULAR-CALLCENTER](Korea/INC-2026-1223-MOFA-CONSULAR-CALLCENTER_KR.md) |  |
+| 12.23 | 반다이남코 엔터테인먼트 (아이돌마스터 밀리언 라이브! 시어터 데이즈, 일본) | 해외 게임사 | 미상 | 미공개 | [INC-2026-1223-BANDAI-NAMCO-MILLISHITA](global/INC-2026-1223-BANDAI-NAMCO-MILLISHITA_KR.md) |  |
+| 12.22 | 더화이트커뮤니케이션 (고객상담 SaaS 이지아이·센드지) | 국내 | 중간(추정) | 계정·키 사용 (추정) | [INC-2026-1222-TWC-EASYAI](Korea/INC-2026-1222-TWC-EASYAI_KR.md) |  |
+| 12.22 | 피처링 (인플루언서 마케팅 플랫폼) | 국내 | 미상 | 미공개 | [INC-2026-1222-FEATURING](Korea/INC-2026-1222-FEATURING_KR.md) |  |
+| 12.22 | 와드 (식당 예약 캐치테이블) | 국내 | 낮음 | 계정·키 사용 | [INC-2026-1222-CATCHTABLE](Korea/INC-2026-1222-CATCHTABLE_KR.md) |  |
+| 12.22 | 뷰리드 (마캉스) | 국내 | 낮음 | 웹·API 직접 공략 | [INC-2026-1222-BUREAD-MAKANGS](Korea/INC-2026-1222-BUREAD-MAKANGS_KR.md) |  |
 | 12.22 | 이케아코리아 (리뷰 위탁사 욧포) | 국내 | 중간 | 협력사·클라우드 경유 | [INC-2026-1222-IKEA-KOREA-YOTPO](Korea/INC-2026-1222-IKEA-KOREA-YOTPO_KR.md) |  |
 | 12.22 | 아디안 (한국 고객, 프랑스 본사 CRM) | 국내 | 미상 | 미공개 | [INC-2026-1222-ARDIAN-KOREA](Korea/INC-2026-1222-ARDIAN-KOREA_KR.md) |  |
 | 12.22 | 리드앤톡 (영어교육 학습 프로그램) | 국내 | 미상 | 미공개 | [INC-2026-1222-READ-AND-TALK](Korea/INC-2026-1222-READ-AND-TALK_KR.md) |  |
 | 12.22 | 한국로렉스 (스위스 본사 IT 시스템) | 국내 | 미상 | 미공개 | [INC-2026-1222-ROLEX-KOREA](Korea/INC-2026-1222-ROLEX-KOREA_KR.md) |  |
 | 12.22 | 나인뷰 (주식 교육 플랫폼 나주다·나주다 스쿨) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1222-NINEVIEW-NAJUDA](Korea/INC-2026-1222-NINEVIEW-NAJUDA_KR.md) |  |
 | 12.22 | 메가존 (호스팅케이알 도메인 서비스) | 국내 | 미상 | 미공개 | [INC-2026-1222-MEGAZONE-HOSTINGKR](Korea/INC-2026-1222-MEGAZONE-HOSTINGKR_KR.md) |  |
+| 12.21 | KT클라우드 (기업용 그룹웨어 비즈오피스) | 국내 | 낮음 | 웹·API 직접 공략 | [INC-2026-1221-KTCLOUD-BIZOFFICE](Korea/INC-2026-1221-KTCLOUD-BIZOFFICE_KR.md) |  |
+| 12.21 | 크릭앤리버엔터테인먼트 (방송·콘텐츠 인력 소개) | 국내 | 미상 | 미공개 | [INC-2026-1221-CREEK-AND-RIVER-ENT](Korea/INC-2026-1221-CREEK-AND-RIVER-ENT_KR.md) |  |
+| 12.21 | 스마트카라 (음식물처리기 A/S 접수 시스템) | 국내 | 낮음 | 계정·키 사용 | [INC-2026-1221-SMARTCARA-AS](Korea/INC-2026-1221-SMARTCARA-AS_KR.md) |  |
+| 12.21 | 국립국제교육원 (한국유학종합시스템) | 국내 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-1221-NIIED-STUDY-IN-KOREA](Korea/INC-2026-1221-NIIED-STUDY-IN-KOREA_KR.md) |  |
+| 12.21 | 시프트원 (정치 참여 플랫폼 폴폴) | 국내 | 중간(추정) | 계정·키 사용 | [INC-2026-1221-SHIFTONE-POLPOLL](Korea/INC-2026-1221-SHIFTONE-POLPOLL_KR.md) |  |
+| 12.21 | 엘에스이노베이션 (마사지 예약 앱 마통) | 국내 | 미상 | 미공개 | [INC-2026-1221-LS-INNOVATION-MATONG](Korea/INC-2026-1221-LS-INNOVATION-MATONG_KR.md) |  |
+| 12.21 | 인스웨이브 (공식 홈페이지 문의하기) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1221-INSWAVE-HOMEPAGE](Korea/INC-2026-1221-INSWAVE-HOMEPAGE_KR.md) |  |
+| 12.21 | 턴잇인 (논문 표절 검사, 고려대 등 국내 대학) | 국내 | 중간 | 협력사·클라우드 경유 | [INC-2026-1221-TURNITIN-KOREA](Korea/INC-2026-1221-TURNITIN-KOREA_KR.md) |  |
 | 12.21 | 에스큐아이소프트 (사내식당·카페 주문 결제 엘리가오더) | 국내 | 미상 | 미공개 | [INC-2026-1221-SQISOFT-ELIGAORDER](Korea/INC-2026-1221-SQISOFT-ELIGAORDER_KR.md) |  |
 | 12.21 | 타이드스퀘어 (여행 플랫폼 투어비스) | 국내 | 낮음 | 웹·API 직접 공략 | [INC-2026-1221-TOURVIS](Korea/INC-2026-1221-TOURVIS_KR.md) |  |
 | 12.21 | 전북특별자치도 산하 출연기관 9곳 (공공기관 공통업무시스템 메신저 서버) | 국내 | 미상 | 미공개 | [INC-2026-1221-JEONBUK-AGENCIES-MESSENGER](Korea/INC-2026-1221-JEONBUK-AGENCIES-MESSENGER_KR.md) |  |
 | 12.21 | 한경닷컴 (통합회원 관리 시스템) | 국내 | 미상 | 미공개 | [INC-2026-1221-HANKYUNG-COM](Korea/INC-2026-1221-HANKYUNG-COM_KR.md) |  |
 | 12.21 | 업스테이지 (업스테이지 콘솔) | 국내 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-1221-UPSTAGE-CONSOLE](Korea/INC-2026-1221-UPSTAGE-CONSOLE_KR.md) |  |
 | 12.21 | 현대차증권 (모바일 홈페이지 비로그인 조회) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1221-HYUNDAI-CAR-SECURITIES](Korea/INC-2026-1221-HYUNDAI-CAR-SECURITIES_KR.md) |  |
+| 12.20 | 홈플러스 (사내 정보시스템) | 국내 | 미상 | 미공개 | [INC-2026-1220-HOMEPLUS](Korea/INC-2026-1220-HOMEPLUS_KR.md) |  |
+| 12.20 | H&M 한국법인 (위탁사 반품 서비스) | 국내 | 중간 | 협력사·클라우드 경유 | [INC-2026-1220-HM-KOREA-RETURNS](Korea/INC-2026-1220-HM-KOREA-RETURNS_KR.md) |  |
+| 12.20 | 람정제주개발 (제주신화월드 예약시스템) | 국내 | 미상 | 미공개 | [INC-2026-1220-SHINHWAWORLD](Korea/INC-2026-1220-SHINHWAWORLD_KR.md) |  |
 | 12.20 | 준오뷰티 (준오헤어 공식 홈페이지) | 국내 | 미상 | 미공개 | [INC-2026-1220-JUNO-HAIR](Korea/INC-2026-1220-JUNO-HAIR_KR.md) |  |
 | 12.20 | 한국산업인력공단 (NCS·직무능력은행 홈페이지) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1220-HRDK-NCS](Korea/INC-2026-1220-HRDK-NCS_KR.md) |  |
 | 12.20 | 한국수력원자력 (유자격공급자관리시스템 웹페이지) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1220-KHNP](Korea/INC-2026-1220-KHNP_KR.md) |  |
+| 12.19 | 리벨리온 (AI 반도체) | 국내 | 중간 | 계정·키 사용 | [INC-2026-1219-REBELLIONS](Korea/INC-2026-1219-REBELLIONS_KR.md) |  |
+| 12.19 | ZIPAIR (항공, 채팅 상담 시스템, 일본) | 해외 | 중간 | 협력사·클라우드 경유 | [INC-2026-1219-ZIPAIR-CHAT](global/INC-2026-1219-ZIPAIR-CHAT_KR.md) |  |
 | 12.19 | 바바그라운드 (여행 플랫폼 노는법) | 국내 | 중간 | 계정·키 사용 | [INC-2026-1219-NONEUNBEOP](Korea/INC-2026-1219-NONEUNBEOP_KR.md) |  |
 | 12.19 | 서울대 텝스관리위원회 (TEPS 홈페이지) | 국내 | 미상 | 미공개 | [INC-2026-1219-SNU-TEPS](Korea/INC-2026-1219-SNU-TEPS_KR.md) |  |
+| 12.18 | 싸토리우스코리아바이오텍 (바이오 공정 장비) | 국내 | 미상 | 미공개 | [INC-2026-1218-SARTORIUS-KOREA-BIOTECH](Korea/INC-2026-1218-SARTORIUS-KOREA-BIOTECH_KR.md) |  |
+| 12.18 | 아이닉스소프트 (칼온라인) | 국내 게임 | 미상 | 미공개 | [INC-2026-1218-INIXSOFT-KALONLINE](Korea/INC-2026-1218-INIXSOFT-KALONLINE_KR.md) |  |
+| 12.18 | 다우기술 (쇼핑몰 통합관리 사방넷) | 국내 | 중간 | 계정·키 사용 | [INC-2026-1218-DAOU-SABANGNET](Korea/INC-2026-1218-DAOU-SABANGNET_KR.md) |  |
+| 12.18 | 메디에이지 (검진 예약·건강 문진) | 국내 | 낮음(추정) | 웹·API 직접 공략 (추정) | [INC-2026-1218-MEDIAGE](Korea/INC-2026-1218-MEDIAGE_KR.md) |  |
+| 12.18 | 유원대학교 (학습관리시스템 LMS) | 국내 | 미상 | 웹·API 직접 공략 | [INC-2026-1218-U1-UNIV-LMS](Korea/INC-2026-1218-U1-UNIV-LMS_KR.md) |  |
+| 12.18 | 행정안전부 (AI 정부 실험실 공공 깃랩) | 국내 | 미상 | 미공개 | [INC-2026-1218-MOIS-AI-LAB-GITLAB](Korea/INC-2026-1218-MOIS-AI-LAB-GITLAB_KR.md) |  |
+| 12.18 | 킥더허들 (맞춤 영양제 핏타민) | 국내 | 중간(추정) | 웹·API 직접 공략 (추정) | [INC-2026-1218-KICKTHEHURDLE-FITAMIN](Korea/INC-2026-1218-KICKTHEHURDLE-FITAMIN_KR.md) |  |
+| 12.18 | 호반그룹 (골프장 H1클럽 홈페이지) | 국내 | 미상 | 미공개 | [INC-2026-1218-H1CLUB](Korea/INC-2026-1218-H1CLUB_KR.md) |  |
+| 12.18 | 명지병원 (모바일 프로그램) | 국내 | 미상 | 미공개 | [INC-2026-1218-MYONGJI-HOSPITAL](Korea/INC-2026-1218-MYONGJI-HOSPITAL_KR.md) |  |
+| 12.18 | 인스웨이브 (기술지원 사이트 W-Tech) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1218-INSWAVE-WTECH](Korea/INC-2026-1218-INSWAVE-WTECH_KR.md) |  |
+| 12.18 | 로켓스튜디오 (게임 개발, 일본) | 해외 게임사 | 미상 | 미공개 | [INC-2026-1218-ROCKET-STUDIO](global/INC-2026-1218-ROCKET-STUDIO_KR.md) |  |
 | 12.18 | 한국경제신문 (KED Global) | 국내 | 미상 | 미공개 | [INC-2026-1218-HANKYUNG-KED-GLOBAL](Korea/INC-2026-1218-HANKYUNG-KED-GLOBAL_KR.md) |  |
 | 12.18 | 동성제약 | 국내 | 미상 | 미공개 | [INC-2026-1218-DONGSUNG-PHARM](Korea/INC-2026-1218-DONGSUNG-PHARM_KR.md) |  |
 | 12.18 | 포스코이앤씨 (더샵 홈페이지) | 국내 | 미상 | 미공개 | [INC-2026-1218-POSCO-ENC-THESHARP](Korea/INC-2026-1218-POSCO-ENC-THESHARP_KR.md) |  |
@@ -35,6 +65,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.18 | 웹젠 (뮤 모나크 운영관리 서버, 외부 수탁업체) | 국내 게임 | 중간 | 협력사·클라우드 경유 | [INC-2026-1218-WEBZEN-MU-MONARCH](Korea/INC-2026-1218-WEBZEN-MU-MONARCH_KR.md) |  |
 | 12.18 | 한국수자원공사 (전자조달·인사·지방상수도 시스템) | 국내 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-1218-KWATER](Korea/INC-2026-1218-KWATER_KR.md) |  |
 | 12.18 | 한컴위드 (홈페이지·미사용 이메일 백업 서버) | 국내 | 미상 | 미공개 | [INC-2026-1218-HANCOM-WITH](Korea/INC-2026-1218-HANCOM-WITH_KR.md) |  |
+| 12.17 | 한국신용카드결제 (KOCES, 가맹점 정산 스마트RPA) | 국내 | 중간 | 계정·키 사용 | [INC-2026-1217-KOCES-SMARTRPA](Korea/INC-2026-1217-KOCES-SMARTRPA_KR.md) |  |
 | 12.17 | KONAMI (공식 통판 코나미스타일, 일본) | 해외 게임사 | 미상 | 미공개 | [INC-2026-1217-KONAMI-STYLE](global/INC-2026-1217-KONAMI-STYLE_KR.md) |  |
 | 12.17 | 이카이스 (외국어 학습 플랫폼 마이풀) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1217-MYPOOL](Korea/INC-2026-1217-MYPOOL_KR.md) |  |
 | 12.17 | 팬박스 | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1217-FANBOX](Korea/INC-2026-1217-FANBOX_KR.md) |  |
@@ -49,6 +80,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.16 | 자이닉스 (콘텐츠관리시스템, 장로회신학대 e강의실) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1216-XINICS-CMS](Korea/INC-2026-1216-XINICS-CMS_KR.md) |  |
 | 12.16 | 겟스마트 (기업 교육 플랫폼 관리자 사이트) | 국내 | 중간 | 협력사·클라우드 경유 | [INC-2026-1216-GETSMART](Korea/INC-2026-1216-GETSMART_KR.md) |  |
 | 12.16 | 스마일게이트 | 국내 게임 | 미상 | 미공개 | [INC-2026-1216-SMILEGATE](Korea/INC-2026-1216-SMILEGATE_KR.md) |  |
+| 12.15 | 커넥트웨이브 (쇼핑몰 구축 메이크샵·마이소호) | 국내 | 미상 | 미공개 | [INC-2026-1215-CONNECTWAVE-MAKESHOP](Korea/INC-2026-1215-CONNECTWAVE-MAKESHOP_KR.md) |  |
 | 12.15 | 스노우피크코리아 (일본 본사 멤버십 시스템 GMP) | 국내 | 미상 | 협력사·클라우드 경유 | [INC-2026-1215-SNOWPEAK-KOREA](Korea/INC-2026-1215-SNOWPEAK-KOREA_KR.md) |  |
 | 12.15 | 아트박스 (온라인몰 품) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1215-ARTBOX-POOM](Korea/INC-2026-1215-ARTBOX-POOM_KR.md) |  |
 | 12.15 | 농협몰 (NH싱씽몰) | 국내 | 미상 | 미공개 | [INC-2026-1215-NH-MALL](Korea/INC-2026-1215-NH-MALL_KR.md) |  |
@@ -68,6 +100,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.12 | 인천국제공항보안 (더존비즈온 클라우드 ERP) | 국내 | 중간 | 협력사·클라우드 경유 | [INC-2026-1212-IIAC-SECURITY](Korea/INC-2026-1212-IIAC-SECURITY_KR.md) |  |
 | 12.12 | 에어프레미아 (믹스패널) | 국내 | 중간 | 협력사·클라우드 경유 | [INC-2026-1212-AIR-PREMIA-MIXPANEL](Korea/INC-2026-1212-AIR-PREMIA-MIXPANEL_KR.md) |  |
 | 12.12 | LOT 폴란드항공 (폴란드) | 해외 | 중간 | 계정·키 사용 | [INC-2026-1212-LOT-POLISH-AIRLINES](global/INC-2026-1212-LOT-POLISH-AIRLINES_KR.md) |  |
+| 12.11 | 바이버 (명품 시계 거래 플랫폼) | 국내 | 미상 | 미공개 | [INC-2026-1211-VIVER](Korea/INC-2026-1211-VIVER_KR.md) |  |
 | 12.11 | 삼성전자 (클라우드 업무 시스템) | 국내 | 중간 | 협력사·클라우드 경유 | [INC-2026-1211-SAMSUNG-CLOUD](Korea/INC-2026-1211-SAMSUNG-CLOUD_KR.md) |  |
 | 12.11 | 한국예탁결제원 | 국내 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-1211-KSD](Korea/INC-2026-1211-KSD_KR.md) |  |
 | 12.11 | 기아 (기아샵) | 국내 | 중간 | 협력사·클라우드 경유 | [INC-2026-1211-KIA-SHOP](Korea/INC-2026-1211-KIA-SHOP_KR.md) |  |
@@ -114,6 +147,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.08 | 몽벨 (아웃도어 온라인몰, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1208-MONTBELL](global/INC-2026-1208-MONTBELL_KR.md) |  |
 | 12.08 | Australia Post (우정사업, 호주) | 해외 | 미상 | 미공개 | [INC-2026-1208-AUSTRALIA-POST](global/INC-2026-1208-AUSTRALIA-POST_KR.md) |  |
 | 12.08 | AG Insurance (벨기에) | 해외 | 미상 | 미공개 | [INC-2026-1208-AG-INSURANCE](global/INC-2026-1208-AG-INSURANCE_KR.md) |  |
+| 12.07 | 해줌·쿠루 (에너지 서비스) | 국내 | 미상 | 미공개 | [INC-2026-1207-HAEZOOM-KURU](Korea/INC-2026-1207-HAEZOOM-KURU_KR.md) |  |
 | 12.07 | LF (LF몰) | 국내 | 미상 | 미공개 | [INC-2026-1207-LF-MALL](Korea/INC-2026-1207-LF-MALL_KR.md) |  |
 | 12.07 | 레고랜드 코리아 리조트 | 국내 | 중간 | 협력사·클라우드 경유 | [INC-2026-1207-LEGOLAND-KOREA](Korea/INC-2026-1207-LEGOLAND-KOREA_KR.md) |  |
 | 12.07 | 한국과학영재학교 (학사 시스템·교내 메신저) | 국내 | 낮음 | 웹·API 직접 공략 | [INC-2026-1207-KSA-ACADEMIC](Korea/INC-2026-1207-KSA-ACADEMIC_KR.md) |  |
@@ -159,6 +193,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.03 | 아발론교육 (홈페이지) | 국내 | 미상 | 미공개 | [INC-2026-1203-AVALON-EDU](Korea/INC-2026-1203-AVALON-EDU_KR.md) |  |
 | 12.03 | 에어스메디컬 | 국내 | 중간(추정) | 계정·키 사용 (추정) | [INC-2026-1203-AIRS-MEDICAL](Korea/INC-2026-1203-AIRS-MEDICAL_KR.md) |  |
 | 12.03 | DoorDash (배달 플랫폼, 미국) | 해외 | 낮음(추정) | 웹·API 직접 공략 (추정) | [INC-2026-1203-DOORDASH](global/INC-2026-1203-DOORDASH_KR.md) |  |
+| 12.02 | 세계일보 (채용 시스템) | 국내 | 미상 | 웹·API 직접 공략 | [INC-2026-1202-SEGYE-RECRUIT](Korea/INC-2026-1202-SEGYE-RECRUIT_KR.md) |  |
 | 12.02 | 티오더 | 국내 | 미상 | 미공개 | [INC-2026-1202-TORDER](Korea/INC-2026-1202-TORDER_KR.md) |  |
 | 12.02 | 스펙트라 (기업용 상담 솔루션·구독 서비스) | 국내 | 미상 | 미공개 | [INC-2026-1202-SPECTRA](Korea/INC-2026-1202-SPECTRA_KR.md) |  |
 | 12.02 | 옵스나우 (클라우드 비용관리 플랫폼) | 국내 | 중간(추정) | 계정·키 사용 (추정) | [INC-2026-1202-OPSNOW](Korea/INC-2026-1202-OPSNOW_KR.md) |  |

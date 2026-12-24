@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Authentication/authorization (inferred) |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Official] |
-| Record Date | 2026-12-15 |
+| Record Date | 2026-12-24 |
 
 ## 1. Incident Overview
 
@@ -33,6 +33,7 @@
 - The group said it was difficult to identify per-person leaked items given the scale and format of the leaked data [Official] ([Supple (서플), Hanmi Pharmaceutical hack… customers' license numbers and even health/medical information possibly leaked (2026.12.14)](https://supple.kr/news/cmxn8daqzmax2vrxhgo9z3tp1))
 - Beyond the above, the intrusion method and vulnerability type are undisclosed.
   - Where we looked: re-checked Edaily and Financial News originals (target system of the calls, login method and exfiltration path not stated); search 'Hanmi Pharmaceutical hack cause abnormal calls'; search 'Hanmi Science hack unauthorized login document exfiltration'; English search 'Hanmi Pharmaceutical hack'; related Medical Times and Digital Times articles (unrelated to the incident); EBN 12.14 original
+- Boannews reported that NemesIIS attacks (CVE-2026-142748, unauthenticated remote code execution on IIS/ASP.NET) spread to Korea, with traces of web shell and loader deployment seen at Hanmi Pharmaceutical and Hanmi Science. A link to this leak is not proven. [Reported] ([Boannews, NemesIIS attacks spread in Korea (2026.12.22)](https://www.boannews.com/news/articleView.html?idxno=148151))
 
 ## 3. Prevention Checkpoints
 
@@ -45,6 +46,7 @@
 - Financial News (파이낸셜뉴스), Hanmi Pharmaceutical Group hack leaks customer personal data (2026.12.14): https://www.fnnews.com/news/202612142006294614
 - EBN, Hanmi Pharmaceutical Group hit by cyberattack… personal data of customers, shareholders and employees leaked (2026.12.14): https://www.ebn.co.kr/news/articleView.html?idxno=1734542
 - Supple, Hanmi Pharmaceutical hack… customers' license numbers and even health/medical information possibly leaked (2026.12.14): https://supple.kr/news/cmxn8daqzmax2vrxhgo9z3tp1
+- Boannews, NemesIIS attacks spread in Korea (2026.12.22): https://www.boannews.com/news/articleView.html?idxno=148151
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2, 3.8, 4.5

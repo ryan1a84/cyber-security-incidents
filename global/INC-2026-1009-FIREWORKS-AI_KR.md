@@ -18,12 +18,13 @@
 | 무너진 통제 (실무 관점) | 협력사·클라우드 접근 |
 | ATT&CK 초기 침투 | T1199 Trusted Relationship (추정 매핑) |
 | 근거 | [공식·보도] |
-| 기록 기준일 | 2026-12-16 |
+| 기록 기준일 | 2026-12-24 |
 
 ## 1. 사건 개요
 
 - AI 추론 업체 Fireworks AI가 10월 9일 보안 공지를 내고, 이후 두 건의 침해로 고객사 비밀값·데이터셋·과금 정보가 접근됐다고 밝혔습니다 [공식].
 - 고객사 Uber는 기사 면허 정보, Notion은 일부 사용자의 AI 대화 기록 유출을 확인했습니다 [보도]. 텍사스 신고 기준 Uber 피해는 149,346명입니다 [보도].
+- 연쇄 피해: 홀로라이브 운영사 COVER(일본)가 12.23 Notion AI에 넣은 업무 텍스트 784건(고객 12건 포함) 유출 가능성을 공지했습니다. 10.5~10.24 입력분입니다. [공식]
 
 ## 2. 공격 기법
 
@@ -46,6 +47,7 @@
 - TechCrunch, Uber confirms hackers stole thousands of drivers' license information in data breach (2026.11.13): https://techcrunch.com/2026/11/13/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/
 - IANS, Notion chat transcripts, Uber drivers' data exposed in Fireworks AI breach (2026.11): https://www.ians.com/news/notion-chat-transcripts-uber-drivers-data-exposed-in-fireworks-ai-breach
 - Panorays, Uber Data Breach via Fireworks AI (2026.11): https://panorays.com/blog/uber-data-breach/
+- COVER 공지 (2026.12.23): https://cover-corp.com/news/detail/c2026122301
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 5장·부록 C
