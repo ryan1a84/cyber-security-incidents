@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Accounts/keys/sessions |
 | ATT&CK Initial Access | T1078 Valid Accounts (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-15 |
+| Record Date | 2026-12-25 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - 3.3 unauthorized access to the admin account via phishing email [Official]
 - 7.8 detected after notification by investigators; own detection failed [Official]
 - Reported to KISA, PIPC and the Financial Supervisory Service (FSS); admin privileges and PCs checked [Official]
+- 12.24: All members were warned again after unauthorized access on 12.20–12.21. See the separate record INC-2026-1224-NEWSYSTOCK-2. [Reported]
 
 ## 2. Attack Techniques
 

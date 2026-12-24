@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-15 |
+| Record Date | 2026-12-25 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - Around 23:00 on 12.12, external ransomware attack confirmed [Reported]
 - Outage of unmanned kiosks and POS at some franchise stores and of the company's own ordering app Bon Order [Reported]
 - Related servers cut off and reported to the relevant agencies. Whether personal data was leaked is undisclosed [Reported]
+- 12.24: Bon IF said an outside investigation found no personal data leak. It reported to KISA on 12.13 and to the PIPC on 12.15 [Reported]
 
 ## 2. Attack Techniques
 
@@ -40,6 +41,7 @@
 ## References
 
 - SBS, Bon Group hit by ransomware attack (2026.12.14): https://news.sbs.co.kr/news/endPage.do?news_id=N1008891738
+- Digital Daily, Bon IF says ransomware probe found no personal data leak (2026.12.24): https://www.ddaily.co.kr/page/view/2026122417372821623
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2 · 3.8 · 4.5

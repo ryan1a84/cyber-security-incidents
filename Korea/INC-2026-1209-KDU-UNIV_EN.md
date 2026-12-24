@@ -18,13 +18,14 @@
 | Failed Control (practitioner view) | Patching |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-25 |
 
 ## 1. Incident Overview
 
 - 11.22: An external attacker uploaded an unauthorized file through a vulnerability in the student competency enhancement system and created a user list file. [Reported]
 - 12.8: This was discovered during a self-inspection following a Ministry of Education security hardening recommendation. [Reported]
 - 12.9: The university posted an apology and notice on its website disclosing signs of a leak of user IDs (student/employee numbers), encrypted passwords, names, departments, emails, mobile numbers and user type. Whether the data was downloaded externally and the number of people were not confirmed; it was reported to the Ministry of Education Cyber Safety Center. [Reported]
+- 12.24: Signs of a leak were also found in the admissions system and dormitory website. See the separate record INC-2026-1224-KDU-ADMISSION. [Reported]
 
 ## 2. Attack Techniques
 

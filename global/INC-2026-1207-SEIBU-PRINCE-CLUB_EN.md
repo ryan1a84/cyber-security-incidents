@@ -18,12 +18,13 @@
 | Failed Control (practitioner view) | Authentication/authorization (inferred) |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-25 |
 
 ## 1. Incident Overview
 
 - On December 7, Seibu Holdings and Seibu Prince Hotels announced a leak of data of about 2.86 million SEIBU PRINCE CLUB members [Official].
 - The attacker directly called, from outside the app, the lookup function the app uses to display member information [Official]. It is an instructive case of an exposed API.
+- The breach of an outsourced booking system (about 1,800 bookings) is in the separate record INC-2026-1217-SEIBU-PRINCE-BOOKING [Official].
 
 ## 2. Attack Techniques
 

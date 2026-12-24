@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Authentication/authorization (inferred) |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Official] |
-| Record Date | 2026-12-15 |
+| Record Date | 2026-12-25 |
 
 ## 1. Incident Overview
 
@@ -31,6 +31,7 @@
 
 - 10.4: KEPCO disclosed that, following an NIS notice on 10.1, the names, departments and phone numbers of about 24,000 employees had been posted on an external web page (a private cloud based in Hong Kong); on 10.23 about 11,000 retirees and vendor staff were added, bringing the total to 35,528 (for 400 current employees this included access-system facial recognition codes). The cause is under investigation, with hacking and a vendor leak both considered. [Reported]
 - 11.19: An account named "Noiem" claimed on DarkForums to hold 592,585 KEPCO external user records, 48,697 internal user records, and supplier and bidding data; KEPCO received the hacker's email notifying it of the data theft the same day and confirmed the sample data on the 20th. [Reported]
+- 12.23: KEPCO said the 11.19 leak held 466 military-related files, 6 of them non-public: five layout drawings of power receiving facilities and one electrical design drawing from a project with the Air Force. On 11.24 it had said the material was public. [Reported]
 
 ## 2. Attack Techniques
 
@@ -60,6 +61,8 @@
 - Aju Business Daily (아주경제), KEPCO CEO Kim Dong-cheol apologizes for personal data leak (2026.10.19): https://ajunews.com/view/20261019111801292
 - Dailysecu (데일리시큐), [Exclusive] Claim on dark web of "obtaining KEPCO personal data and bidding data"… possible link to e-procurement system SRM needs investigation (2026.11.20): https://www.dailysecu.com/news/articleView.html?idxno=209634
 - Dailysecu, [Exclusive follow-up 2] PIPC opens investigation into KEPCO leak of 1.52 million people's data… KEPCO admits "received threatening email from hacker on the 19th" (2026.11.23): https://www.dailysecu.com/news/articleView.html?idxno=209678
+- Weekly Hankook, KEPCO: six non-public military documents leaked in hack (2026.12.23): https://weekly.hankooki.com/news/articleView.html?idxno=7200422
+- Green Economy News, KEPCO admits leak of non-public military data after 29 days (2026.12.24): https://greened.kr/news/articleView.html?idxno=358522
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2, 3.8, 4.5

@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Authentication/authorization (inferred) |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Official] |
-| Record Date | 2026-12-24 |
+| Record Date | 2026-12-25 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - Intrusion around 03:00 on 12.10, confirmed 12.11, apology 12.14 [Official]
 - Data of customers, shareholders, employees and job applicants, including resident registration numbers, health information, accounts and passport numbers [Reported]
 - Attack IPs and unauthorized logins blocked, authorities notified, warning issued about impersonation phishing [Official]
+- 12.22: Online Pharm notified more affected customers. Files for holiday gifts and plants held names, addresses, mobiles, emails, companies and titles. The scale is under investigation [Reported]
 
 ## 2. Attack Techniques
 
@@ -47,6 +48,7 @@
 - EBN, Hanmi Pharmaceutical Group hit by cyberattack… personal data of customers, shareholders and employees leaked (2026.12.14): https://www.ebn.co.kr/news/articleView.html?idxno=1734542
 - Supple, Hanmi Pharmaceutical hack… customers' license numbers and even health/medical information possibly leaked (2026.12.14): https://supple.kr/news/cmxn8daqzmax2vrxhgo9z3tp1
 - Boannews, NemesIIS attacks spread in Korea (2026.12.22): https://www.boannews.com/news/articleView.html?idxno=148151
+- Hit News, Online Pharm confirms further customer data leak (2026.12.22): https://www.hitnews.co.kr/news/articleView.html?idxno=81929
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2, 3.8, 4.5

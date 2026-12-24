@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Accounts/keys/sessions |
 | ATT&CK Initial Access | T1078 Valid Accounts (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-24 |
+| Record Date | 2026-12-25 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - 12.17: Reported to the FSS, PIPC and KISA. The notice and press reports came on 12.23. [Reported]
 - Card numbers were encrypted, but a decryption function was found to have run. Whether plaintext leaked is being checked. Expiry dates and CVC were not included. [Reported]
 - Knock-on damage: Seoul Paik Hospital (patient number, name), Ilsan Paik Hospital (patient number) and International St. Mary's Hospital (patient numbers of some 2020.7–2025.12 payers). [Official/Reported]
+- SmartRPA at Korea Payment Networks was also accessed on the same day (12.12). See the separate record INC-2026-1224-KPN-SMARTRPA. [Reported]
 
 ## 2. Attack Techniques
 

@@ -4,11 +4,11 @@
 
 These records split the incidents covered in the Chapter 2 table, Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident. The records are updated daily and the report every Sunday, so their counts can differ in between.
 
-- Counts: <!--n:kinds-->373 domestic, 17 domestic game companies, 26 overseas game companies and 423 overseas incidents<!--/n-->. The full list is in [LIST_EN.md](LIST_EN.md). `index.json` contains them all, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
+- Counts: <!--n:kinds-->393 domestic, 17 domestic game companies, 26 overseas game companies and 425 overseas incidents<!--/n-->. The full list is in [LIST_EN.md](LIST_EN.md). `index.json` contains them all, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
 - Incidents left out of the table (attacker claims, not hacking, original source unconfirmed) and the reasons are in [analysis/](analysis/).
 - Counts and shares are in [STATS_EN.md](STATS_EN.md), regenerated daily from `index.json` by `scripts/make_stats.py`. The same script fills in the counts and record date in this README and LIST.
 - License: records and data are CC BY 4.0, scripts are MIT. Please [credit the source](#license-and-attribution) whenever you use them.
-- Record date: <!--n:date-->2026-12-24<!--/n--> (by disclosure date, newest first)
+- Record date: <!--n:date-->2026-12-25<!--/n--> (by disclosure date, newest first)
 
 ## Contents
 
@@ -107,8 +107,8 @@ Major incidents are analyzed separately in `deep/{Incident ID}_DEEP_KR.md` / `_D
 - Evidence level and damage size are marked separately. Even if damage is large, if the only evidence is [Reported], it stays that way.
 - The disclosure date is the earliest of the company notice, the report to authorities, and the first media report. On 2026-12-15, 5 incidents were corrected and their incident IDs changed (Hyundai Card 1206→1208, Internet Post Office 1125→1127, Yellow Umbrella 1110→1114, Lezhin Comics 1130→1203, SOOP 1206→1209). On 2026-12-16, 3 more were corrected (KEPCO 1122→1120, Happy ICT 1211→1207, Cashwalk 1101→1203: the occurrence date had been recorded as the disclosure date).
 
-Attack cost distribution (domestic and game companies, incl. inferred): <!--n:cost-->Low 133, Medium 83, High 5, Unknown 195<!--/n-->
-Attack techniques (same scope): <!--n:technique-->confirmed from public sources 236, undisclosed 180<!--/n-->
+Attack cost distribution (domestic and game companies, incl. inferred): <!--n:cost-->Low 138, Medium 83, High 5, Unknown 210<!--/n-->
+Attack techniques (same scope): <!--n:technique-->confirmed from public sources 241, undisclosed 195<!--/n-->
 
 ## List
 

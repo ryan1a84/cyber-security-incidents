@@ -18,13 +18,14 @@
 | Failed Control (practitioner view) | Authentication/authorization (inferred) |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-25 |
 
 ## 1. Incident Overview
 
 - 9.11: On two days, the 11th and 14th, customer personal data leaked through unauthorized access via the student information lookup function. [Reported]
 - 9.15: The company confirmed the leak during an internal security review and suspended the account involved. [Reported]
 - 9.21: Customer companies and instructors running courses on LiveClass, such as SecureMentor (시큐어멘토), also notified members of the leak. [Reported]
+- 12.23: It was breached again through an internal function bypass. See the separate record INC-2026-1225-FUTURESCHOLE-LIVECLS-2. [Reported]
 
 ## 2. Attack Techniques
 

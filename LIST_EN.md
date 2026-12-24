@@ -3,14 +3,33 @@
 # 2026 Security Incident List (all domestic and overseas)
 
 - By disclosure date, newest first. The record date and classification criteria are in the [README](README_EN.md).
-- Counts: <!--n:kinds_total-->373 domestic, 17 domestic game companies, 26 overseas game companies and 423 overseas incidents, 839 in all<!--/n-->. Use the `Category` column to filter.
+- Counts: <!--n:kinds_total-->393 domestic, 17 domestic game companies, 26 overseas game companies and 425 overseas incidents, 861 in all<!--/n-->. Use the `Category` column to filter.
 - Region and failed control for overseas incidents are in each record and in `index.json` (`region`, `control`).
 - License: CC BY 4.0. Please [credit the source](README_EN.md#license-and-attribution) whenever you use it.
 
 | Disclosed | Target | Category | Attack Cost | Initial Access Path | Record | Deep |
 |---|---|---|---|---|---|---|
+| 12.25 | FutureSchole (퓨쳐스콜레) (LiveClass, second breach) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1225-FUTURESCHOLE-LIVECLS-2](Korea/INC-2026-1225-FUTURESCHOLE-LIVECLS-2_EN.md) |  |
+| 12.24 | Far East University (극동대학교) (admissions system and dormitory website) | Domestic | Unknown | Undisclosed | [INC-2026-1224-KDU-ADMISSION](Korea/INC-2026-1224-KDU-ADMISSION_EN.md) |  |
+| 12.24 | Daewon Entertainment (대원엔터테인먼트) (Channel J website) | Domestic | Low | Direct web/API attack (inferred) | [INC-2026-1224-DAEWON-CHANNELJ](Korea/INC-2026-1224-DAEWON-CHANNELJ_EN.md) |  |
+| 12.24 | Woongjin (웅진) (SAP B1 Help support service) | Domestic | Unknown | Undisclosed | [INC-2026-1224-WOONGJIN-SAPB1](Korea/INC-2026-1224-WOONGJIN-SAPB1_EN.md) |  |
+| 12.24 | Jainwon (자인원) (HR tools H.Place, Hiring Solution S, H.Performance) | Domestic | Unknown | Undisclosed | [INC-2026-1224-JAINWON](Korea/INC-2026-1224-JAINWON_EN.md) |  |
+| 12.24 | Cloocus (클루커스) (cloud MSP, internal business system) | Domestic | Medium(inferred) | Use of accounts/keys (inferred) | [INC-2026-1224-CLOOCUS](Korea/INC-2026-1224-CLOOCUS_EN.md) |  |
+| 12.24 | IDS&TRUST (아이디에스앤트러스트) (Daewoong Pharmaceutical affiliate, ERP system) | Domestic | Unknown | Undisclosed | [INC-2026-1224-IDSTRUST-ERP](Korea/INC-2026-1224-IDSTRUST-ERP_EN.md) |  |
+| 12.24 | Korea Payment Networks (한국결제네트웍스) (merchant system SmartRPA, SNUH) | Domestic | Unknown | Undisclosed | [INC-2026-1224-KPN-SMARTRPA](Korea/INC-2026-1224-KPN-SMARTRPA_EN.md) |  |
+| 12.24 | KC (케이씨) (chip gas and chemical supply equipment) | Domestic | Unknown | Undisclosed | [INC-2026-1224-KC-TECH](Korea/INC-2026-1224-KC-TECH_EN.md) |  |
+| 12.24 | Samwhan Corporation (삼환기업) (internal servers) | Domestic | Unknown | Undisclosed | [INC-2026-1224-SAMWHAN](Korea/INC-2026-1224-SAMWHAN_EN.md) |  |
+| 12.24 | Newsystock (뉴지스탁) (Genport, second breach) | Domestic | Unknown | Undisclosed | [INC-2026-1224-NEWSYSTOCK-2](Korea/INC-2026-1224-NEWSYSTOCK-2_EN.md) |  |
+| 12.24 | Jungwon University (중원대학교) (academic database) | Domestic | Unknown | Undisclosed | [INC-2026-1224-JUNGWON-UNIV](Korea/INC-2026-1224-JUNGWON-UNIV_EN.md) |  |
+| 12.24 | Busan Transportation Corporation (부산교통공사) (Busan metro mobile app) | Domestic | Unknown | Undisclosed | [INC-2026-1224-HUMETRO](Korea/INC-2026-1224-HUMETRO_EN.md) |  |
+| 12.24 | Korea Federation of Banks (전국은행연합회) (loan agent lookup system) | Domestic | Unknown | Undisclosed | [INC-2026-1224-KFB-LOAN-AGENT](Korea/INC-2026-1224-KFB-LOAN-AGENT_EN.md) |  |
+| 12.23 | Woongjin (웅진) (holding company, employee data) | Domestic | Unknown | Undisclosed | [INC-2026-1223-WOONGJIN-HOLDINGS](Korea/INC-2026-1223-WOONGJIN-HOLDINGS_EN.md) |  |
+| 12.23 | TmaxTibero (티맥스티베로) (internal system GTIMS) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1223-TMAXTIBERO-GTIMS](Korea/INC-2026-1223-TMAXTIBERO-GTIMS_EN.md) |  |
+| 12.23 | Careernet (커리어넷) (job portal Career, AI aptitude test C16) | Domestic | Unknown | Undisclosed | [INC-2026-1223-CAREERNET-CAREER](Korea/INC-2026-1223-CAREERNET-CAREER_EN.md) |  |
 | 12.23 | Ministry of Foreign Affairs (외교부) (consular call center social-media consultation system) | Domestic | Unknown | Undisclosed | [INC-2026-1223-MOFA-CONSULAR-CALLCENTER](Korea/INC-2026-1223-MOFA-CONSULAR-CALLCENTER_EN.md) |  |
 | 12.23 | Bandai Namco Entertainment (THE IDOLM@STER Million Live! Theater Days, Japan) | Overseas Game Company | Unknown | Undisclosed | [INC-2026-1223-BANDAI-NAMCO-MILLISHITA](global/INC-2026-1223-BANDAI-NAMCO-MILLISHITA_EN.md) |  |
+| 12.22 | HiLokal (하이로컬) (language exchange app) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1222-HILOKAL](Korea/INC-2026-1222-HILOKAL_EN.md) |  |
+| 12.22 | Watcha (왓챠) (OTT, gift purchases and TV login) | Domestic | Low | Direct web/API attack | [INC-2026-1222-WATCHA-GIFT](Korea/INC-2026-1222-WATCHA-GIFT_EN.md) |  |
 | 12.22 | The White Communication (더화이트커뮤니케이션) (customer support SaaS) | Domestic | Medium (inferred) | Use of accounts/keys (inferred) | [INC-2026-1222-TWC-EASYAI](Korea/INC-2026-1222-TWC-EASYAI_EN.md) |  |
 | 12.22 | Featuring (피처링) (influencer marketing platform) | Domestic | Unknown | Undisclosed | [INC-2026-1222-FEATURING](Korea/INC-2026-1222-FEATURING_EN.md) |  |
 | 12.22 | Wad (와드) (restaurant booking service CatchTable) | Domestic | Low | Use of accounts/keys | [INC-2026-1222-CATCHTABLE](Korea/INC-2026-1222-CATCHTABLE_EN.md) |  |
@@ -45,6 +64,7 @@
 | 12.19 | ZIPAIR (airline, chat support system, Japan) | Overseas | Medium | Via vendor/cloud | [INC-2026-1219-ZIPAIR-CHAT](global/INC-2026-1219-ZIPAIR-CHAT_EN.md) |  |
 | 12.19 | Babaground (바바그라운드) (travel platform Noneunbeop, 노는법) | Domestic | Medium | Use of accounts/keys | [INC-2026-1219-NONEUNBEOP](Korea/INC-2026-1219-NONEUNBEOP_EN.md) |  |
 | 12.19 | Seoul National University TEPS Committee (서울대 텝스관리위원회; TEPS website) | Domestic | Unknown | Undisclosed | [INC-2026-1219-SNU-TEPS](Korea/INC-2026-1219-SNU-TEPS_EN.md) |  |
+| 12.18 | Yeji Solution (예지솔루션) (digital marketing agency) | Domestic | Unknown | Undisclosed | [INC-2026-1218-YEJI-SOLUTION](Korea/INC-2026-1218-YEJI-SOLUTION_EN.md) |  |
 | 12.18 | Sartorius Korea Biotech (싸토리우스코리아바이오텍) (bioprocess equipment) | Domestic | Unknown | Undisclosed | [INC-2026-1218-SARTORIUS-KOREA-BIOTECH](Korea/INC-2026-1218-SARTORIUS-KOREA-BIOTECH_EN.md) |  |
 | 12.18 | Inixsoft (아이닉스소프트) (KalOnline) | Domestic Game | Unknown | Undisclosed | [INC-2026-1218-INIXSOFT-KALONLINE](Korea/INC-2026-1218-INIXSOFT-KALONLINE_EN.md) |  |
 | 12.18 | Daou Technology (다우기술) (online store management Sabangnet) | Domestic | Medium | Use of accounts/keys | [INC-2026-1218-DAOU-SABANGNET](Korea/INC-2026-1218-DAOU-SABANGNET_EN.md) |  |
@@ -62,9 +82,10 @@
 | 12.18 | Korea Federation of Savings Banks (저축은행중앙회) (ad review system) | Domestic | Medium | Use of accounts/keys | [INC-2026-1218-FSB-AD-REVIEW](Korea/INC-2026-1218-FSB-AD-REVIEW_EN.md) |  |
 | 12.18 | Kyung Hee University (경희대학교) (portal and Info21) | Domestic | Unknown | Undisclosed | [INC-2026-1218-KYUNGHEE-UNIV-INFO21](Korea/INC-2026-1218-KYUNGHEE-UNIV-INFO21_EN.md) |  |
 | 12.18 | Mobirix (모비릭스) | Domestic Game | Low(inferred) | Use of accounts/keys | [INC-2026-1218-MOBIRIX](Korea/INC-2026-1218-MOBIRIX_EN.md) |  |
-| 12.18 | Webzen (웹젠; MU Monarch operations server, external contractor) | Domestic Game | Medium | Via vendor/cloud | [INC-2026-1218-WEBZEN-MU-MONARCH](Korea/INC-2026-1218-WEBZEN-MU-MONARCH_EN.md) |  |
+| 12.18 | Webzen (웹젠; MU Monarch operations server, external contractor) | Domestic Game | Low(inferred) | Direct web/API attack | [INC-2026-1218-WEBZEN-MU-MONARCH](Korea/INC-2026-1218-WEBZEN-MU-MONARCH_EN.md) |  |
 | 12.18 | Korea Water Resources Corporation (한국수자원공사; e-procurement, HR, waterworks systems) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1218-KWATER](Korea/INC-2026-1218-KWATER_EN.md) |  |
 | 12.18 | Hancom WITH (한컴위드; homepage and unused email backup server) | Domestic | Unknown | Undisclosed | [INC-2026-1218-HANCOM-WITH](Korea/INC-2026-1218-HANCOM-WITH_EN.md) |  |
+| 12.17 | Seibu Prince Hotels Worldwide (outsourced booking system, Japan) | Overseas | Medium | Via vendor/cloud | [INC-2026-1217-SEIBU-PRINCE-BOOKING](global/INC-2026-1217-SEIBU-PRINCE-BOOKING_EN.md) |  |
 | 12.17 | Korea Credit Card Electronic Settlement (한국신용카드결제, KOCES) (merchant settlement SmartRPA) | Domestic | Medium | Use of accounts/keys | [INC-2026-1217-KOCES-SMARTRPA](Korea/INC-2026-1217-KOCES-SMARTRPA_EN.md) |  |
 | 12.17 | KONAMI (official store Konami Style, Japan) | Overseas Game Company | Unknown | Undisclosed | [INC-2026-1217-KONAMI-STYLE](global/INC-2026-1217-KONAMI-STYLE_EN.md) |  |
 | 12.17 | Ikais (이카이스) (language learning platform MYPOOL) | Domestic | Low (inferred) | Direct web/API attack | [INC-2026-1217-MYPOOL](Korea/INC-2026-1217-MYPOOL_EN.md) |  |
@@ -137,6 +158,7 @@
 | 12.09 | Far East University (극동대학교; student competency development system) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1209-KDU-UNIV](Korea/INC-2026-1209-KDU-UNIV_EN.md) |  |
 | 12.09 | Emro (엠로; Emro Cloud operations portal) | Domestic | Low | Direct web/API attack | [INC-2026-1209-EMRO-CLOUD](Korea/INC-2026-1209-EMRO-CLOUD_EN.md) |  |
 | 12.09 | Hargreaves Lansdown (UK) | Overseas | Unknown | Undisclosed | [INC-2026-1209-HARGREAVES-LANSDOWN](global/INC-2026-1209-HARGREAVES-LANSDOWN_EN.md) |  |
+| 12.08 | ActiValues (hotel inquiry and booking forms talkappi, Toyoko Inn and others, Japan) | Overseas | Low | Direct web/API attack | [INC-2026-1208-ACTIVALUES-TALKAPPI](global/INC-2026-1208-ACTIVALUES-TALKAPPI_EN.md) |  |
 | 12.08 | Toomics (투믹스; internal work service) | Domestic | Unknown | Undisclosed | [INC-2026-1208-TOOMICS-SRC](Korea/INC-2026-1208-TOOMICS-SRC_EN.md) |  |
 | 12.08 | NHN Payco (NHN페이코; NHN Cloud) | Domestic | High(inferred) | Via vendor/cloud | [INC-2026-1208-NHN-PAYCO](Korea/INC-2026-1208-NHN-PAYCO_EN.md) |  |
 | 12.08 | Meatbox Global (미트박스글로벌; Meatbox) | Domestic | Unknown | Undisclosed | [INC-2026-1208-MEATBOX](Korea/INC-2026-1208-MEATBOX_EN.md) |  |
