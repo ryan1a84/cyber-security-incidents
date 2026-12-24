@@ -3,7 +3,7 @@
 # 2026 Security Incident List (all domestic and overseas)
 
 - By disclosure date, newest first. The record date and classification criteria are in the [README](README_EN.md).
-- 373 domestic, 17 domestic game companies, 26 overseas game companies and 423 overseas incidents, 839 in all. Use the `Category` column to filter.
+- <!--n:kinds_total-->373 domestic, 17 domestic game companies, 26 overseas game companies and 423 overseas incidents, 839 in all<!--/n-->. Use the `Category` column to filter.
 - Region and failed control for overseas incidents are in each record and in `index.json` (`region`, `control`).
 - License: CC BY 4.0. Please [credit the source](README_EN.md#license-and-attribution) whenever you use it.
 

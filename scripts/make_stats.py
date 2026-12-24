@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2026 ryan1a84
-"""index.json 하나만 읽어 STATS.md(한국어)와 STATS_EN.md(영어)를 만든다.
+"""index.json 하나만 읽어 STATS.md·STATS_EN.md를 만들고, README·LIST의 건수와 기준일을 채운다.
 
 실행: python3 -I scripts/make_stats.py [저장소 루트] [기준일 YYYY-MM-DD]
 - 저장소 루트를 주지 않으면 이 파일의 상위 폴더를 쓴다.
 - 기준일을 주지 않으면 오늘 날짜를 쓴다.
+- README·LIST에서는 <!--n:이름-->과 <!--/n--> 사이만 바꾼다. 채울 자리와 문구는 fills()에 있다.
+- 채울 자리가 없거나 겹치거나, 모르는 분류값이 있거나, LIST 행이 index.json과 다르면
+  아무 파일도 쓰지 않고 무엇이 문제인지 알린 뒤 종료 코드 1로 끝난다.
 표준 라이브러리만 쓴다. 집계 기준은 보고서 4·5장과 같다.
 """
 import datetime as dt
@@ -24,6 +27,8 @@ PATHS = ["웹·API 직접 공략", "계정·키 사용", "협력사·클라우�
 CONTROLS = ["인증·인가", "계정·키·세션", "협력사·클라우드 접근", "패치", "자산·데이터", "배포 무결성", "가용성", "미공개"]
 COSTS = ["낮음", "중간", "높음", "미상"]
 SCALES = ["큼", "중간", "작음"]
+REGIONS = ["북미", "아태·중동", "유럽", "캠페인"]
+TECHNIQUES = ["found", "undisclosed"]
 
 EN = {
     KR: "Domestic", KR_GAME: "Domestic game", OV_GAME: "Overseas game company", OV: "Overseas",
@@ -34,6 +39,7 @@ EN = {
     "배포 무결성": "Distribution integrity", "가용성": "Availability",
     "낮음": "Low", "중간": "Medium", "높음": "High", "미상": "Unknown",
     "큼": "Large", "작음": "Small",
+    "북미": "North America", "아태·중동": "Asia-Pacific/Middle East", "유럽": "Europe", "캠페인": "Campaign",
 }
 
 
@@ -92,9 +98,87 @@ def is_ransom_kr(r):
     return "랜섬" in (r.get("type") or "") + (r.get("cause") or "")
 
 
+def fills(items, lang):
+    """README·LIST에 채울 문구. {파일: {자리 이름: 문구}}"""
+    ko = lang == "ko"
+    t = (lambda k: k) if ko else (lambda k: EN[k])
+    by = Counter(r["kind"] for r in items)
+    ch4 = [r for r in items if r["kind"] != OV]
+    cost = Counter(base(r["attack_cost"])[0] for r in ch4)
+    tech = Counter(r["technique"] for r in ch4)
+    region = Counter(r["region"] for r in items if r["kind"] == OV)
+    costs = ", ".join(f"{t(k)} {cost[k]}" for k in COSTS)
+    regions = ", ".join(f"{t(k)} {region[k]}" for k in REGIONS)
+    if ko:
+        kinds = f"국내 {by[KR]}건, 국내 게임사 {by[KR_GAME]}건, 해외 게임사 {by[OV_GAME]}건, 해외 {by[OV]}건"
+        total = f"{kinds}, 모두 {len(items)}건"
+        techs = f"공개 자료로 확인 {tech['found']}건, 미공개 {tech['undisclosed']}건"
+        regions = f"{by[OV]}건: {regions}"
+        ov_game, overseas = f"{by[OV_GAME]}건", f"{by[OV]}건"
+    else:
+        kinds = (f"{by[KR]} domestic, {by[KR_GAME]} domestic game companies, "
+                 f"{by[OV_GAME]} overseas game companies and {by[OV]} overseas incidents")
+        total = f"{kinds}, {len(items)} in all"
+        techs = f"confirmed from public sources {tech['found']}, undisclosed {tech['undisclosed']}"
+        regions = f"{by[OV]} overseas incidents: {regions}"
+        ov_game, overseas = str(by[OV_GAME]), str(by[OV])
+    end = ".md" if ko else "_EN.md"
+    return {
+        "README" + end: {"kinds": kinds, "date": TODAY, "cost": costs, "technique": techs},
+        "LIST" + end: {"kinds_total": total},
+        "global/README" + end: {"ov_game": ov_game, "regions": regions, "date": TODAY, "overseas": overseas},
+    }
+
+
+def fill(name, text, values, errors):
+    """<!--n:이름-->…<!--/n--> 사이를 values로 바꾼다. 자리가 정확히 하나씩 있어야 한다."""
+    seen = Counter()
+
+    def put(m):
+        seen[m[1]] += 1
+        return f"<!--n:{m[1]}-->{values.get(m[1], m[2])}<!--/n-->"
+
+    # 예시로 적은 `<!--n:이름-->`(백틱 안)은 자리로 보지 않는다.
+    out = re.sub(r"(?<!`)<!--n:(\w+)-->((?:(?!<!--).)*)<!--/n-->(?!`)", put, text)
+    for k in values:
+        if seen[k] != 1:
+            errors.append(f"{name}: '{k}' 자리(<!--n:{k}-->…<!--/n-->)가 {seen[k]}개입니다. 1개여야 합니다.")
+    for k in seen.keys() - values.keys():
+        errors.append(f"{name}: '{k}'는 스크립트가 모르는 자리입니다.")
+    return out
+
+
+def check(items, errors):
+    """분류값이 목록 밖이면 합계가 건수와 어긋나므로 먼저 거른다."""
+    for r in items:
+        rules = [("kind", (KR, KR_GAME, OV_GAME, OV))]
+        if r.get("kind") == OV:
+            rules.append(("region", REGIONS))
+        else:
+            rules += [("attack_cost", COSTS), ("technique", TECHNIQUES)]
+        for field, names in rules:
+            if base(r.get(field))[0] not in names:
+                errors.append(f"index.json: {r.get('id')}의 {field} 값이 '{r.get(field)}'입니다.")
+
+
+def check_list(name, text, items, errors):
+    """LIST 표의 기록 링크와 index.json의 file이 같은지 본다."""
+    end = "_EN.md" if name.endswith("_EN.md") else "_KR.md"
+    rows = Counter(re.findall(r"\]\(((?:Korea|global)/INC-[^)]+)\)", text))
+    want = Counter(re.sub(r"_KR\.md$", end, r["file"]) for r in items)
+    for f in (want - rows):
+        errors.append(f"{name}: {f} 행이 없습니다.")
+    for f in (rows - want):
+        errors.append(f"{name}: {f} 행이 index.json에 없거나 겹칩니다.")
+
+
 def main():
     with open(os.path.join(ROOT, "index.json"), encoding="utf-8") as f:
         items = json.load(f)
+    errors = []
+    check(items, errors)
+    if errors:
+        fail(errors)
     by = Counter(r["kind"] for r in items)
     korea = [r for r in items if r["kind"] in (KR, KR_GAME)]
     ch4 = [r for r in items if r["kind"] in (KR, KR_GAME, OV_GAME)]
@@ -137,10 +221,28 @@ def main():
     s["ov"] = side(overseas, lambda r: r.get("ransomware") is True)
     s["latest"] = f"{latest.month}.{latest.day}"
 
+    out = {}
     for lang, name in (("ko", "STATS.md"), ("en", "STATS_EN.md")):
-        with open(os.path.join(ROOT, name), "w", encoding="utf-8") as f:
-            f.write(render(s, lang))
-    print(f"STATS.md, STATS_EN.md: 전체 {s['all_n']}건, 한국 {s['korea_n']}건, 해외 {s['ov_n']}건, 4장 {s['ch4_n']}건")
+        out[name] = render(s, lang)
+        for doc, values in fills(items, lang).items():
+            with open(os.path.join(ROOT, doc), encoding="utf-8", newline="") as f:
+                text = f.read()
+            if doc.startswith("LIST"):
+                check_list(doc, text, items, errors)
+            out[doc] = fill(doc, text, values, errors)
+    if errors:
+        fail(errors)
+    for name, text in out.items():
+        with open(os.path.join(ROOT, name), "w", encoding="utf-8", newline="") as f:
+            f.write(text)
+    print(f"{', '.join(out)}: 전체 {s['all_n']}건, 한국 {s['korea_n']}건, 해외 {s['ov_n']}건, 4장 {s['ch4_n']}건")
+
+
+def fail(errors):
+    print("아무 파일도 바꾸지 않았습니다. 아래를 고친 뒤 다시 실행하세요.", file=sys.stderr)
+    for e in errors:
+        print(f"- {e}", file=sys.stderr)
+    sys.exit(1)
 
 
 def render(s, lang):
