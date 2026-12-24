@@ -10,6 +10,22 @@ These records split the incidents covered in the Chapter 2 table, Chapter 5 and 
 - License: records and data are CC BY 4.0, scripts are MIT. Please [credit the source](#license-and-attribution) whenever you use them.
 - Record date: <!--n:date-->2026-12-24<!--/n--> (by disclosure date, newest first)
 
+## Contents
+
+- [How Non-Experts Can Use This](#how-non-experts-can-use-this)
+  - [Checking whether a service you use was breached](#checking-whether-a-service-you-use-was-breached)
+  - [Running a system without security staff](#running-a-system-without-security-staff)
+- [Folder Layout](#folder-layout)
+- [File Conventions](#file-conventions)
+- [Structure of a Record](#structure-of-a-record)
+- [Deep Analysis (deep/)](#deep-analysis-deep)
+- [Classification Criteria](#classification-criteria)
+- [List](#list)
+- [How to Add a New Incident](#how-to-add-a-new-incident)
+- [License and Attribution](#license-and-attribution)
+  - [How to Credit](#how-to-credit)
+  - [Not Covered by the License](#not-covered-by-the-license)
+
 ## How Non-Experts Can Use This
 
 You don't need to be a security expert to use these records. There are two common cases.
