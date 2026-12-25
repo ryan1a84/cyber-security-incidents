@@ -18,13 +18,14 @@
 | Failed Control (practitioner view) | Authentication/authorization (inferred) |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-26 |
 
 ## 1. Incident Overview
 
 - 10.20: On two occasions, October 20 19:41–19:43 and October 21 10:04–10:11, an unauthorized outsider accessed the Yonsei Portal Service and queried some members' personal data. [Official]
 - 10.22: The university announced the leak, reported to the PIPC, KISA and the Ministry of Education, and requested an investigation. It said student/employee numbers, IDs, mobile phones, emails, and system management items such as last login IP and login key were included, but no resident registration numbers etc. [Official]
 - 10.22: The scale was reported as about 10,000 current students, graduates, etc. The roughly 15,000 people in the lead list could not be confirmed in the original source. [Reported]
+- 12.24: A second incident hit the main website and academic system. It is recorded separately in INC-2026-1224-YONSEI-UNIV-2. [Reported]
 
 ## 2. Attack Techniques
 

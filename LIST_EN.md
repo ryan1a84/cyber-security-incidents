@@ -3,13 +3,18 @@
 # 2026 Security Incident List (all domestic and overseas)
 
 - By disclosure date, newest first. The record date and classification criteria are in the [README](README_EN.md).
-- Counts: <!--n:kinds_total-->393 domestic, 17 domestic game companies, 26 overseas game companies and 425 overseas incidents, 861 in all<!--/n-->. Use the `Category` column to filter.
+- Counts: <!--n:kinds_total-->398 domestic, 17 domestic game companies, 26 overseas game companies and 425 overseas incidents, 866 in all<!--/n-->. Use the `Category` column to filter.
 - Region and failed control for overseas incidents are in each record and in `index.json` (`region`, `control`).
 - License: CC BY 4.0. Please [credit the source](README_EN.md#license-and-attribution) whenever you use it.
 
 | Disclosed | Target | Category | Attack Cost | Initial Access Path | Record | Deep |
 |---|---|---|---|---|---|---|
+| 12.25 | Korea Customs Service (관세청) (traveler customs declaration website) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1225-KCS-TRAVELER-DECLARATION](Korea/INC-2026-1225-KCS-TRAVELER-DECLARATION_EN.md) |  |
+| 12.25 | NAVER Cloud (네이버클라우드) (NKS Kubernetes service for public agencies) | Domestic | Unknown | Undisclosed | [INC-2026-1225-NAVER-CLOUD-GOV-NKS](Korea/INC-2026-1225-NAVER-CLOUD-GOV-NKS_EN.md) |  |
+| 12.25 | Samsung Sorisaem Welfare Center (삼성소리샘복지관) (center for the deaf, internal systems) | Domestic | Unknown | Undisclosed | [INC-2026-1225-SAMSUNG-SORISAEM](Korea/INC-2026-1225-SAMSUNG-SORISAEM_EN.md) |  |
 | 12.25 | FutureSchole (퓨쳐스콜레) (LiveClass, second breach) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1225-FUTURESCHOLE-LIVECLS-2](Korea/INC-2026-1225-FUTURESCHOLE-LIVECLS-2_EN.md) |  |
+| 12.24 | Yonsei University (연세대학교) (main website and academic system, second breach) | Domestic | Unknown | Undisclosed | [INC-2026-1224-YONSEI-UNIV-2](Korea/INC-2026-1224-YONSEI-UNIV-2_EN.md) |  |
+| 12.24 | KSNET (케이에스넷) (WEBEDI service for merchants) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1224-KSNET-WEBEDI](Korea/INC-2026-1224-KSNET-WEBEDI_EN.md) |  |
 | 12.24 | Far East University (극동대학교) (admissions system and dormitory website) | Domestic | Unknown | Undisclosed | [INC-2026-1224-KDU-ADMISSION](Korea/INC-2026-1224-KDU-ADMISSION_EN.md) |  |
 | 12.24 | Daewon Entertainment (대원엔터테인먼트) (Channel J website) | Domestic | Low | Direct web/API attack (inferred) | [INC-2026-1224-DAEWON-CHANNELJ](Korea/INC-2026-1224-DAEWON-CHANNELJ_EN.md) |  |
 | 12.24 | Woongjin (웅진) (SAP B1 Help support service) | Domestic | Unknown | Undisclosed | [INC-2026-1224-WOONGJIN-SAPB1](Korea/INC-2026-1224-WOONGJIN-SAPB1_EN.md) |  |

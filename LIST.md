@@ -3,13 +3,18 @@ English: [LIST_EN.md](LIST_EN.md)
 # 2026년 보안사고 목록 (국내·해외 전체)
 
 - 공개일 기준, 최신순입니다. 기준일과 분류 기준은 [README](README.md)에 있습니다.
-- 건수: <!--n:kinds_total-->국내 393건, 국내 게임사 17건, 해외 게임사 26건, 해외 425건, 모두 861건<!--/n-->. `구분`으로 나눠 볼 수 있습니다.
+- 건수: <!--n:kinds_total-->국내 398건, 국내 게임사 17건, 해외 게임사 26건, 해외 425건, 모두 866건<!--/n-->. `구분`으로 나눠 볼 수 있습니다.
 - 해외 건의 지역·무너진 통제는 각 기록과 `index.json`(`region`, `control`)에 있습니다.
 - 라이선스: CC BY 4.0. 활용할 때는 [출처를 꼭 표기](README.md#라이선스와-출처-표기)해 주세요.
 
 | 공개일 | 대상 | 구분 | 공격 비용 | 최초 침투 경로 | 기록 | 심층 |
 |---|---|---|---|---|---|---|
+| 12.25 | 관세청 (여행자 휴대품 세관신고 웹) | 국내 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-1225-KCS-TRAVELER-DECLARATION](Korea/INC-2026-1225-KCS-TRAVELER-DECLARATION_KR.md) |  |
+| 12.25 | 네이버클라우드 (공공기관용 쿠버네티스 서비스 NKS) | 국내 | 미상 | 미공개 | [INC-2026-1225-NAVER-CLOUD-GOV-NKS](Korea/INC-2026-1225-NAVER-CLOUD-GOV-NKS_KR.md) |  |
+| 12.25 | 삼성소리샘복지관 (청각장애인 복지기관, 내부 전산) | 국내 | 미상 | 미공개 | [INC-2026-1225-SAMSUNG-SORISAEM](Korea/INC-2026-1225-SAMSUNG-SORISAEM_KR.md) |  |
 | 12.25 | 퓨쳐스콜레 (라이브클래스, 2차) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1225-FUTURESCHOLE-LIVECLS-2](Korea/INC-2026-1225-FUTURESCHOLE-LIVECLS-2_KR.md) |  |
+| 12.24 | 연세대학교 (대표 홈페이지·학사정보시스템, 2차) | 국내 | 미상 | 미공개 | [INC-2026-1224-YONSEI-UNIV-2](Korea/INC-2026-1224-YONSEI-UNIV-2_KR.md) |  |
+| 12.24 | 케이에스넷 (가맹점용 WEBEDI 서비스) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1224-KSNET-WEBEDI](Korea/INC-2026-1224-KSNET-WEBEDI_KR.md) |  |
 | 12.24 | 극동대학교 (입시시스템·생활관 홈페이지) | 국내 | 미상 | 미공개 | [INC-2026-1224-KDU-ADMISSION](Korea/INC-2026-1224-KDU-ADMISSION_KR.md) |  |
 | 12.24 | 대원엔터테인먼트 (일본 콘텐츠 방송 채널J 홈페이지) | 국내 | 낮음 | 웹·API 직접 공략 (추정) | [INC-2026-1224-DAEWON-CHANNELJ](Korea/INC-2026-1224-DAEWON-CHANNELJ_KR.md) |  |
 | 12.24 | 웅진 (SAP B1 Help 고객 지원 서비스) | 국내 | 미상 | 미공개 | [INC-2026-1224-WOONGJIN-SAPB1](Korea/INC-2026-1224-WOONGJIN-SAPB1_KR.md) |  |

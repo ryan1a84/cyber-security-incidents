@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Vendor/cloud access |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Overseas (Official)] |
-| Record Date | 2026-12-15 |
+| Record Date | 2026-12-26 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,10 @@
 - On December 7, 5 titles including Umamusume and Granblue Fantasy went into maintenance, and on December 8 an additional intrusion path was confirmed.
 - Some game usage data leaked; it said names, addresses, phone numbers and emails were not affected.
 - It moved to AWS and reported to the police.
+- Report 2 on 12.25: For Granblue Fantasy, weapon compensation records, operation logs and user IDs may have leaked. Login IDs and passwords did not leak. [Official]
+- For Umamusume and Princess Connect! Re:Dive, a third party could view some data. No outside leak was confirmed, and link passwords set by 12.7 were invalidated. [Official]
+- Granblue resumed on 12.21, Umamusume on 12.23 and Princess Connect on 12.24. Rage of Bahamut and Deresute remain in maintenance. [Official]
+- Findings on the cause and intrusion path are due around February 2027. [Official]
 - When the MSP entrusted with server operations is breached, several titles can stop at once. This applies equally to Korean game companies [Inferred].
 
 ## 2. Attack Techniques
@@ -45,6 +49,7 @@
 
 ## References
 
+- Cygames, Emergency maintenance and leak of game usage data, report 2 (2026.12.25): https://www.cygames.co.jp/news/id-25289/
 - Cygames, Notice of unauthorized server access (2026.12.10): https://www.cygames.co.jp/news/id-25214/
 - NHN Techorus, Unauthorized access to data center management server, reports 1–3 (2026.12.7–12.11): https://nhn-techorus.com/support/detail/QsLiJWT9
 - issoh tech blog, Summary of NHN Techorus unauthorized access (2026.12): https://www.issoh.co.jp/tech/details/21257/

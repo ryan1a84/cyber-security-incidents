@@ -1,0 +1,51 @@
+# [Incident Record] Yonsei University (연세대학교) (main website and academic system, second breach)
+
+> Summary: Main website and academic system down; data of some members possibly leaked. Outside breach of servers with a ransom email; path undisclosed.
+
+| Field | Value |
+|---|---|
+| Incident ID | INC-2026-1224-YONSEI-UNIV-2 |
+| Target | Yonsei University (연세대학교) (main website and academic system, second breach) |
+| Category | Domestic |
+| Occurred | 12.24 |
+| Disclosed | 12.24 |
+| Type | Suspected ransomware |
+| Damage | Main website and academic system down; data of some members possibly leaked |
+| Cause | Outside breach of servers with a ransom email; path undisclosed |
+| Impact Scale | Medium |
+| Attack Cost | Unknown |
+| Initial Access Path (attacker view) | Undisclosed |
+| Failed Control (practitioner view) | Undisclosed |
+| ATT&CK Initial Access | Undisclosed (path undisclosed) |
+| Evidence | [Reported] |
+| Record Date | 2026-12-26 |
+
+## 1. Incident Overview
+
+- 12.24 about 12:00: Abnormal outside access to the main website was found. An email demanding money also arrived. [Reported]
+- 12.24: Police were asked to investigate and the Seoul cyber unit examined the site. Police suspect ransomware. [Reported]
+- 12.24 about 23:34: Members were emailed about a possible leak, and system access was limited to the campus network. [Reported]
+- 12.25: The website outage continued. Students could not check grades or hand in work. [Reported]
+- No link to the October portal leak (INC-2026-1022-YONSEI-UNIV) has been confirmed. [Reported]
+
+## 2. Attack Techniques
+
+- The intrusion method and flaw type are undisclosed. Encryption and the attacking group are also unconfirmed. [Reported] ([DailySecu, Yonsei hacked again after two months (2026.12.25)](https://www.dailysecu.com/news/articleView.html?idxno=210495))
+- It is not confirmed whether the outage came from ransomware or from the school's emergency block. [Reported] ([Boannews, Signs of another Yonsei hack after two months (2026.12.25)](https://www.boannews.com/news/articleView.html?idxno=148242))
+- Where we looked: Newsis, DailySecu, Boannews, SBS.
+
+## 3. Prevention Checkpoints
+
+- **Cause undisclosed:** First cut and check the routes and accounts between website and academic servers.
+- **Grade data:** Compare with backups before restoring to rule out tampering.
+- **Repeat breach:** Check again that accounts and keys from the October breach are gone.
+
+## References
+
+- DailySecu, Yonsei hacked again after two months (2026.12.25): https://www.dailysecu.com/news/articleView.html?idxno=210495
+- Boannews, Signs of another Yonsei hack after two months (2026.12.25): https://www.boannews.com/news/articleView.html?idxno=148242
+- Newsis, Yonsei server hack reported to police (2026.12.24): https://www.newsis.com/view/NISX20261224_0003923818
+- SBS, Yonsei and Customs Service also breached (2026.12.25): https://news.sbs.co.kr/news/endPage.do?news_id=N1008909938
+
+---
+Source: 2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec), Chapter 2
