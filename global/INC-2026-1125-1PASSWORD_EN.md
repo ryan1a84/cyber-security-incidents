@@ -18,12 +18,13 @@
 | Failed Control (practitioner view) | Accounts/keys/sessions |
 | ATT&CK Initial Access | T1078 Valid Accounts (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-27 |
 
 ## 1. Incident Overview
 
 - Password management service 1Password said source code and customer account metadata were taken after an employee's company GitHub account was taken over [Official].
 - It said customer vault contents and the apps and browser extensions were not affected [Official]. The number of affected customers was not disclosed.
+- Follow-up (12.18): It began with a fake job interview task on November 14: a developer's personal device was infected, and the attacker moved over SSH to the work machine and stole a GitHub token [Reported].
 
 ## 2. Attack Techniques
 
@@ -41,6 +42,7 @@
 ## References
 
 - The Register, Hackers help themselves to 1Password's source code and customer data (2026.11.26): https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317
+- SecurityWeek, Fake Job Interview Led to 1Password Data Breach (2026.12.18): https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5 · Appendix C

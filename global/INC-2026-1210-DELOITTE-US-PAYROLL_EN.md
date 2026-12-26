@@ -1,6 +1,6 @@
 # [Incident Record] Deloitte US (payroll data, US)
 
-> Summary: Payroll records of US employees, SSNs, bank accounts and corporate card numbers. Unauthorized access; path undisclosed.
+> Summary: Payroll records of about 390,000 people: SSNs, bank accounts, corporate card numbers. Unauthorized access; path undisclosed.
 
 | Field | Value |
 |---|---|
@@ -10,7 +10,7 @@
 | Occurred | Confirmed 9.21 |
 | Disclosed | 12.10 |
 | Type | Data leak |
-| Damage | Payroll records of US employees, SSNs, bank accounts and corporate card numbers |
+| Damage | Payroll records of about 390,000 people: SSNs, bank accounts, corporate card numbers |
 | Cause | Unauthorized access; path undisclosed |
 | Impact Scale | Large |
 | Attack Cost | Unknown |
@@ -18,12 +18,13 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-27 |
 
 ## 1. Incident Overview
 
 - Deloitte US notified US employees of a payroll data leak on December 10 [Official].
 - It said client data and systems were not affected and did not disclose the number of people affected [Official].
+- Follow-up (12.18): Breach notification data puts the number affected at about 390,000 [Reported].
 
 ## 2. Attack Techniques
 
@@ -40,6 +41,7 @@
 ## References
 
 - SecurityWeek, Deloitte Notifies US Employees of Payroll Data Breach (2026.12.14): https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/
+- SecurityWeek, In Other News: Deloitte Breach Affects 390k, Google's Gemini Titanium, Record Crypto Theft (2026.12.18): https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

@@ -1,6 +1,6 @@
 # [Incident Record] Quest Diagnostics (clinical laboratory, US)
 
-> Summary: Patient records accessed in the test ordering and results system of Quest, the largest US clinical laboratory. Scale and path undisclosed.
+> Summary: About 2.45 million people; may include SSNs, diagnosis codes and lab results. Unauthorized access to the Quanum LSM system; path undisclosed.
 
 | Field | Value |
 |---|---|
@@ -10,21 +10,22 @@
 | Occurred | 10.21 |
 | Disclosed | 10.22 |
 | Type | Data leak |
-| Damage | Patient records accessed in the test ordering and results lookup system |
+| Damage | About 2.45 million people; may include SSNs, diagnosis codes and lab results |
 | Cause | Unauthorized access to the Quanum LSM system; path undisclosed |
-| Impact Scale | Small |
+| Impact Scale | Large |
 | Attack Cost | Unknown |
 | Initial Access Path (attacker view) | Undisclosed |
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Overseas (Official)] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-27 |
 
 ## 1. Incident Overview
 
 - Quest Diagnostics learned of unauthorized access to its Quanum LSM system on October 21 and disclosed it in an 8-K (Item 8.01) [Official].
 - Quanum LSM is the system client organizations use to order tests and view results, and the company believes an outsider accessed some patient records [Official].
 - The full scope is under investigation, and the company said there was no major disruption to business operations [Official].
+- Follow-up (12.21): About 2.45 million people were affected. Data accessed on 10.12~10.21 may include Social Security numbers, diagnosis codes and lab results [Reported].
 
 ## 2. Attack Techniques
 
@@ -40,6 +41,7 @@
 ## References
 
 - Quest Diagnostics, Form 8-K Item 8.01 (SEC, 2026.10.22): https://www.sec.gov/Archives/edgar/data/0001022079/000094787126000941/ss6979200_8k.htm
+- SecurityWeek, Quest Diagnostics Data Breach Impacts 2.45 Million People (2026.12.21): https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

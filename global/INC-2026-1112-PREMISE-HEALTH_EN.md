@@ -1,6 +1,6 @@
 # [Incident Record] Premise Health (US)
 
-> Summary: About 417,000 people in total across filings in 5 states (SSNs, medical data). An employee exfiltrated company data without authorization for about 6 months (insider).
+> Summary: 2.76 million patients (SSNs, medical information). An employee exfiltrated company data without authorization for about 6 months (insider).
 
 | Field | Value |
 |---|---|
@@ -10,7 +10,7 @@
 | Occurred | 3.26 (discovered 9.18) |
 | Disclosed | 11.12 |
 | Type | Data leak (insider) |
-| Damage | About 417,000 people in total across filings in 5 states (SSNs, medical data) |
+| Damage | 2.76 million patients (SSNs, medical information) |
 | Cause | An employee exfiltrated company data without authorization for about 6 months (insider) |
 | Impact Scale | Large |
 | Attack Cost | Low (inferred) |
@@ -18,12 +18,13 @@
 | Failed Control (practitioner view) | Accounts/keys/sessions (inferred) |
 | ATT&CK Initial Access | T1078 Valid Accounts (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-27 |
 
 ## 1. Incident Overview
 
 - Onsite healthcare provider Premise Health disclosed unauthorized data exfiltration by an employee [Official]. It said it was not hacking or ransomware.
 - Filings in 5 states, including 262,000 in Texas, total about 417,000 people; the nationwide total is undisclosed [Reported].
+- Follow-up (12.21): The number affected rose to 2.76 million on the HHS portal [Reported].
 
 ## 2. Attack Techniques
 
@@ -39,6 +40,7 @@
 ## References
 
 - BankInfoSecurity, Premise Health Insider Breach Could Affect Millions (2026.11.12): https://www.bankinfosecurity.com/premise-health-insider-breach-could-affect-millions-a-33377
+- HIPAA Journal, Premise Health Insider Data Theft Incident Affects 2.76M Patients (2026.12.21): https://www.hipaajournal.com/premise-health-telecare-corp-enara-health-data-breaches/
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

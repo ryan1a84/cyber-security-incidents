@@ -1,6 +1,6 @@
 # [Incident Record] Nestlé (food, Switzerland)
 
-> Summary: Employee, some consumer and vendor/partner data (scale undisclosed). Unauthorized access; path undisclosed.
+> Summary: Staff and partner directory with over 1 million email addresses. Unauthorized access; path undisclosed.
 
 | Field | Value |
 |---|---|
@@ -10,20 +10,21 @@
 | Occurred | Undisclosed |
 | Disclosed | 12.7 |
 | Type | Data leak |
-| Damage | Employee, some consumer and vendor/partner data (scale undisclosed) |
+| Damage | Staff and partner directory with over 1 million email addresses |
 | Cause | Unauthorized access; path undisclosed |
-| Impact Scale | Medium |
+| Impact Scale | Large |
 | Attack Cost | Unknown |
 | Initial Access Path (attacker view) | Undisclosed |
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-27 |
 
 ## 1. Incident Overview
 
 - After saying on December 7 that it was investigating a possible cyberattack, Nestlé confirmed on December 10 unauthorized access to employee, consumer and vendor/partner data [Official].
 - Two extortion groups each posted employee directory records that appear to be the same data [Claimed].
+- Follow-up (12.22): More than 1 million email addresses were found in the leaked staff and partner directory, along with names, phone numbers and job titles [Reported].
 
 ## 2. Attack Techniques
 
@@ -41,6 +42,7 @@
 
 - SecurityWeek, Nestle Confirms Hackers Accessed Employee and Consumer Data (2026.12.10): https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/
 - Privacy Guides, Data Breach Roundup (Dec 4 - 10, 2026) (2026.12.11): https://privacyguides.org/news/2026/12/11/data-breach-roundup-dec-4-10-2026
+- SecurityWeek, 1 Million Email Addresses Exposed in Nestle Data Breach (2026.12.22): https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

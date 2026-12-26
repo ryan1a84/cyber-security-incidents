@@ -18,12 +18,13 @@
 | 무너진 통제 (실무 관점) | 미공개 |
 | ATT&CK 초기 침투 | 미상 (경로 미공개) |
 | 근거 | [공식·보도] |
-| 기록 기준일 | 2026-12-16 |
+| 기록 기준일 | 2026-12-27 |
 
 ## 1. 사건 개요
 
 - 12월 4일부터 미국 10여 개 주 정부 시스템이 공격받아 캔자스·메릴랜드·미주리·텍사스 실업수당 시스템이 멈췄습니다 [보도].
 - 사회보장청(SSA)이 주 실업보험 시스템과의 연결을 예방 차원에서 끊었고, 메릴랜드주는 비상사태를 선포했습니다 [공식].
+- 후속(12.23): 캔자스주는 12월 21일 재난 비상사태를 선포하고, 2018.7~2026.12.9 실업수당 청구자의 개인정보가 유출됐다고 확인했습니다. 메릴랜드·미주리에 이어 세 번째 비상 선포입니다 [보도].
 
 ## 2. 공격 기법
 
@@ -40,6 +41,7 @@
 ## 참고 자료
 
 - SecurityWeek, Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks (2026.12.14): https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/
+- The Record, City of Omaha confirms ransomware attack as states declare cyber emergencies (2026.12.23): https://therecord.media/omaha-cyberattack-ransomware-nebraska
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 5장·부록 C

@@ -18,12 +18,13 @@
 | 무너진 통제 (실무 관점) | 계정·키·세션 |
 | ATT&CK 초기 침투 | T1078 Valid Accounts (추정 매핑) |
 | 근거 | [공식·보도] |
-| 기록 기준일 | 2026-12-16 |
+| 기록 기준일 | 2026-12-27 |
 
 ## 1. 사건 개요
 
 - 비밀번호 관리 서비스 1Password가 직원의 회사 GitHub 계정 탈취로 소스코드와 고객 계정 메타데이터가 빠져나갔다고 밝혔습니다 [공식].
 - 고객 볼트 내용과 앱·브라우저 확장은 영향이 없다고 했습니다 [공식]. 피해 고객 수는 공개하지 않았습니다.
+- 후속(12.18): 시작은 11월 14일 가짜 채용 면접 과제였습니다. 개발자 개인 기기가 감염된 뒤 SSH로 업무용 기기에 옮겨가 GitHub 토큰을 훔쳤습니다 [보도].
 
 ## 2. 공격 기법
 
@@ -41,6 +42,7 @@
 ## 참고 자료
 
 - The Register, Hackers help themselves to 1Password's source code and customer data (2026.11.26): https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317
+- SecurityWeek, Fake Job Interview Led to 1Password Data Breach (2026.12.18): https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 5장·부록 C

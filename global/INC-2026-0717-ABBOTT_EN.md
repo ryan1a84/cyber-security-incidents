@@ -1,6 +1,6 @@
 # [Incident Record] Abbott (USA)
 
-> Summary: Unauthorized access to systems of the cancer diagnostics division (formerly Exact Sciences) confirmed. ShinyHunters claims it breached SSO accounts through voice phishing.
+> Summary: Data of about 14.5 million patients on legacy cancer diagnostics systems. Claimed theft of SSO accounts through voice phishing targeting employees.
 
 | Field | Value |
 |---|---|
@@ -10,21 +10,22 @@
 | Occurred | - |
 | Disclosed | 7.17 |
 | Type | Data leak |
-| Damage | Unauthorized access to internal systems of the cancer diagnostics division |
+| Damage | Data of about 14.5 million patients on legacy cancer diagnostics systems |
 | Cause | Claimed theft of SSO accounts through voice phishing targeting employees |
-| Impact Scale | Small |
+| Impact Scale | Large |
 | Attack Cost | Medium (inferred) |
 | Initial Access Path (attacker view) | Use of accounts/keys (inferred) |
 | Failed Control (practitioner view) | Accounts/keys/sessions (inferred) |
 | ATT&CK Initial Access | T1078 Valid Accounts (inferred mapping) |
 | Evidence | [Overseas (Official/Reported)] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-27 |
 
 ## 1. Incident Overview
 
 - Abbott confirmed unauthorized access to some internal systems of its cancer diagnostics division (former Exact Sciences systems) [Official].
 - ShinyHunters claimed it voice-phished several employees in mid-June, stole Microsoft Entra SSO accounts, and exfiltrated 30 million rows of customer data and more than 1 million SSNs [Claimed].
 - Separately, ShadowByt3$ claimed to have breached LabCentral, an externally hosted customer portal, but Abbott countered that it holds only public reference documents [Official].
+- Follow-up (12.22): Abbott began notifying patients in December; about 14.5 million people are counted, tied to legacy systems of its former Exact Sciences cancer diagnostics business [Reported].
 
 ## 2. Attack Techniques
 
@@ -42,6 +43,7 @@
 
 - BleepingComputer, Abbott investigates two cyber incidents (2026.7.17): https://www.bleepingcomputer.com/news/security/abbott-laboratories-probes-two-cyber-incidents-amid-extortion-claims/
 - Security Boulevard, July 2026 data breach roundup (2026.8): https://securityboulevard.com/2026/08/from-perimeter-disruption-to-double-extortion-the-july-2026-data-breach-roundup/
+- HIPAA Journal, Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach (2026.12.22): https://www.hipaajournal.com/abbott-investigating-cyberattack-claims/
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C
