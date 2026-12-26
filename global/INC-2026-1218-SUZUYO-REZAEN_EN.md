@@ -25,6 +25,7 @@
 - The company maintaining the Rezaen booking system confirmed unauthorized access on December 14, and the system has been down since that day. [Official]
 - The Care Work Foundation used it for training applications, and names, emails and phone numbers of 992 applicants to a ministry-commissioned course are confirmed leaked. No payment data or My Number was collected. [Official]
 - Ibaraki and other prefectures that commissioned training from the foundation also announced possible leaks. [Official]
+- Yamaguchi Prefecture (12.24, about 600 records) and Niigata City (12.25, 2 seminar applicants) followed. [Reported]
 
 ## 2. Attack Techniques
 
@@ -41,6 +42,7 @@
 
 - MHLW notice on care employment manager training applicants' data leak (2026.12.18): https://www.mhlw.go.jp/stf/newpage_78151.html
 - Ibaraki Prefecture notice on possible leak from the Rezaen application system (2026.12): https://www.pref.ibaraki.jp/hokenfukushi/chofuku/choju/kansa261216.html
+- Nextlabs, list of organizations that disclosed leaks in 2026 (2026.12): https://nextlabs.jp/insights/security-log/
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

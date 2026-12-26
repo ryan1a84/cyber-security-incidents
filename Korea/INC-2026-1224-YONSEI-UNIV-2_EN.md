@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Undisclosed (path undisclosed) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-26 |
+| Record Date | 2026-12-27 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - 12.24: Police were asked to investigate and the Seoul cyber unit examined the site. Police suspect ransomware. [Reported]
 - 12.24 about 23:34: Members were emailed about a possible leak, and system access was limited to the campus network. [Reported]
 - 12.25: The website outage continued. Students could not check grades or hand in work. [Reported]
+- 12.25 about 21:00: The education ministry advised universities nationwide to block overseas IPs used in attacks. It said ransomware and web shell attacks were confirmed at major universities in the capital area and elsewhere. [Reported]
 - No link to the October portal leak (INC-2026-1022-YONSEI-UNIV) has been confirmed. [Reported]
 
 ## 2. Attack Techniques
@@ -44,6 +45,7 @@
 
 - DailySecu, Yonsei hacked again after two months (2026.12.25): https://www.dailysecu.com/news/articleView.html?idxno=210495
 - Boannews, Signs of another Yonsei hack after two months (2026.12.25): https://www.boannews.com/news/articleView.html?idxno=148242
+- DailySecu, Education ministry issues urgent security advice to universities (2026.12.26): https://www.dailysecu.com/news/articleView.html?idxno=210501
 - Newsis, Yonsei server hack reported to police (2026.12.24): https://www.newsis.com/view/NISX20261224_0003923818
 - SBS, Yonsei and Customs Service also breached (2026.12.25): https://news.sbs.co.kr/news/endPage.do?news_id=N1008909938
 

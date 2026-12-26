@@ -3,12 +3,13 @@
 # 2026 Security Incident List (all domestic and overseas)
 
 - By disclosure date, newest first. The record date and classification criteria are in the [README](README_EN.md).
-- Counts: <!--n:kinds_total-->398 domestic, 17 domestic game companies, 30 overseas game companies and 587 overseas incidents, 1032 in all<!--/n-->. Use the `Category` column to filter.
+- Counts: <!--n:kinds_total-->402 domestic, 17 domestic game companies, 30 overseas game companies and 600 overseas incidents, 1049 in all<!--/n-->. Use the `Category` column to filter.
 - Region and failed control for overseas incidents are in each record and in `index.json` (`region`, `control`).
 - License: CC BY 4.0. Please [credit the source](README_EN.md#license-and-attribution) whenever you use it.
 
 | Disclosed | Target | Category | Attack Cost | Initial Access Path | Record | Deep |
 |---|---|---|---|---|---|---|
+| 12.26 | ZIKIDA (지키다) (privacy compliance SaaS) | Domestic | Unknown | Undisclosed | [INC-2026-1226-ZIKIDA](Korea/INC-2026-1226-ZIKIDA_EN.md) |  |
 | 12.25 | Korea Customs Service (관세청) (traveler customs declaration website) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1225-KCS-TRAVELER-DECLARATION](Korea/INC-2026-1225-KCS-TRAVELER-DECLARATION_EN.md) |  |
 | 12.25 | NAVER Cloud (네이버클라우드) (NKS Kubernetes service for public agencies) | Domestic | Unknown | Undisclosed | [INC-2026-1225-NAVER-CLOUD-GOV-NKS](Korea/INC-2026-1225-NAVER-CLOUD-GOV-NKS_EN.md) |  |
 | 12.25 | Samsung Sorisaem Welfare Center (삼성소리샘복지관) (center for the deaf, internal systems) | Domestic | Unknown | Undisclosed | [INC-2026-1225-SAMSUNG-SORISAEM](Korea/INC-2026-1225-SAMSUNG-SORISAEM_EN.md) |  |
@@ -22,6 +23,12 @@
 | 12.25 | Ministry of Land, Infrastructure, Transport and Tourism (mail system, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1225-MLIT-MAIL-SYSTEM](global/INC-2026-1225-MLIT-MAIL-SYSTEM_EN.md) |  |
 | 12.25 | AMED (medical R&D agency, online review system ARS, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1225-AMED-ARS](global/INC-2026-1225-AMED-ARS_EN.md) |  |
 | 12.25 | City of La Ciotat website (local government, France) | Overseas | Unknown | Undisclosed | [INC-2026-1225-LA-CIOTAT](global/INC-2026-1225-LA-CIOTAT_EN.md) |  |
+| 12.25 | Himeji City (Himeji Point user management system, Japan) | Overseas | Low(inferred) | Direct web/API attack | [INC-2026-1225-HIMEJI-POINT](global/INC-2026-1225-HIMEJI-POINT_EN.md) |  |
+| 12.25 | Japan MLIT (serviced senior housing information system, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1225-MLIT-SATSUKI-JUTAKU](global/INC-2026-1225-MLIT-SATSUKI-JUTAKU_EN.md) |  |
+| 12.25 | Aichi Prefecture (digital skills training, via contractor div and ferret One, Japan) | Overseas | Medium(inferred) | Via vendor/cloud | [INC-2026-1225-AICHI-FERRET-ONE](global/INC-2026-1225-AICHI-FERRET-ONE_EN.md) |  |
+| 12.25 | Saitama Prefecture (care workforce programs, via Pasona LifeCare, Japan) | Overseas | Medium(inferred) | Via vendor/cloud | [INC-2026-1225-SAITAMA-PERAICHI](global/INC-2026-1225-SAITAMA-PERAICHI_EN.md) |  |
+| 12.24 | dk techin (디케이테크인) (Smart Civil Service demo and Smart Village Broadcast) | Domestic | Unknown | Undisclosed | [INC-2026-1224-DKTECHIN-SMARTADMIN](Korea/INC-2026-1224-DKTECHIN-SMARTADMIN_EN.md) |  |
+| 12.24 | Fleetune (플릿튠) (delivery routing and transport management) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1224-FLEETUNE](Korea/INC-2026-1224-FLEETUNE_EN.md) |  |
 | 12.24 | Yonsei University (연세대학교) (main website and academic system, second breach) | Domestic | Unknown | Undisclosed | [INC-2026-1224-YONSEI-UNIV-2](Korea/INC-2026-1224-YONSEI-UNIV-2_EN.md) |  |
 | 12.24 | KSNET (케이에스넷) (WEBEDI service for merchants) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1224-KSNET-WEBEDI](Korea/INC-2026-1224-KSNET-WEBEDI_EN.md) |  |
 | 12.24 | Far East University (극동대학교) (admissions system and dormitory website) | Domestic | Unknown | Undisclosed | [INC-2026-1224-KDU-ADMISSION](Korea/INC-2026-1224-KDU-ADMISSION_EN.md) |  |
@@ -51,6 +58,7 @@
 | 12.24 | National Consumer Affairs Center of Japan training site (vendor ODK Solutions, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1224-KOKUSEN-TRAINING-SITE-ODK](global/INC-2026-1224-KOKUSEN-TRAINING-SITE-ODK_EN.md) |  |
 | 12.24 | French Interior Ministry (HESPERIS staff phone management system, France) | Overseas | Unknown | Undisclosed | [INC-2026-1224-FRANCE-INTERIOR-HESPERIS](global/INC-2026-1224-FRANCE-INTERIOR-HESPERIS_EN.md) |  |
 | 12.24 | Gunzilla Games (Off The Grid, GUNZ blockchain, Germany) | Overseas Game Company | Unknown | Undisclosed | [INC-2026-1224-GUNZILLA-GAMES](global/INC-2026-1224-GUNZILLA-GAMES_EN.md) |  |
+| 12.24 | Prato city website (Italy) | Overseas | Low | Direct web/API attack | [INC-2026-1224-PRATO-DDOS](global/INC-2026-1224-PRATO-DDOS_EN.md) |  |
 | 12.23 | Woongjin (웅진) (holding company, employee data) | Domestic | Unknown | Undisclosed | [INC-2026-1223-WOONGJIN-HOLDINGS](Korea/INC-2026-1223-WOONGJIN-HOLDINGS_EN.md) |  |
 | 12.23 | TmaxTibero (티맥스티베로) (internal system GTIMS) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1223-TMAXTIBERO-GTIMS](Korea/INC-2026-1223-TMAXTIBERO-GTIMS_EN.md) |  |
 | 12.23 | Careernet (커리어넷) (job portal Career, AI aptitude test C16) | Domestic | Unknown | Undisclosed | [INC-2026-1223-CAREERNET-CAREER](Korea/INC-2026-1223-CAREERNET-CAREER_EN.md) |  |
@@ -75,6 +83,7 @@
 | 12.23 | itch.io (indie game marketplace, USA) | Overseas Game Company | Unknown | Undisclosed | [INC-2026-1223-ITCH-IO](global/INC-2026-1223-ITCH-IO_EN.md) |  |
 | 12.23 | National Center of Neurology and Psychiatry (AI communication training service, Japan) | Overseas | Unknown | Direct web/API attack (inferred) | [INC-2026-1223-NCNP-AIKOKO](global/INC-2026-1223-NCNP-AIKOKO_EN.md) |  |
 | 12.23 | Nash County (North Carolina, USA) | Overseas | Unknown | Use of accounts/keys (inferred) | [INC-2026-1223-NASH-COUNTY-NC](global/INC-2026-1223-NASH-COUNTY-NC_EN.md) |  |
+| 12.22 | GIST (광주과학기술원) (supercomputing center AI platform) | Domestic | Unknown | Undisclosed | [INC-2026-1222-GIST-OPENHPC](Korea/INC-2026-1222-GIST-OPENHPC_EN.md) |  |
 | 12.22 | HiLokal (하이로컬) (language exchange app) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1222-HILOKAL](Korea/INC-2026-1222-HILOKAL_EN.md) |  |
 | 12.22 | Watcha (왓챠) (OTT, gift purchases and TV login) | Domestic | Low | Direct web/API attack | [INC-2026-1222-WATCHA-GIFT](Korea/INC-2026-1222-WATCHA-GIFT_EN.md) |  |
 | 12.22 | The White Communication (더화이트커뮤니케이션) (customer support SaaS) | Domestic | Medium (inferred) | Use of accounts/keys (inferred) | [INC-2026-1222-TWC-EASYAI](Korea/INC-2026-1222-TWC-EASYAI_EN.md) |  |
@@ -127,6 +136,8 @@
 | 12.21 | Luxembourg Land Registry and Topography (ACT) | Overseas | Unknown | Undisclosed | [INC-2026-1221-LUXEMBOURG-CADASTRE-ACT](global/INC-2026-1221-LUXEMBOURG-CADASTRE-ACT_EN.md) |  |
 | 12.21 | Erie County (New York, USA) | Overseas | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1221-ERIE-COUNTY-NY](global/INC-2026-1221-ERIE-COUNTY-NY_EN.md) |  |
 | 12.21 | Village of Ridgewood (New Jersey, USA) | Overseas | Unknown | Undisclosed | [INC-2026-1221-RIDGEWOOD-NJ](global/INC-2026-1221-RIDGEWOOD-NJ_EN.md) |  |
+| 12.21 | W3C (web standards body, HTML validator and internal systems, US) | Overseas | Low(inferred) | Direct web/API attack | [INC-2026-1221-W3C](global/INC-2026-1221-W3C_EN.md) |  |
+| 12.21 | Libya Telecom and Technology LTT (state-owned, government web hosting, Libya) | Overseas | Unknown | Undisclosed | [INC-2026-1221-LIBYA-LTT](global/INC-2026-1221-LIBYA-LTT_EN.md) |  |
 | 12.20 | Homeplus (홈플러스) (internal information system) | Domestic | Unknown | Undisclosed | [INC-2026-1220-HOMEPLUS](Korea/INC-2026-1220-HOMEPLUS_EN.md) |  |
 | 12.20 | H&M Korea (vendor return service) | Domestic | Medium | Via vendor/cloud | [INC-2026-1220-HM-KOREA-RETURNS](Korea/INC-2026-1220-HM-KOREA-RETURNS_EN.md) |  |
 | 12.20 | Landing Jeju Development (람정제주개발) (Jeju Shinhwa World booking system) | Domestic | Unknown | Undisclosed | [INC-2026-1220-SHINHWAWORLD](Korea/INC-2026-1220-SHINHWAWORLD_EN.md) |  |
@@ -313,6 +324,7 @@
 | 12.10 | Vimo (GetInsured, state health insurance exchange platform, USA) | Overseas | Medium | Via vendor/cloud | [INC-2026-1210-VIMO-GETINSURED](global/INC-2026-1210-VIMO-GETINSURED_EN.md) |  |
 | 12.10 | Gakken Holdings (shared member ID Gakken ID, Japan) | Overseas | Low(inferred) | Direct web/API attack | [INC-2026-1210-GAKKEN-ID](global/INC-2026-1210-GAKKEN-ID_EN.md) |  |
 | 12.10 | Czech Interior Ministry (population register, ID and passport systems, Czech Republic) | Overseas | Unknown | Undisclosed | [INC-2026-1210-CZECH-INTERIOR-MINISTRY](global/INC-2026-1210-CZECH-INTERIOR-MINISTRY_EN.md) |  |
+| 12.10 | USAEL (travel agency booking system TRIPHOO, Japan) | Overseas | Unknown | Direct web/API attack | [INC-2026-1210-USAEL-TRIPHOO](global/INC-2026-1210-USAEL-TRIPHOO_EN.md) |  |
 | 12.09 | Sono Station (소노스테이션) (funeral-service membership, I'm Ready Mall) | Domestic | Unknown | Undisclosed | [INC-2026-1209-SONO-STATION](Korea/INC-2026-1209-SONO-STATION_EN.md) |  |
 | 12.09 | Woongjin Preedlife (웅진프리드라이프; information system) | Domestic | Unknown | Undisclosed | [INC-2026-1209-WOONGJIN-PREEDLIFE](Korea/INC-2026-1209-WOONGJIN-PREEDLIFE_EN.md) |  |
 | 12.09 | SOOP (SOOP Store / 숲토어) | Domestic Game | Low | Direct web/API attack | [INC-2026-1209-SOOP](Korea/INC-2026-1209-SOOP_EN.md) | [View](deep/INC-2026-1209-SOOP_DEEP_EN.md) |
@@ -333,6 +345,7 @@
 | 12.08 | Montbell (outdoor online store, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1208-MONTBELL](global/INC-2026-1208-MONTBELL_EN.md) |  |
 | 12.08 | Australia Post (postal service, Australia) | Overseas | Unknown | Undisclosed | [INC-2026-1208-AUSTRALIA-POST](global/INC-2026-1208-AUSTRALIA-POST_EN.md) |  |
 | 12.08 | AG Insurance (Belgium) | Overseas | Unknown | Undisclosed | [INC-2026-1208-AG-INSURANCE](global/INC-2026-1208-AG-INSURANCE_EN.md) |  |
+| 12.08 | Himeji City (transit subsidy digital ticket, contractor Giftpad, Japan) | Overseas | Medium(inferred) | Use of accounts/keys | [INC-2026-1208-HIMEJI-GIFTPAD](global/INC-2026-1208-HIMEJI-GIFTPAD_EN.md) |  |
 | 12.07 | Haezoom and Kuru (해줌·쿠루) (energy services) | Domestic | Unknown | Undisclosed | [INC-2026-1207-HAEZOOM-KURU](Korea/INC-2026-1207-HAEZOOM-KURU_EN.md) |  |
 | 12.07 | LF (LF Mall) | Domestic | Unknown | Undisclosed | [INC-2026-1207-LF-MALL](Korea/INC-2026-1207-LF-MALL_EN.md) |  |
 | 12.07 | Legoland Korea Resort (레고랜드 코리아 리조트) | Domestic | Medium | Via vendor/cloud | [INC-2026-1207-LEGOLAND-KOREA](Korea/INC-2026-1207-LEGOLAND-KOREA_EN.md) |  |
@@ -405,9 +418,12 @@
 | 11.30 | Korea Financial Investment Association (금융투자협회; member firm work management system) | Domestic | Unknown | Undisclosed | [INC-2026-1130-KOFIA](Korea/INC-2026-1130-KOFIA_EN.md) |  |
 | 11.30 | Jeju Bank (제주은행) | Domestic | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1130-JEJU-BANK](Korea/INC-2026-1130-JEJU-BANK_EN.md) |  |
 | 11.30 | FnGuide (에프앤가이드; WiseReport, QuantiWise and other web services) | Domestic | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1130-FNGUIDE](Korea/INC-2026-1130-FNGUIDE_EN.md) |  |
+| 11.30 | Global Affairs Canada (export control permit system NEXCOL, Canada) | Overseas | Unknown | Undisclosed | [INC-2026-1130-CANADA-GAC-NEXCOL](global/INC-2026-1130-CANADA-GAC-NEXCOL_EN.md) |  |
+| 11.30 | Retirement Systems of Alabama RSA (member online services, US) | Overseas | Low | Use of accounts/keys | [INC-2026-1130-ALABAMA-RSA](global/INC-2026-1130-ALABAMA-RSA_EN.md) |  |
 | 11.29 | Nanum and Nanum (나눔과나눔) | Domestic | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1129-NANUM](Korea/INC-2026-1129-NANUM_EN.md) |  |
 | 11.29 | Boram Sangjo Leaders (보람상조리더스; work system) | Domestic | Unknown | Undisclosed | [INC-2026-1129-BORAM-LEADERS](Korea/INC-2026-1129-BORAM-LEADERS_EN.md) |  |
 | 11.29 | JERA (power generation, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1129-JERA](global/INC-2026-1129-JERA_EN.md) |  |
+| 11.29 | Cook County Circuit Court (e-filing and case records, Illinois, US) | Overseas | Unknown | Undisclosed | [INC-2026-1129-COOK-COUNTY-COURT](global/INC-2026-1129-COOK-COUNTY-COURT_EN.md) |  |
 | 11.28 | Sunchang County (순창군; county library book management system) | Domestic | Unknown | Undisclosed | [INC-2026-1128-SUNCHANG-LIBRARY](Korea/INC-2026-1128-SUNCHANG-LIBRARY_EN.md) |  |
 | 11.28 | Pyungkang Cheil Church (member information and sermon archive server) | Domestic | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1128-PYEONGGANG-CHURCH](Korea/INC-2026-1128-PYEONGGANG-CHURCH_EN.md) |  |
 | 11.28 | Naonow (나오나우; children's video English operations system) | Domestic | Unknown | Undisclosed | [INC-2026-1128-NAONOW](Korea/INC-2026-1128-NAONOW_EN.md) |  |
@@ -695,6 +711,7 @@
 | 10.04 | Nikkei (employee Google/MS email accounts, Japan) | Overseas | Medium(inferred) | Use of accounts/keys (inferred) | [INC-2026-1004-NIKKEI-MAIL-ACCOUNTS](global/INC-2026-1004-NIKKEI-MAIL-ACCOUNTS_EN.md) |  |
 | 10.02 | Warlock ransomware exploiting SharePoint (multiple Portuguese- and Spanish-speaking countries) | Overseas | Low | Direct web/API attack | [INC-2026-1002-WARLOCK-SHAREPOINT](global/INC-2026-1002-WARLOCK-SHAREPOINT_EN.md) |  |
 | 09.30 | Parnas Hotel & Resorts (파르나스호텔앤리조트; Parnas Rewards) | Domestic | Unknown | Undisclosed | [INC-2026-0930-PARNAS](Korea/INC-2026-0930-PARNAS_EN.md) |  |
+| 09.30 | Sagawa Express (parcel inquiry service, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-0930-SAGAWA-EXPRESS](global/INC-2026-0930-SAGAWA-EXPRESS_EN.md) |  |
 | 09.29 | Ministry of the Interior and Safety (Government24) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-0929-GOV24](Korea/INC-2026-0929-GOV24_EN.md) | [View](deep/INC-2026-0929-GOV24_DEEP_EN.md) |
 | 09.29 | Dream Age (드림에이지; Arcate: Land of Exile) | Domestic Game | Unknown | Undisclosed | [INC-2026-0929-DREAMAGE-ARCHITECT](Korea/INC-2026-0929-DREAMAGE-ARCHITECT_EN.md) |  |
 | 09.28 | Bank of Korea (한국은행; external online training outsourced vendor) | Domestic | Medium(inferred) | Via vendor/cloud | [INC-2026-0928-BOK-EDU-VENDOR](Korea/INC-2026-0928-BOK-EDU-VENDOR_EN.md) |  |

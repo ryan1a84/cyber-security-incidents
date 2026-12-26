@@ -18,12 +18,13 @@
 | Failed Control (practitioner view) | Patching (inferred) |
 | ATT&CK Initial Access | T1190 (inferred) |
 | Evidence | [Overseas (Official/Reported)] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-27 |
 
 ## 1. Incident Overview
 
 - Unauthorized access to some servers of the email delivery service "Arara Message" was confirmed on October 28 and disclosed on October 29 [Official].
 - 81,329,467 email addresses of client companies' members were taken [Reported].
+- Knock-on damage: 62,863 email addresses of Japan Cabinet Office newsletter subscribers (disclosed 11.11) and 144,364 at Giftpad (disclosed 11.11). [Reported]
 
 ## 2. Attack Techniques
 
@@ -40,6 +41,8 @@
 ## References
 
 - ScanNetSecurity, Unauthorized access to email delivery service "Arara Message," 81,329,467 email addresses leaked (2026.11.12): https://scan.netsecurity.ne.jp/article/2026/11/12/56759.html
+- Cyber Security Lab, 内閣府が利用するメール配信サービスに不正アクセス被害 (2026.11.12): https://www.gate02.ne.jp/lab/incident-news/cabinet-office-20261112/
+- Security Lab, ギフトパッドにサイバー攻撃 (2026.12.10): https://rocket-boys.co.jp/security-measures-lab/giftpad-traffic-digital-ticket-data-breach-42492-20261210/
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C
