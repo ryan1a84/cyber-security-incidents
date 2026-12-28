@@ -18,13 +18,14 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-27 |
+| Record Date | 2026-12-28 |
 
 ## 1. Incident Overview
 
 - On December 19 the Digital Agency detected multiple errors in the application system, confirmed unauthorized access and suspended the services the same day. [Official]
 - About 300,000 names and addresses may have leaked, including My Numbers for about 9,000 people and account numbers for about 11,000. The data mostly comes from applications interrupted before completion. [Official]
 - The unauthorized access was first made public at the digital minister's press conference on December 22, with recovery targeted for early January 2027. [Reported]
+- Knock-on effect: Online moving and passport applications in municipalities such as Fukaya City are suspended. [Official]
 
 ## 2. Attack Techniques
 
@@ -41,6 +42,7 @@
 
 - Digital Agency, notice on unauthorized access to Mynaportal e-application systems (2026.12.25): https://www.digital.go.jp/press/20261225_01
 - piyolog, summary of unauthorized access to Mynaportal-related systems (2026.12.22): https://piyolog.hatenadiary.jp/entry/2026/12/22/215554
+- Fukaya City, notice on the Mynaportal application system (2026.12.25): https://www.city.fukaya.saitama.jp/topics/21160.html
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

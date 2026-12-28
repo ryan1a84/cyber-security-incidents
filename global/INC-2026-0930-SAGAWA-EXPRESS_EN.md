@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-27 |
+| Record Date | 2026-12-28 |
 
 ## 1. Incident Overview
 
@@ -27,6 +27,7 @@
 - Shippers were notified individually from 12.21, and their own notices followed in late December. [Reported]
 - Knock-on damage (companies): up to 17,269 customers of Sharp's online shop, eyewear chain Zoff (number undisclosed) and others. [Reported]
 - Knock-on damage (local government): 7,891 baby goods deliveries in Tokyo, up to about 11,200 voucher shipments in Kyoto and up to 517 pregnant women in Kamakura. [Official/Reported]
+- On 12.25 possible leaks were also announced for 281 Saitama Prefecture survey staff and up to 510 Hiroshima City senior gift recipients. [Reported]
 - Bizen (145 records), Asakuchi, Tamano, Taku, Bifuka and Sakai, which shipped hometown-tax gifts, also announced possible leaks. [Reported]
 
 ## 2. Attack Techniques
@@ -46,6 +47,7 @@
 - Tokyo Metropolitan Government, notice on the Sagawa Express breach (2026.12.24): https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419
 - Business+IT, Zoffやシャープ、東京都に波及 (2026.12.26): https://www.sbbit.jp/article/cont1/189725
 - Nextlabs, list of organizations that disclosed leaks in 2026 (2026.12): https://nextlabs.jp/insights/security-log/
+- Kankeijinko, data leak news list (2026.12.27, citing Saitama and Hiroshima): https://kankeijinko.jp/mynaportal-data-leak/data-breach-news/
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

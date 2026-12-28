@@ -1,6 +1,6 @@
 # [Incident Record] Yonsei University (연세대학교) (main website and academic system, second breach)
 
-> Summary: Main website and academic system down; data of some members possibly leaked. Outside breach of servers with a ransom email; path undisclosed.
+> Summary: 11 items of members' data confirmed leaked, incl. resident and account numbers; scale undisclosed; website and academic system down. Outside breach of servers with a ransom email; path undisclosed.
 
 | Field | Value |
 |---|---|
@@ -10,7 +10,7 @@
 | Occurred | 12.24 |
 | Disclosed | 12.24 |
 | Type | Suspected ransomware |
-| Damage | Main website and academic system down; data of some members possibly leaked |
+| Damage | 11 items of members' data confirmed leaked, incl. resident and account numbers; scale undisclosed; website and academic system down |
 | Cause | Outside breach of servers with a ransom email; path undisclosed |
 | Impact Scale | Medium |
 | Attack Cost | Unknown |
@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Undisclosed (path undisclosed) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-27 |
+| Record Date | 2026-12-28 |
 
 ## 1. Incident Overview
 
@@ -27,6 +27,8 @@
 - 12.24 about 23:34: Members were emailed about a possible leak, and system access was limited to the campus network. [Reported]
 - 12.25: The website outage continued. Students could not check grades or hand in work. [Reported]
 - 12.25 about 21:00: The education ministry advised universities nationwide to block overseas IPs used in attacks. It said ransomware and web shell attacks were confirmed at major universities in the capital area and elsewhere. [Reported]
+- 12.27: The university confirmed a leak and told members by text. The website and Yonsei Portal were accessed on 12.24 from 10:51 to 13:06. Eleven items leaked, including resident and account numbers, addresses, academic and military records; the number of people is undisclosed. [Reported]
+- 12.27: The ransomware group Obsoft claimed on the dark web to have taken 420GB. The university has not confirmed it. [Claimed]
 - No link to the October portal leak (INC-2026-1022-YONSEI-UNIV) has been confirmed. [Reported]
 
 ## 2. Attack Techniques
@@ -48,6 +50,8 @@
 - DailySecu, Education ministry issues urgent security advice to universities (2026.12.26): https://www.dailysecu.com/news/articleView.html?idxno=210501
 - Newsis, Yonsei server hack reported to police (2026.12.24): https://www.newsis.com/view/NISX20261224_0003923818
 - SBS, Yonsei and Customs Service also breached (2026.12.25): https://news.sbs.co.kr/news/endPage.do?news_id=N1008909938
+- Boannews, Yonsei confirms data leak (2026.12.27): https://www.boannews.com/news/articleView.html?idxno=148254
+- Daily Secu, Yonsei appears on a dark web victim list (2026.12.27): https://www.dailysecu.com/news/articleView.html?idxno=210515
 
 ---
 Source: 2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec), Chapter 2

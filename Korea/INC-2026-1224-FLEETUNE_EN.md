@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Authentication/authorization (inferred) |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-27 |
+| Record Date | 2026-12-28 |
 
 ## 1. Incident Overview
 
@@ -27,6 +27,7 @@
 - For some drivers, mobile numbers and locations at delivery time leaked. [Official]
 - For some recipients, addresses, door entry codes and delivery notes leaked, and for some also personal customs codes. [Reported]
 - The company said passwords did not leak and it does not collect resident or card numbers. It reported to KISA and the PIPC. [Official]
+- Knock-on damage: Addresses, names, ordered items, delivery notes and door entry details of customers of baby food firm Foodcare leaked. They had stayed in delivery app error logs from 2025.2.4 to 2026.8.25; the scale is undisclosed. [Reported]
 
 ## 2. Attack Techniques
 
@@ -38,12 +39,14 @@
 
 - **Lookup API:** Check tenant and user permission on the server for every request and block bulk lookups. (based on inferred path)
 - **Door entry codes:** Delete them once delivery ends and show them only on the delivery day.
+- **Error logs:** Mask addresses and entry codes in app error logs and keep them only briefly.
 - **Shippers:** Set a retention period for recipient data handed to the TMS in the contract.
 
 ## References
 
 - Fleetune, leak notice (2026.12.24): https://www.fleetune.com/notice
 - NBN TV, Fleetune member and driver data leaked in 42 minutes (2026.12.27): https://www.nbntv.co.kr/news/articleView.html?idxno=4029750
+- Daily Secu, Foodcare customer data leaked in the Fleetune hack (2026.12.27): https://www.dailysecu.com/news/articleView.html?idxno=210526
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-28 |
 
 ## 1. Incident Overview
 
@@ -30,6 +30,7 @@
 ### Downstream/chain impact and follow-up notices
 
 - 12.4: Client Nate Communications said it confirmed signs that customer email addresses were viewed and extracted without authorization from Spectra's email support system. Whether data was exfiltrated and the scale are under investigation. [Reported]
+- 12.11: Kyowon Wells warned that encrypted names of its KakaoTalk chat customers may have leaked. Spectra had told it on 12.9. The scale is undisclosed. [Reported]
 
 ## 2. Attack Techniques
 
@@ -47,6 +48,7 @@
 
 - Dailysecu, [Exclusive] Enterprise support solution firm Spectra hacked… possible customer personal data leak (2026.12.3): https://www.dailysecu.com/news/articleView.html?idxno=209942
 - Dailysecu, [Issue analysis] After Douzone Bizon and MetaM, Spectra with over 400 cumulative clients hacked... signs of Nate leak (2026.12.5): https://www.dailysecu.com/news/articleView.html?idxno=209972
+- Daily Secu, Spectra breach reaches Kyowon Wells (2026.12.27): https://www.dailysecu.com/news/articleView.html?idxno=210529
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

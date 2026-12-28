@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Vendor/cloud access |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-27 |
+| Record Date | 2026-12-28 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - Depending on the store, shopper names, emails, phone numbers and order and product details are included. Yotpo has not said how many stores or shoppers are affected. [Official]
 - Barnes & Noble and Paper Source, Filter by Molly-Mae in the UK, Lumene in Finland, Kmart Australia, IKEA, Kathmandu and Rip Curl, and the Liverpool FC store are among those affected. More than 35,000 brands in 100 countries use Yotpo. [Reported]
 - In Japan, Casio warned that up to 1,350,867 records may have leaked and Dospara about 900,000 email addresses. [Reported]
+- IKEA Japan also warned on 12.25 that about 2.88 million IKEA Family names and emails may have leaked. Reports cite a breached review contractor without naming it; Yotpo is inferred. [Inferred]
 
 ## 2. Attack Techniques
 
@@ -46,6 +47,7 @@
 - CTech, Yotpo breach exposes customer data at Barnes & Noble and retailers across Europe (2026.12.15): https://www.calcalistech.com/ctechnews/article/esivr5cyu
 - The Star, Global data breach snares some of the world's biggest brands (2026.12.24): https://www.thestar.com.my/tech/tech-news/2026/12/24/global-data-breach-snares-some-of-the-worlds-biggest-brands
 - ITmedia, unauthorized access at Dospara (Japanese) (2026.12.24): https://www.itmedia.co.jp/news/article/2612/24/2000004366/
+- Joho Rouei Matome, IKEA Japan (2026.12.26, citing Nikkei): https://jouhourouei.clipmaster.jp/cases/c59c18fb96f6010e
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

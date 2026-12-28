@@ -18,7 +18,7 @@
 | 무너진 통제 (실무 관점) | 협력사·클라우드 접근 |
 | ATT&CK 초기 침투 | T1199 Trusted Relationship (추정 매핑) |
 | 근거 | [공식·보도] |
-| 기록 기준일 | 2026-12-27 |
+| 기록 기준일 | 2026-12-28 |
 
 ## 1. 사건 개요
 
@@ -26,6 +26,7 @@
 - 쇼핑몰에 따라 구매자 이름·이메일·전화번호와 주문·상품 정보가 포함됩니다. Yotpo는 피해 쇼핑몰 수와 인원을 밝히지 않았습니다. [공식]
 - Barnes & Noble·Paper Source, 영국 Filter by Molly-Mae, 핀란드 Lumene, 호주 Kmart, IKEA, Kathmandu·Rip Curl, 리버풀 FC 온라인몰 등이 영향을 받았습니다. Yotpo는 100개국 3만 5천여 브랜드가 쓰는 서비스입니다. [보도]
 - 일본에서는 카시오가 최대 135만 867건, 도스파라가 이메일 약 90만 건의 유출 가능성을 알렸습니다. [보도]
+- 이케아 일본법인도 12.25 IKEA Family 회원 이름·이메일 약 288만 건의 유출 가능성을 알렸습니다. 리뷰 관리 위탁사가 침해됐다는 보도이며 업체 이름은 나오지 않아 Yotpo로 추정했습니다. [추정]
 
 ## 2. 공격 기법
 
@@ -46,6 +47,7 @@
 - CTech, Yotpo breach exposes customer data at Barnes & Noble and retailers across Europe (2026.12.15): https://www.calcalistech.com/ctechnews/article/esivr5cyu
 - The Star, Global data breach snares some of the world's biggest brands (2026.12.24): https://www.thestar.com.my/tech/tech-news/2026/12/24/global-data-breach-snares-some-of-the-worlds-biggest-brands
 - ITmedia, ドスパラに不正アクセス (2026.12.24): https://www.itmedia.co.jp/news/article/2612/24/2000004366/
+- 정보유출 정리.site, 이케아 재팬 (2026.12.26, 닛케이 보도 인용): https://jouhourouei.clipmaster.jp/cases/c59c18fb96f6010e
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 5장·부록 C

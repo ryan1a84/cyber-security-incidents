@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Authentication/authorization |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-25 |
+| Record Date | 2026-12-28 |
 
 ## 1. Incident Overview
 
@@ -27,6 +27,7 @@
 - Items that may have leaked are internal account numbers, server, character name, level, combat power, access logs, point changes and purchase history. Payment methods, phone numbers and emails were not included, the company said. Whether data actually leaked and the scale are under investigation. [Reported]
 - It said it would give items, targets, timing and details if a leak is confirmed, and would also announce it if no leak is found. [Reported]
 - 12.21: A second notice confirmed the leak and widened it from some customers to MU Monarch users. Some customers' IP addresses also leaked. Servers holding names, emails and payment methods are separate, it said. [Reported]
+- 12.25: Webzen also confirmed a leak in global MU Online (INC-2026-1223-WEBZEN-MU-ONLINE-GLOBAL). Whether the two share one attack is unconfirmed. [Reported]
 
 ## 2. Attack Techniques
 
@@ -48,6 +49,7 @@
 
 - Dailysecu, Webzen 'MU Monarch' operations server suspected hacked… customer personal data may have leaked (2026.12.19): https://www.dailysecu.com/news/articleView.html?idxno=210367
 - NBN TV, MU Monarch leak confirmed after three days (2026.12.24): https://www.nbntv.co.kr/news/articleView.html?idxno=4029644
+- Daily Secu, Webzen global MU Online also hacked (2026.12.28): https://www.dailysecu.com/news/articleView.html?idxno=210538
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

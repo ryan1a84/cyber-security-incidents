@@ -18,13 +18,14 @@
 | Failed Control (practitioner view) | Authentication/authorization (inferred) |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-25 |
+| Record Date | 2026-12-28 |
 
 ## 1. Incident Overview
 
 - 12.21 about 23:03: Unauthorized queries began. They were found in an internal check on 12.22. [Reported]
 - 12.23: People were notified. KISA and the PIPC were told. [Reported]
 - The company said its products and customer systems are not involved. [Reported]
+- Knock-on damage: Affiliate TmaxSoft said on 12.24 that names, staff numbers, company emails, mobile numbers and hashed passwords may have leaked in the same breach. The scale is undisclosed. [Reported]
 
 ## 2. Attack Techniques
 
@@ -41,6 +42,7 @@
 ## References
 
 - NBN TV, TmaxTibero suspends internal business system (2026.12.24): https://www.nbntv.co.kr/news/articleView.html?idxno=4029720
+- Daily Secu, possible leak at TmaxSoft (2026.12.27): https://www.dailysecu.com/news/articleView.html?idxno=210530
 
 ---
 Source: 2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec), Chapter 2
