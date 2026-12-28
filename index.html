@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>2026 보안사고 기록 검색</title>
+<meta name="description" content="2026년 국내·해외 보안사고를 업체명, 침투 경로, 공격 비용, 공개 월로 찾아보는 검색 페이지">
+<meta property="og:title" content="2026 보안사고 기록 검색">
+<meta property="og:description" content="업체명, 침투 경로, 공격 비용으로 찾는 국내·해외 보안사고 기록">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#f1f3f5);--mute:light-dark(#4b5560,#a9b2bc);
+--line:light-dark(#d5dade,#323a42);--soft:light-dark(#f2f4f5,#1a2026);
+--head:light-dark(#ffd84a,#1d2329);--key:light-dark(#101418,#ffd84a);--onkey:light-dark(#fff,#101418);
+--web:light-dark(#1f5fd0,#7fb0ff);--acct:light-dark(#0b7a43,#58d196);--vend:light-dark(#b34d00,#ffa05a);--none:light-dark(#5f6973,#98a2ad)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+:focus-visible{outline:3px solid var(--web);outline-offset:2px}
+a{color:inherit;text-underline-offset:3px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(16px,3vw)}
+
+header{background:var(--head)}
+header .wrap{padding-block:20px 16px;display:grid;gap:14px}
+h1{margin:0;font-size:clamp(25px,4.4vw,40px);line-height:1.1;font-weight:750;letter-spacing:-.02em}
+header p{margin:4px 0 0;font-size:15px}
+.find{display:flex;align-items:center;background:var(--bg);border:2px solid var(--ink);border-radius:6px}
+.find input{flex:1;height:50px;padding:0 14px;border:0;background:none;font-size:17px;outline:0;border-radius:6px;-webkit-appearance:none;appearance:none}
+.find:focus-within{outline:3px solid var(--web);outline-offset:2px}
+.find input::placeholder{color:var(--mute);opacity:1}
+.find input::-webkit-search-cancel-button{display:none}
+.find button{height:50px;padding:0 14px;font-size:15px;color:var(--mute);white-space:nowrap}
+.scope{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.scope button{min-height:48px;border:1.5px solid var(--ink);border-radius:6px;font-weight:650;line-height:1.2;font-size:15px}
+.scope small{display:block;font-size:13px;font-weight:450;font-variant-numeric:tabular-nums}
+.scope [aria-pressed=true]{background:var(--key);color:var(--onkey);border-color:var(--key)}
+
+main{padding-block:16px 40px;display:grid;gap:20px}
+.side h2{margin:0;font-size:16px;font-weight:700}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px}
+.bar button,.tool{min-height:44px;padding:0 12px;font-size:15px;border:1px solid var(--line);border-radius:6px;background:var(--bg);white-space:nowrap}
+.bar button[aria-pressed=true]{background:var(--key);color:var(--onkey);border-color:var(--key)}
+#fold{display:none}
+.mx{display:grid;grid-template-columns:minmax(84px,1.45fr) repeat(4,minmax(0,1fr));gap:3px;margin-top:8px}
+.mx>*{min-height:52px;border-radius:4px;font-variant-numeric:tabular-nums;line-height:1.2}
+.mx .cap{display:flex;align-items:end;font-size:13px;color:var(--mute);padding-bottom:4px}
+.mx .col,.mx .row{border:1px solid var(--line);font-size:14px;font-weight:650}
+.mx .row{text-align:left;padding:4px 6px;display:grid;grid-template-columns:10px 1fr;gap:6px;align-items:center}
+.mx small{display:block;font-size:13px;font-weight:450;color:var(--mute)}
+.mx .cell{font-size:19px;font-weight:700;background:color-mix(in srgb,var(--pc) calc(var(--w)*1%),var(--bg))}
+.mx .cell small{color:inherit}
+.mx .cell:disabled{color:var(--mute);background:var(--soft);font-weight:400;font-size:15px;cursor:default}
+.mx .off{opacity:.42}
+.mx .cell.on{box-shadow:inset 0 0 0 2.5px var(--ink)}
+.mx [aria-pressed=true]:not(.cell){background:var(--key);color:var(--onkey);border-color:var(--key)}
+.mx [aria-pressed=true]:not(.cell) small{color:inherit}
+.hint{margin:8px 0 0;font-size:14px;color:var(--mute)}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--pc);border:2px solid var(--pc);flex:none}
+.sw.est{background:none}
+.p0{--pc:var(--web)}.p1{--pc:var(--acct)}.p2{--pc:var(--vend)}.p3{--pc:var(--none)}
+.mo{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:2px;margin-top:8px}
+.mo button{display:grid;grid-template-rows:18px 48px 24px;text-align:center;font-size:13px;line-height:18px;font-variant-numeric:tabular-nums;letter-spacing:-.04em;border-radius:4px}
+.mo i{align-self:end;display:block;background:var(--ink);opacity:.8;border-radius:2px 2px 0 0;min-height:1px}
+.mo b{line-height:24px;font-weight:600;font-size:14px;border-radius:0 0 4px 4px;border-top:1px solid var(--ink)}
+.mo .off{opacity:.42}
+.mo [aria-pressed=true] b{background:var(--key);color:var(--onkey)}
+
+.top{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:2px solid var(--ink);padding-block:6px}
+.count{margin:0;font-size:15px;color:var(--mute)}
+.count strong{font-size:27px;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums;font-weight:750}
+.acts{display:flex;gap:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips:not(:empty){padding-block:4px}
+.chips button{min-height:36px;padding:0 10px;border-radius:18px;background:var(--soft);border:1px solid var(--line);font-size:14px}
+.link{display:grid;gap:4px;padding-block:6px;font-size:14px}
+.link input{width:100%;height:44px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--soft);font-size:16px}
+#say{font-size:14px;margin:0;color:var(--mute)}#say:empty{display:none}
+ol{list-style:none;margin:0;padding:0}
+.grp{font-size:15px;font-weight:700;padding:16px 0 6px;border-bottom:1px solid var(--line)}
+.it{border-bottom:1px solid var(--line)}
+.it>button{display:grid;grid-template-columns:50px 1fr;column-gap:8px;width:100%;text-align:left;padding:12px 0}
+.it time{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.45}
+.it .n{font-weight:700;font-size:17px;line-height:1.35}
+.it .s{grid-column:2;font-size:15px;color:var(--mute);line-height:1.45;margin-top:2px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.it .s:has(mark){-webkit-line-clamp:3}
+.tg{grid-column:2;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-top:6px;font-size:14px;line-height:1.4}
+.tg .pt{display:inline-flex;align-items:center;gap:6px;color:var(--pc);font-weight:600}
+.k{border:1px solid var(--ink);border-radius:4px;padding:0 6px}
+.k.lo{background:var(--ink);color:var(--bg);font-weight:700}
+.k.est{border-style:dashed;background:none;color:var(--ink)}
+.k.un{border-color:var(--line);color:var(--mute)}
+.k.say{border:0;background:light-dark(#f7d9ea,#5a1f41);color:light-dark(#7a0f4b,#ffd3ea);font-weight:600}
+mark{background:light-dark(#ffe98f,#6b5600);color:inherit;border-radius:2px}
+.more{padding:0 0 16px}
+.it.open{background:var(--soft);margin-inline:-10px;padding-inline:10px;border-radius:6px}
+.it.open .s{display:none}
+dl{margin:0;display:grid;grid-template-columns:86px 1fr;gap:6px 10px;font-size:15px}
+dt{color:var(--mute)}dd{margin:0}
+.warn{margin:10px 0 0;font-size:14px}
+.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.go a,.go button{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--ink);border-radius:6px;font-size:15px;text-decoration:none;background:var(--bg)}
+.go a:first-child{background:var(--key);color:var(--onkey);border-color:var(--key);font-weight:650}
+.jump{display:none}
+.next{width:100%;min-height:50px;margin-top:14px;border:1.5px solid var(--ink);border-radius:6px;font-weight:650}
+.empty{padding:28px 0;display:grid;gap:10px;justify-items:start}.empty p{margin:0}
+.empty b{font-size:19px}
+
+footer{background:var(--soft);border-top:1px solid var(--line);font-size:15px}
+footer .wrap{padding-block:24px 36px;display:grid;gap:20px}
+footer h2{font-size:16px;margin:0 0 6px}footer p{margin:0 0 6px;max-width:70ch}
+footer dl{grid-template-columns:120px 1fr;margin-bottom:8px}
+@media(max-width:899px){
+#fold{display:block}
+.folded .fbody{display:none}
+.jump{display:block;position:fixed;z-index:3;left:16px;right:16px;bottom:14px;min-height:52px;border-radius:8px;background:var(--key);color:var(--onkey);font-weight:700;box-shadow:0 2px 12px rgb(0 0 0/.3)}
+}
+@media(max-width:380px){.acts .tool{padding:0 9px}.mx .row{padding:4px;gap:5px;font-size:13px}}
+@media(min-width:900px){
+header .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:end;padding-block:30px 24px;column-gap:40px}
+.scope{grid-column:2}.scope button{min-height:46px}
+main{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;padding-top:22px;align-items:start}
+.side{position:sticky;top:12px}
+.mx>*{min-height:60px}.mx .row,.mx .col{font-size:15px}.mx .row{padding-inline:10px;gap:8px}
+.mo button{grid-template-rows:18px 64px 26px}
+.it>button{grid-template-columns:62px 1fr}
+.it>button:hover .n{text-decoration:underline;text-underline-offset:4px}
+.it.open .more{padding-left:70px}
+footer .wrap{grid-template-columns:5fr 7fr;gap:40px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div>
+    <h1>2026 보안사고 기록 검색</h1>
+    <!-- 기준일은 README와 같은 표시라 make_stats.py가 채울 수 있음 -->
+    <p><span id="total">기록을 불러오는 중</span> · 기준일 <!--n:date-->2026-12-28<!--/n--></p>
+  </div>
+  <div class="find" role="search">
+    <input id="q" type="search" placeholder="업체·서비스·위탁사 이름" aria-label="업체, 서비스, 위탁사 이름으로 검색" autocomplete="off" spellcheck="false" enterkeyhint="search">
+    <button id="qx" type="button" hidden>지우기</button>
+  </div>
+  <div class="scope" id="scope" role="group" aria-label="지역과 게임사"></div>
+</div></header>
+
+<main class="wrap">
+  <section class="side" id="side" aria-label="필터">
+    <div class="bar">
+      <h2>침투 경로 × 공격 비용</h2>
+      <span class="acts">
+        <button type="button" id="est" aria-pressed="false">추정 제외</button>
+        <button type="button" id="fold" aria-expanded="true" aria-controls="fbody">접기</button>
+      </span>
+    </div>
+    <div class="fbody" id="fbody">
+      <div class="mx" id="mx"></div>
+      <p class="hint">칸을 누르면 그 조합만 보고, 줄·열 이름은 여러 개 고를 수 있습니다.</p>
+      <div class="bar" style="margin-top:12px"><h2>공개 월</h2></div>
+      <div class="mo" id="mo"></div>
+    </div>
+  </section>
+
+  <section aria-label="검색 결과">
+    <div class="top" id="top">
+      <div class="bar">
+        <p class="count" id="count" aria-live="polite"></p>
+        <span class="acts">
+          <button type="button" class="tool" id="reset" hidden>초기화</button>
+          <button type="button" class="tool" id="share">링크 복사</button>
+        </span>
+      </div>
+      <div class="chips" id="chips"></div>
+      <p id="say" role="status"></p>
+      <label class="link" id="manual" hidden>자동 복사가 막혀 있어요. 아래 내용을 직접 복사하세요.<input id="manualv" readonly></label>
+    </div>
+    <ol id="list"></ol>
+    <button type="button" class="next" id="next" hidden></button>
+  </section>
+</main>
+<button type="button" class="jump" id="jump" hidden></button>
+
+<footer><div class="wrap">
+  <div>
+    <h2>출처와 이용 조건</h2>
+    <p id="cite">출처: ryan1a84, 「2026년 보안사고 기록 (건별)」, https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0)</p>
+    <p><button type="button" class="tool" id="citeb">출처 문구 복사</button></p>
+    <p><a href="https://github.com/ryan1a84/cyber-security-incidents">GitHub 저장소</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a></p>
+    <p>해외 사고는 규모가 큰 건 위주이고 전수 목록이 아닙니다. 여기에 없다고 유출이 없었다는 뜻은 아닙니다.</p>
+  </div>
+  <div>
+    <h2>분류 기준</h2>
+    <dl>
+      <dt>비용 낮음</dt><dd>무인증 조회, 무차별 대입, 노출 키, 미패치</dd>
+      <dt>비용 중간</dt><dd>탈취 계정·세션, 위탁사·협력사·클라우드 경유</dd>
+      <dt>비용 높음</dt><dd>제로데이, 격리 우회</dd>
+      <dt>비용 미상</dt><dd>침투 경로 미공개</dd>
+      <dt>추정</dt><dd>경로가 일부만 공개돼 기록자가 판단한 값. 점선 테두리나 빈 네모로 표시합니다.</dd>
+      <dt>주장 포함</dt><dd>피해나 원인에 당사자가 확인하지 않은 주장이 섞인 건</dd>
+    </dl>
+    <p><a href="https://github.com/ryan1a84/cyber-security-incidents#분류-기준">분류 기준 전체 보기</a></p>
+  </div>
+</div></footer>
+
+<script>
+{
+// ── 설정 ──
+const DATA = 'index.json';                       // 이 파일과 같은 폴더의 index.json
+const REPO = 'https://github.com/ryan1a84/cyber-security-incidents/blob/main/';
+const PAGE = 40;
+
+const PATHS = [['웹·API 직접 공략','웹·API 직접'],['계정·키 사용','계정·키'],['협력사·클라우드 경유','협력사· 클라우드'],['미공개','미공개']];
+const COSTS = ['낮음','중간','높음','미상'];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num = n => n.toLocaleString('ko-KR');
+const norm = s => String(s ?? '').normalize('NFC').toLowerCase().replace(/[\s\-_·.,()'"&]/g, '');
+const EST = /\s*\(추정\)\s*$/;
+
+let rows = [], shown = PAGE, open = '';
+const fresh = () => ({q:'', r:'', g:false, x:false, p:new Set(), c:new Set(), m:new Set()});
+let st = fresh();
+
+// ── 데이터 정리: index.json 한 줄 → 화면용 값 ──
+function prep(r, i) {
+  const [mm, dd] = r.pub.split('.').map(Number);
+  const pi = PATHS.findIndex(p => p[0] === r.path.replace(EST, ''));
+  const ci = COSTS.indexOf(r.attack_cost.replace(EST, ''));
+  return {...r, i, mm, day: mm*100 + dd, date: String(mm).padStart(2,'0') + '.' + String(dd).padStart(2,'0'),
+    pi: pi < 0 ? 3 : pi, ci: ci < 0 ? 3 : ci, pe: EST.test(r.path), ce: EST.test(r.attack_cost),
+    kr: r.kind.startsWith('국내'), game: r.kind.includes('게임'),
+    claim: /주장/.test(r.damage + r.cause + r.evidence),
+    nameKey: norm(r.name) + '|' + norm(r.id.replace(/^INC-\d{4}-\d{4}-/, '')), idKey: norm(r.id),
+    bodyKey: norm(r.type) + '|' + norm(r.damage) + '|' + norm(r.cause) + '|' + norm(r.country)};
+}
+
+// ── 검색과 필터 ──
+// 한글 입력 중 끝에 남는 낱자음·모음은 검색에서 뺌
+const words = () => st.q.replace(/[ㄱ-ㅎㅏ-ㅣ]+$/, '').split(/\s+/).map(norm).filter(Boolean);
+function match(r, ws) {              // 2 이름, 1 내용, 0 없음
+  if (!ws.length) return 2;
+  if (ws.every(w => r.nameKey.includes(w) || (w.startsWith('inc2026') && r.idKey.includes(w)))) return 2;
+  return ws.every(w => r.nameKey.includes(w) || r.bodyKey.includes(w)) ? 1 : 0;
+}
+function pass(r, skip = '') {
+  return (skip === 'r' || !st.r || (st.r === 'kr') === r.kr)
+    && (skip === 'g' || !st.g || r.game)
+    && (!st.x || !(r.pe || r.ce))
+    && (skip === 'pc' || ((!st.p.size || st.p.has(r.pi)) && (!st.c.size || st.c.has(r.ci))))
+    && (skip === 'm' || !st.m.size || st.m.has(r.mm));
+}
+
+// ── 주소에 필터 담기: #s-kr-game-p0-c0-m12-q<글자 코드> 또는 #<사고 ID> ──
+const hex = s => [...new TextEncoder().encode(s)].map(b => b.toString(16).padStart(2,'0')).join('');
+const unhex = h => { try { return new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(h.match(/../g) || [], x => parseInt(x,16))); } catch { return ''; } };
+const sorted = s => [...s].sort((a,b) => a-b);
+function encode() {
+  const t = ['s'];
+  if (st.r) t.push(st.r); if (st.g) t.push('game'); if (st.x) t.push('firm');
+  sorted(st.p).forEach(v => t.push('p'+v)); sorted(st.c).forEach(v => t.push('c'+v)); sorted(st.m).forEach(v => t.push('m'+v));
+  if (st.q.trim()) t.push('q' + hex(st.q.trim()));
+  return t.length > 1 ? t.join('-') : '';
+}
+function decode(h) {
+  st = fresh(); open = '';
+  const one = rows.find(r => r.id.toLowerCase() === h.toLowerCase());
+  if (one) { st.q = one.id; open = one.id; return; }
+  if (!/^s(-|$)/.test(h)) return;
+  for (const t of h.split('-').slice(1)) {
+    if (t === 'kr' || t === 'gl') st.r = t;
+    else if (t === 'game') st.g = true;
+    else if (t === 'firm') st.x = true;
+    else if (/^p[0-3]$/.test(t)) st.p.add(+t[1]);
+    else if (/^c[0-3]$/.test(t)) st.c.add(+t[1]);
+    else if (/^m([1-9]|1[0-2])$/.test(t)) st.m.add(+t.slice(1));
+    else if (/^q([0-9a-f]{2})+$/.test(t)) st.q = unhex(t.slice(1));
+  }
+}
+const cur = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; } };
+let mine = null;
+function save() {
+  const h = encode();
+  if (cur() === h || (!h && cur() === '')) return;
+  mine = h || 's';
+  try { location.replace('#' + mine); } catch {}
+}
+const urlFor = h => location.href.split('#')[0] + (h ? '#' + h : '');
+
+// ── 그리기 ──
+const hl = (s, raw) => {
+  let out = esc(s);
+  for (const w of raw) out = out.split(/(<[^>]+>|&[^;]+;)/).map((part, i) => i % 2 ? part :
+    part.replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), m => '\u0001' + m + '\u0002')).join('');
+  return out.replace(/\u0001/g, '<mark>').replace(/\u0002/g, '</mark>');
+};
+const pathTag = r => `<span class="pt p${r.pi}"><span class="sw${r.pe ? ' est' : ''}"></span>${r.pi === 3 ? '경로 미공개' : esc(PATHS[r.pi][0])}${r.pe ? ' (추정)' : ''}</span>`;
+const costTag = r => `<span class="k${r.ci === 0 ? ' lo' : r.ci === 3 ? ' un' : ''}${r.ce ? ' est' : ''}">비용 ${COSTS[r.ci]}${r.ce ? ' (추정)' : ''}</span>`;
+
+function item(r, raw) {
+  const on = open === r.id;
+  return `<li class="it${on ? ' open' : ''}" data-id="${esc(r.id)}"><button type="button" aria-expanded="${on}">
+<time datetime="2026-${r.date.replace('.','-')}">${r.date}</time><span class="n">${hl(r.name, raw)}</span>
+<span class="s">${hl(r.damage, raw)}</span>
+<span class="tg">${pathTag(r)}${costTag(r)}${r.claim ? '<span class="k say">주장 포함</span>' : ''}${r.game ? '<span>게임사</span>' : ''}</span></button>${on ? detail(r, raw) : ''}</li>`;
+}
+function detail(r, raw) {
+  const d = [['발생 / 공개', `${esc(r.occurred || '미기재')} / ${r.date}`], ['피해', hl(r.damage, raw)], ['원인', hl(r.cause, raw)],
+    ['침투 경로', esc(r.path)], ['공격 비용', esc(r.attack_cost)], ['무너진 통제', esc(r.control)], ['유형', esc(r.type || '미기재')],
+    ['피해 규모', esc(r.scale || '미기재')], ['구분', esc(r.kind + (r.country ? ' · ' + r.country : ''))], ['근거', esc(r.evidence)]];
+  const f = REPO + r.file.split('/').map(encodeURIComponent).join('/');
+  return `<div class="more"><dl>${d.map(([a,b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>
+${r.claim ? '<p class="warn"><span class="k say">주장 포함</span> 위 내용에 확인되지 않은 주장이 섞여 있습니다. 기록의 근거 태그를 확인하세요.</p>' : ''}
+<div class="go"><a href="${esc(f)}">GitHub 기록 보기</a><a href="${esc(f.replace('_KR.md','_EN.md'))}">English</a>${r.deep ? `<a href="${esc(REPO + 'deep/' + r.id + '_DEEP_KR.md')}">심층 분석</a>` : ''}<button type="button" data-copy="link">이 건 링크 복사</button><button type="button" data-copy="cite">출처 문구 복사</button></div></div>`;
+}
+
+function draw() {
+  const ws = words(), raw = ws.length ? st.q.trim().split(/\s+/).filter(Boolean) : [];
+  const hit = rows.map(r => [r, match(r, ws)]).filter(x => x[1]);
+  const by = skip => hit.filter(([r]) => pass(r, skip)).map(x => x[0]);
+
+  // 지역·게임사
+  const R = by('r'), G = by('g');
+  $('scope').innerHTML = [['','전체',R.length],['kr','한국',R.filter(r => r.kr).length],['gl','해외',R.filter(r => !r.kr).length]]
+    .map(([v,t,n]) => `<button type="button" id="r-${v || 'all'}" data-r="${v}" aria-pressed="${st.r === v}">${t}<small>${num(n)}</small></button>`).join('')
+    + `<button type="button" id="r-game" data-g aria-pressed="${st.g}">게임사만<small>${num(G.filter(r => r.game).length)}</small></button>`;
+
+  // 경로 × 비용 표
+  const M = by('pc'), n = PATHS.map(() => COSTS.map(() => [0,0]));
+  for (const r of M) { const c = n[r.pi][r.ci]; c[0]++; if (r.pe || r.ce) c[1]++; }
+  const max = Math.max(1, ...n.flat().map(c => c[0])), any = st.p.size || st.c.size;
+  const sum = a => a.reduce((x, c) => x + c[0], 0);
+  $('mx').innerHTML = `<span class="cap">공격 비용 →</span>` + COSTS.map((c,j) =>
+      `<button type="button" class="col" id="c-${j}" data-c="${j}" aria-pressed="${st.c.has(j)}" aria-label="공격 비용 ${c}">${c}<small>${num(sum(n.map(x => x[j])))}</small></button>`).join('')
+    + PATHS.map((p,i) => `<button type="button" class="row p${i}" id="p-${i}" data-p="${i}" aria-pressed="${st.p.has(i)}" aria-label="침투 경로 ${p[0]}"><span class="sw"></span><span>${p[1]}<small>${num(sum(n[i]))}</small></span></button>`
+      + COSTS.map((c,j) => {
+        const [a,e] = n[i][j], on = (!st.p.size || st.p.has(i)) && (!st.c.size || st.c.has(j));
+        return `<button type="button" class="cell p${i}${any ? on ? ' on' : ' off' : ''}" id="x-${i}-${j}" data-x="${i},${j}" style="--w:${Math.round(12 + 43*Math.sqrt(a/max))}" aria-pressed="${!!any && on}" aria-label="${p[0]}, 공격 비용 ${c}, ${a}건${e ? `, 이 중 추정 ${e}건` : ''}"${a ? '' : ' disabled'}>${num(a)}${e ? `<small>추정 ${e}</small>` : ''}</button>`;
+      }).join('')).join('');
+  $('est').setAttribute('aria-pressed', st.x);
+
+  // 월
+  const mc = Array(13).fill(0); by('m').forEach(r => mc[r.mm]++);
+  const mm = Math.max(1, ...mc);
+  $('mo').innerHTML = mc.slice(1).map((c,k) => { const m = k+1, on = st.m.has(m);
+    return `<button type="button" id="m-${m}" data-m="${m}" aria-pressed="${on}" class="${st.m.size && !on ? 'off' : ''}" aria-label="${m}월 공개 ${c}건"><span>${c}</span><i style="height:${c/mm*100}%"></i><b>${m}</b></button>`; }).join('');
+
+  // 결과
+  const all = hit.filter(([r]) => pass(r)), A = all.filter(x => x[1] === 2).map(x => x[0]), B = all.filter(x => x[1] === 1).map(x => x[0]);
+  const list = A.concat(B), f = encode();
+  $('count').innerHTML = `<strong>${num(list.length)}</strong>건${f ? ` / ${num(rows.length)}건` : ' · 최근 공개순'}`;
+  $('jump').textContent = `결과 ${num(list.length)}건 보기 ↓`;
+  const chips = [];
+  if (st.r) chips.push(['r', st.r === 'kr' ? '한국' : '해외']);
+  if (st.g) chips.push(['g','게임사만']);
+  sorted(st.p).forEach(v => chips.push(['p'+v, PATHS[v][0] === '미공개' ? '경로 미공개' : PATHS[v][0]]));
+  sorted(st.c).forEach(v => chips.push(['c'+v, '비용 ' + COSTS[v]]));
+  if (st.x) chips.push(['x','추정 제외']);
+  sorted(st.m).forEach(v => chips.push(['m'+v, v + '월']));
+  $('chips').innerHTML = chips.map(([k,t]) => `<button type="button" id="chip-${k}" data-k="${k}" aria-label="${t} 조건 빼기">${t} ×</button>`).join('');
+  $('reset').hidden = !f; $('qx').hidden = !st.q;
+
+  let out = '';
+  list.slice(0, shown).forEach((r, i) => {
+    if (ws.length && i === 0 && A.length) out += `<li class="grp">이름에 나온 건 ${num(A.length)}</li>`;
+    if (ws.length && i === A.length) out += `<li class="grp">피해·원인에 나온 건 ${num(B.length)}</li>`;
+    out += item(r, raw);
+  });
+  if (!list.length) {
+    const free = st.q && chips.length ? hit.length : 0;
+    out = `<li class="empty"><b>조건에 맞는 기록이 없습니다</b><p>회사명 대신 서비스명이나 위탁사 이름으로도 찾아보세요. 여기에 없다고 유출이 없었다는 뜻은 아닙니다.</p>${free ? `<button type="button" class="tool" id="freeb">필터를 빼면 ${num(free)}건 보기</button>` : ''}</li>`;
+  }
+  $('list').innerHTML = out;
+  const left = list.length - shown;
+  $('next').hidden = left <= 0; $('next').textContent = `${num(Math.min(PAGE, left))}건 더 보기 (남은 ${num(left)}건)`;
+}
+function redraw(keep) {               // 누른 버튼에 포커스 유지
+  const id = document.activeElement?.id;
+  if (!keep) { shown = PAGE; open = ''; }
+  draw(); fold(); save();
+  if (id && document.activeElement?.id !== id) $(id)?.focus({preventScroll:true});
+}
+
+// ── 휴대폰: 검색어를 넣으면 필터를 접어 결과를 바로 보임 ──
+let want = null;                      // 사용자가 직접 접거나 편 상태
+function fold() {
+  const f = want ?? !!st.q;
+  $('side').classList.toggle('folded', f);
+  $('fold').textContent = f ? '펼치기' : '접기'; $('fold').setAttribute('aria-expanded', !f);
+}
+
+// ── 복사 ──
+let tick;
+function say(t) { $('say').textContent = t; clearTimeout(tick); tick = setTimeout(() => $('say').textContent = '', 3000); }
+function copy(text, done, btn) {
+  const ok = () => { $('manual').hidden = true; say(done); if (btn) { const o = btn.dataset.t ??= btn.textContent; btn.textContent = '복사했어요'; setTimeout(() => btn.textContent = o, 1800); } };
+  const no = () => { $('manual').hidden = false; $('manualv').value = text; $('manualv').focus(); $('manualv').select(); };
+  try { navigator.clipboard.writeText(text).then(ok, no); } catch { no(); }
+}
+
+// 휴대폰에서 결과가 화면 아래에 있으면 건수 버튼을 띄움
+if (window.IntersectionObserver) {
+  const seen = new IntersectionObserver(([e]) => $('jump').hidden = !rows.length || e.isIntersecting || e.boundingClientRect.top < 0);
+  seen.observe($('top'));
+}
+$('jump').addEventListener('click', () => $('top').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}));
+
+// ── 이벤트 ──
+const flip = (s, v) => s.has(v) ? s.delete(v) : s.add(v);
+let wait;
+$('q').addEventListener('input', () => { clearTimeout(wait); wait = setTimeout(() => { st.q = $('q').value; redraw(); }, 140); });
+$('q').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { clearTimeout(wait); st.q = $('q').value; redraw(); $('q').blur(); } });
+$('qx').addEventListener('click', () => { st.q = $('q').value = ''; redraw(); $('q').focus(); });
+$('scope').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if ('g' in b.dataset) st.g = !st.g; else st.r = b.dataset.r; redraw(); });
+$('mx').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.p) flip(st.p, +b.dataset.p);
+  else if (b.dataset.c) flip(st.c, +b.dataset.c);
+  else { const [i,j] = b.dataset.x.split(',').map(Number), same = st.p.size === 1 && st.c.size === 1 && st.p.has(i) && st.c.has(j);
+    st.p = new Set(same ? [] : [i]); st.c = new Set(same ? [] : [j]); }
+  redraw();
+});
+$('mo').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { flip(st.m, +b.dataset.m); redraw(); } });
+$('est').addEventListener('click', () => { st.x = !st.x; redraw(); });
+$('fold').addEventListener('click', () => { want = !$('side').classList.contains('folded'); fold(); });
+$('reset').addEventListener('click', () => { st = fresh(); $('q').value = ''; want = null; redraw(); });
+$('chips').addEventListener('click', e => {
+  const k = e.target.closest('button')?.dataset.k; if (!k) return;
+  if (k === 'r') st.r = ''; else if (k === 'g') st.g = false; else if (k === 'x') st.x = false; else st[k[0]].delete(+k.slice(1));
+  redraw();
+});
+$('next').addEventListener('click', () => { shown += PAGE; draw(); });
+$('share').addEventListener('click', e => copy(urlFor(encode()), '지금 조건이 담긴 링크를 복사했어요', e.currentTarget));
+$('citeb').addEventListener('click', e => copy($('cite').textContent, '', e.currentTarget));
+$('list').addEventListener('click', e => {
+  if (e.target.closest('#freeb')) { const q = st.q; st = fresh(); st.q = q; return redraw(); }
+  const li = e.target.closest('.it'); if (!li) return;
+  const r = rows.find(x => x.id === li.dataset.id), c = e.target.closest('[data-copy]');
+  if (c) return copy(c.dataset.copy === 'link' ? urlFor(r.id)
+    : `출처: ryan1a84, 「2026년 보안사고 기록 (건별)」 ${r.id}, ${REPO + r.file} (CC BY 4.0)`, '', c);
+  if (!e.target.closest('.it>button')) return;
+  open = open === r.id ? '' : r.id;
+  const raw = words().length ? st.q.trim().split(/\s+/) : [];
+  $('list').querySelectorAll('.it').forEach(el => {     // 바뀐 두 줄만 다시 그림
+    if (el !== li && !el.classList.contains('open')) return;
+    const t = document.createElement('template'); t.innerHTML = item(rows.find(x => x.id === el.dataset.id), raw);
+    const nu = t.content.firstElementChild; el.replaceWith(nu);
+    if (el === li) nu.querySelector('button').focus({preventScroll:true});
+  });
+});
+addEventListener('hashchange', () => { if (cur() === mine) return; mine = null; decode(cur()); start(); });
+
+function start() { $('q').value = st.q; shown = PAGE; draw(); fold(); }
+
+// ── 불러오기 ──
+async function load() {
+  const res = await fetch(DATA); if (!res.ok) throw new Error(res.status);
+  let text = '';
+  if (res.body?.getReader) {
+    const rd = res.body.getReader(), dec = new TextDecoder(); let got = 0;
+    for (;;) { const {done, value} = await rd.read(); if (done) break; got += value.length; text += dec.decode(value, {stream:true}); $('total').textContent = `기록을 불러오는 중 ${num(Math.round(got/1024))}KB`; }
+    text += dec.decode();
+  } else text = await res.text();
+  return JSON.parse(text);
+}
+async function boot() {
+  try {
+    rows = (await load()).map(prep).sort((a,b) => b.day - a.day || a.i - b.i);
+    const kr = rows.filter(r => r.kr).length;
+    $('total').textContent = `${num(rows.length)}건 (한국 ${num(kr)}, 해외 ${num(rows.length - kr)})`;
+    decode(cur()); start();
+  } catch (e) {
+    $('total').textContent = '기록을 불러오지 못했습니다';
+    $('list').innerHTML = '<li class="empty"><b>기록을 불러오지 못했습니다</b><p>새로고침해도 같으면 GitHub 저장소의 목록에서 확인하세요.</p></li>';
+  }
+}
+boot();
+}
+</script>
+</body>
+</html>

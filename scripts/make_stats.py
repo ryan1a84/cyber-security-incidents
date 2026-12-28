@@ -99,7 +99,7 @@ def is_ransom_kr(r):
 
 
 def fills(items, lang):
-    """README·LIST에 채울 문구. {파일: {자리 이름: 문구}}"""
+    """README·LIST·index.html에 채울 문구. {파일: {자리 이름: 문구}}"""
     ko = lang == "ko"
     t = (lambda k: k) if ko else (lambda k: EN[k])
     by = Counter(r["kind"] for r in items)
@@ -123,7 +123,9 @@ def fills(items, lang):
         regions = f"{by[OV]} overseas incidents ({regions})"
         ov_game, overseas = str(by[OV_GAME]), str(by[OV])
     end = ".md" if ko else "_EN.md"
+    page = {"index.html": {"date": TODAY}} if ko else {}  # 검색 페이지 기준일
     return {
+        **page,
         "README" + end: {"kinds": kinds, "date": TODAY, "cost": costs, "technique": techs},
         "LIST" + end: {"kinds_total": total},
         "global/README" + end: {"ov_game": ov_game, "regions": regions, "date": TODAY, "overseas": overseas},
