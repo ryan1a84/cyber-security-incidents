@@ -2,6 +2,8 @@
 
 # 2026 Security Incident Records (per incident)
 
+**[Open the search page](https://ryan1a84.github.io/cyber-security-incidents/)** (in Korean): find incidents by company name and filter by attack path, attack cost and month disclosed.
+
 These records split the incidents covered in the Chapter 2 table, Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident. The records are updated daily and the report every Sunday, so their counts can differ in between.
 
 - Counts: <!--n:kinds-->416 domestic, 18 domestic game companies, 30 overseas game companies and 618 overseas incidents<!--/n-->. The full list is in [LIST_EN.md](LIST_EN.md). `index.json` contains them all, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
