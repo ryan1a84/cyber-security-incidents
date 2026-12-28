@@ -3,13 +3,14 @@ English: [LIST_EN.md](LIST_EN.md)
 # 2026년 보안사고 목록 (국내·해외 전체)
 
 - 공개일 기준, 최신순입니다. 기준일과 분류 기준은 [README](README.md)에 있습니다.
-- 건수: <!--n:kinds_total-->국내 415건, 국내 게임사 18건, 해외 게임사 30건, 해외 618건, 모두 1081건<!--/n-->. `구분`으로 나눠 볼 수 있습니다.
+- 건수: <!--n:kinds_total-->국내 416건, 국내 게임사 18건, 해외 게임사 30건, 해외 618건, 모두 1082건<!--/n-->. `구분`으로 나눠 볼 수 있습니다.
 - 해외 건의 지역·무너진 통제는 각 기록과 `index.json`(`region`, `control`)에 있습니다.
 - 라이선스: CC BY 4.0. 활용할 때는 [출처를 꼭 표기](README.md#라이선스와-출처-표기)해 주세요.
 
 | 공개일 | 대상 | 구분 | 공격 비용 | 최초 침투 경로 | 기록 | 심층 |
 |---|---|---|---|---|---|---|
 | 12.27 | 토스 (사내 업무 도구, DLP 업체 나이트폴 AI 경유) | 국내 | 중간 | 협력사·클라우드 경유 | [INC-2026-1227-TOSS-NIGHTFALL](Korea/INC-2026-1227-TOSS-NIGHTFALL_KR.md) |  |
+| 12.27 | 토스페이먼츠 (페이나우비즈 내부 테스트 상점) | 국내 | 낮음(추정) | 계정·키 사용 | [INC-2026-1227-TOSS-PAYMENTS-PAYNOWBIZ](Korea/INC-2026-1227-TOSS-PAYMENTS-PAYNOWBIZ_KR.md) |  |
 | 12.27 | 오리온 (상생협력포털) | 국내 | 중간 | 계정·키 사용 | [INC-2026-1227-ORION-OPEN2U](Korea/INC-2026-1227-ORION-OPEN2U_KR.md) |  |
 | 12.27 | LG CNS (기술지원 문의 시스템) | 국내 | 미상 | 미공개 | [INC-2026-1227-LGCNS-TECH-SUPPORT](Korea/INC-2026-1227-LGCNS-TECH-SUPPORT_KR.md) |  |
 | 12.27 | 투썸플레이스 (LG CNS 인사시스템 지원서비스 G-CSS 경유) | 국내 | 중간 | 협력사·클라우드 경유 | [INC-2026-1227-LGCNS-GCSS-TWOSOME](Korea/INC-2026-1227-LGCNS-GCSS-TWOSOME_KR.md) |  |

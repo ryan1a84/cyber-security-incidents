@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Accounts/keys/sessions |
 | ATT&CK Initial Access | T1078 Valid Accounts (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-15 |
+| Record Date | 2026-12-28 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - Payment history was queried after additional information was collected using the integration key of one specific merchant [Official]
 - Access path blocked, all affected people notified, reported to the Financial Supervisory Service (FSS) and the Financial Services Commission [Official]
 - The FSS moved from an on-site check to a formal inspection and is reviewing the possibility that the attacker IPs are Chinese [Reported]
+- The 12.24 abuse of a PaynowBiz test merchant API key is recorded separately (INC-2026-1227-TOSS-PAYMENTS-PAYNOWBIZ). [Inferred]
 
 ## 2. Attack Techniques
 

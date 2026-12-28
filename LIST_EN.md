@@ -3,13 +3,14 @@
 # 2026 Security Incident List (all domestic and overseas)
 
 - By disclosure date, newest first. The record date and classification criteria are in the [README](README_EN.md).
-- Counts: <!--n:kinds_total-->415 domestic, 18 domestic game companies, 30 overseas game companies and 618 overseas incidents, 1081 in all<!--/n-->. Use the `Category` column to filter.
+- Counts: <!--n:kinds_total-->416 domestic, 18 domestic game companies, 30 overseas game companies and 618 overseas incidents, 1082 in all<!--/n-->. Use the `Category` column to filter.
 - Region and failed control for overseas incidents are in each record and in `index.json` (`region`, `control`).
 - License: CC BY 4.0. Please [credit the source](README_EN.md#license-and-attribution) whenever you use it.
 
 | Disclosed | Target | Category | Attack Cost | Initial Access Path | Record | Deep |
 |---|---|---|---|---|---|---|
 | 12.27 | Toss (토스) (internal work tools, via DLP vendor Nightfall AI) | Domestic | Medium | Via vendor/cloud | [INC-2026-1227-TOSS-NIGHTFALL](Korea/INC-2026-1227-TOSS-NIGHTFALL_EN.md) |  |
+| 12.27 | Toss Payments (토스페이먼츠) (PaynowBiz internal test merchant) | Domestic | Low (inferred) | Use of accounts/keys | [INC-2026-1227-TOSS-PAYMENTS-PAYNOWBIZ](Korea/INC-2026-1227-TOSS-PAYMENTS-PAYNOWBIZ_EN.md) |  |
 | 12.27 | Orion (오리온) (supplier cooperation portal) | Domestic | Medium | Use of accounts/keys | [INC-2026-1227-ORION-OPEN2U](Korea/INC-2026-1227-ORION-OPEN2U_EN.md) |  |
 | 12.27 | LG CNS (technical support inquiry system) | Domestic | Unknown | Undisclosed | [INC-2026-1227-LGCNS-TECH-SUPPORT](Korea/INC-2026-1227-LGCNS-TECH-SUPPORT_EN.md) |  |
 | 12.27 | A Twosome Place (투썸플레이스) (via LG CNS HR support service G-CSS) | Domestic | Medium | Via vendor/cloud | [INC-2026-1227-LGCNS-GCSS-TWOSOME](Korea/INC-2026-1227-LGCNS-GCSS-TWOSOME_EN.md) |  |
