@@ -53,7 +53,7 @@ main{padding-block:16px 40px;display:grid;gap:20px}
 .mx .col,.mx .row{border:1px solid var(--line);font-size:14px;font-weight:650}
 .mx .row{text-align:left;padding:4px 6px;display:grid;grid-template-columns:10px 1fr;gap:6px;align-items:center}
 .mx small{display:block;font-size:13px;font-weight:450;color:var(--mute)}
-.mx .cell{font-size:19px;font-weight:700;background:color-mix(in srgb,var(--pc) calc(var(--w)*1%),var(--bg))}
+.mx .cell{padding:5px 0;font-size:19px;font-weight:700;background:color-mix(in srgb,var(--pc) calc(var(--w)*1%),var(--bg))}
 .mx .cell small{color:inherit;letter-spacing:-.02em}
 .mx .cell small+small{margin-top:1px}
 .mx .cell:disabled{color:var(--mute);background:var(--soft);font-weight:400;font-size:15px;cursor:default}
@@ -73,6 +73,7 @@ main{padding-block:16px 40px;display:grid;gap:20px}
 .mo button{display:grid;grid-template-rows:18px var(--h) 26px var(--h) 18px;--h:48px;text-align:center;font-size:13px;line-height:18px;font-variant-numeric:tabular-nums;letter-spacing:-.04em;border-radius:4px}
 .mo i{display:block;background:var(--ink);border:1.5px solid var(--ink);min-height:3px}
 .mo .up{align-self:end;border-radius:2px 2px 0 0}
+.mo span:last-child{padding-top:1px}
 .mo .dn{align-self:start;border-radius:0 0 2px 2px;background:var(--ov)}
 .mo b{line-height:26px;font-weight:600;font-size:14px}
 .mo .z{color:var(--mute)}.mo i.z{visibility:hidden}
