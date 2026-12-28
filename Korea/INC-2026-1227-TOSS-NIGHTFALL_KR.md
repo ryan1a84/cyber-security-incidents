@@ -17,23 +17,26 @@
 | 최초 침투 경로 (공격자 관점) | 협력사·클라우드 경유 |
 | 무너진 통제 (실무 관점) | 협력사·클라우드 접근 |
 | ATT&CK 초기 침투 | T1199 Trusted Relationship (추정 매핑) |
-| 근거 | [보도] |
+| 근거 | [공식·보도] |
 | 기록 기준일 | 2026-12-28 |
 
 ## 1. 사건 개요
 
-- 12.24 04:47~09:30: 외부인이 사내 업무 도구에 접근했습니다. 토스는 같은 날 17:02 업체 공지로 알았습니다. [보도]
-- 사람마다 항목이 다릅니다. 내부관리번호나 계정 아이디가 포함된 사람도 있습니다. 보안뉴스와 한국경제는 휴대전화번호·개인 이메일·성별도 있다고 했지만 다른 보도에는 없습니다. [보도]
-- 토스 앱과 금융 시스템이 침해된 정황은 없다고 했습니다. [보도]
+- 12.24 04:47~09:30: 외부인이 사내 업무 도구에 접근했습니다. 토스는 같은 날 17:02 업체 공지로 알았습니다. [공식]
+- 계열사 임직원은 이름·회사명·회사 이메일·프로필 사진·내부관리번호, 제휴업체 임직원은 내부관리번호 대신 계정 아이디가 나갔습니다. 사람마다 항목이 다를 수 있습니다. [공식]
+- 4,507명은 보도로 알려진 규모이며 공지에는 인원이 없습니다. 보안뉴스와 한국경제가 전한 휴대전화번호·개인 이메일·성별도 공지에는 없습니다. [보도]
+- 토스 앱과 금융서비스 시스템이 침해된 정황은 확인되지 않았다고 했습니다. 개인정보위와 KISA에 신고했습니다. [공식]
 - 9월 토스페이먼츠 건(INC-2026-0909-TOSS-PAYMENTS)과는 별건입니다. [추정]
 - 같은 날 토스페이먼츠 테스트 상점 건(INC-2026-1227-TOSS-PAYMENTS-PAYNOWBIZ)도 있었습니다. 두 건의 연관성은 안내문에 없습니다. [보도]
 
 ## 2. 공격 기법
 
-- 공격자는 나이트폴 AI를 먼저 뚫고 토스가 맡긴 접근 키를 빼냈습니다. 그 키로 토스 사내 도구에 들어왔습니다. [보도] ([데일리시큐, 토스, 나이트폴 AI 해킹 여파로 개인정보 유출 (2026.12.27)](https://www.dailysecu.com/news/articleView.html?idxno=210519))
-- 슬랙에서 임직원 목록을, 구글 업무 환경에서 명단과 일부 파일을 열람했습니다. [보도] ([CyberSIXT, Nightfall AI breach: stolen key exposed Toss and partner staff (2026.12.27)](https://cybersixt.com/originals/nightfall-ai-breach-toss))
-- 토스는 연동을 끊고 키를 폐기했습니다. 나이트폴의 최초 침투 경로와 다른 고객사 피해는 미공개입니다. [보도] ([데일리시큐, 토스, 나이트폴 AI 해킹 여파로 개인정보 유출 (2026.12.27)](https://www.dailysecu.com/news/articleView.html?idxno=210519))
-- 찾아본 곳: 데일리시큐, CyberSIXT, 보안뉴스, 한국경제, 한국신용신문. 토스 공지 원문은 직접 읽지 못함.
+- 공격자는 보안 솔루션 업체를 먼저 뚫고 토스가 맡긴 접근 키를 빼냈습니다. 그 키로 토스 사내 업무 도구에 들어와 정보를 조회했습니다. [공식] ([토스, 임직원/제휴임직원 개인정보 유출 안내 (2026.12.27)](https://toss.im/notices/26426))
+- 이 업체는 DLP 업체 나이트폴 AI로 보도됐습니다. 공지에는 업체 이름이 없습니다. [보도] ([데일리시큐, 토스, 나이트폴 AI 해킹 여파로 개인정보 유출 (2026.12.27)](https://www.dailysecu.com/news/articleView.html?idxno=210519))
+- 슬랙에서 임직원 목록을, 구글 업무 환경에서 명단과 일부 파일을 열람했습니다. 공지에는 도구 이름이 없습니다. [보도] ([CyberSIXT, Nightfall AI breach: stolen key exposed Toss and partner staff (2026.12.27)](https://cybersixt.com/originals/nightfall-ai-breach-toss))
+- 토스는 연동을 끊고 키를 폐기한 뒤 의심 IP를 막았습니다. [공식] ([토스, 임직원/제휴임직원 개인정보 유출 안내 (2026.12.27)](https://toss.im/notices/26426))
+- 나이트폴의 최초 침투 경로와 다른 고객사 피해는 미공개입니다. [보도] ([데일리시큐, 토스, 나이트폴 AI 해킹 여파로 개인정보 유출 (2026.12.27)](https://www.dailysecu.com/news/articleView.html?idxno=210519))
+- 찾아본 곳: 토스 공지, 데일리시큐, CyberSIXT, 보안뉴스, 한국경제, 한국신용신문.
 
 ## 3. 재발 방지 점검 포인트
 
@@ -43,6 +46,7 @@
 
 ## 참고 자료
 
+- 토스, 임직원/제휴임직원 개인정보 유출 안내 (2026.12.27): https://toss.im/notices/26426
 - 데일리시큐, 토스, 나이트폴 AI 해킹 여파로 개인정보 유출 (2026.12.27): https://www.dailysecu.com/news/articleView.html?idxno=210519
 - CyberSIXT, Nightfall AI breach: stolen key exposed Toss and partner staff (2026.12.27): https://cybersixt.com/originals/nightfall-ai-breach-toss
 - 보안뉴스, 토스 임직원·제휴사 직원 4,507명 유출 (2026.12.27): https://www.boannews.com/news/articleView.html?idxno=148253

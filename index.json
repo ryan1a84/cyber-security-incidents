@@ -13,8 +13,8 @@
     "attack_cost": "중간",
     "path": "협력사·클라우드 경유",
     "control": "협력사·클라우드 접근",
-    "evidence": "보도",
-    "refs": 5,
+    "evidence": "공식·보도",
+    "refs": 6,
     "technique": "found",
     "deep": false
   },

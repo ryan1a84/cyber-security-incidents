@@ -17,23 +17,26 @@
 | Initial Access Path (attacker view) | Via vendor/cloud |
 | Failed Control (practitioner view) | Vendor/cloud access |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
-| Evidence | [Reported] |
+| Evidence | [Official/Reported] |
 | Record Date | 2026-12-28 |
 
 ## 1. Incident Overview
 
-- 12.24 04:47–09:30: Outsiders accessed internal work tools. Toss learned of it at 17:02 from the vendor notice. [Reported]
-- Items differ by person; some include internal numbers or account IDs. Boannews and Korea Economic Daily also list mobile numbers, personal emails and gender; other reports do not. [Reported]
-- Toss said there is no sign that its app or financial systems were breached. [Reported]
+- 12.24 04:47–09:30: Outsiders accessed internal work tools. Toss learned of it at 17:02 from the vendor notice. [Official]
+- Affiliate staff: names, companies, work emails, profile photos and internal numbers. Partner staff: account IDs instead of internal numbers. Items may differ by person. [Official]
+- The figure of 4,507 comes from press reports; the notice gives no headcount. Mobile numbers, personal emails and gender, listed by Boannews and Korea Economic Daily, are not in the notice either. [Reported]
+- Toss said it has found no sign that its app or financial service systems were breached. It reported the leak to the PIPC and KISA. [Official]
 - This is separate from the September Toss Payments case (INC-2026-0909-TOSS-PAYMENTS). [Inferred]
 - A Toss Payments test merchant was also hit the same day (INC-2026-1227-TOSS-PAYMENTS-PAYNOWBIZ). The notices do not say whether the two are linked. [Reported]
 
 ## 2. Attack Techniques
 
-- Attackers breached Nightfall AI first and took the access key Toss had entrusted to it, then used it to enter Toss tools. [Reported] ([Daily Secu, Toss leak follows Nightfall AI breach (2026.12.27)](https://www.dailysecu.com/news/articleView.html?idxno=210519))
-- They viewed the staff list in Slack, and a staff list and some files in Google. [Reported] ([CyberSIXT, Nightfall AI breach: stolen key exposed Toss and partner staff (2026.12.27)](https://cybersixt.com/originals/nightfall-ai-breach-toss))
-- Toss cut the integration and revoked the key. How Nightfall was breached and whether other customers were hit are undisclosed. [Reported] ([Daily Secu, Toss leak follows Nightfall AI breach (2026.12.27)](https://www.dailysecu.com/news/articleView.html?idxno=210519))
-- Where we looked: Daily Secu, CyberSIXT, Boannews, Korea Economic Daily, Korea Credit News. The Toss notice itself was not read.
+- Attackers breached a security solution vendor first and took the access key Toss had given it, then used it to enter internal work tools and view data. [Official] ([Toss, Notice of personal data leak of staff and partner staff (2026.12.27)](https://toss.im/notices/26426))
+- Press reports name the vendor as DLP company Nightfall AI. The notice does not name it. [Reported] ([Daily Secu, Toss leak follows Nightfall AI breach (2026.12.27)](https://www.dailysecu.com/news/articleView.html?idxno=210519))
+- They viewed the staff list in Slack, and a staff list and some files in Google. The notice does not name the tools. [Reported] ([CyberSIXT, Nightfall AI breach: stolen key exposed Toss and partner staff (2026.12.27)](https://cybersixt.com/originals/nightfall-ai-breach-toss))
+- Toss cut the integration, revoked the key and blocked suspicious IPs. [Official] ([Toss, Notice of personal data leak of staff and partner staff (2026.12.27)](https://toss.im/notices/26426))
+- How Nightfall was breached and whether other customers were hit are undisclosed. [Reported] ([Daily Secu, Toss leak follows Nightfall AI breach (2026.12.27)](https://www.dailysecu.com/news/articleView.html?idxno=210519))
+- Where we looked: Toss notice, Daily Secu, CyberSIXT, Boannews, Korea Economic Daily, Korea Credit News.
 
 ## 3. Prevention Checkpoints
 
@@ -43,6 +46,7 @@
 
 ## References
 
+- Toss, Notice of personal data leak of staff and partner staff (2026.12.27): https://toss.im/notices/26426
 - Daily Secu, Toss leak follows Nightfall AI breach (2026.12.27): https://www.dailysecu.com/news/articleView.html?idxno=210519
 - CyberSIXT, Nightfall AI breach: stolen key exposed Toss and partner staff (2026.12.27): https://cybersixt.com/originals/nightfall-ai-breach-toss
 - Boannews (보안뉴스), 4,507 Toss and partner staff leaked (2026.12.27): https://www.boannews.com/news/articleView.html?idxno=148253
