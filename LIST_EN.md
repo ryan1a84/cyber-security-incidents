@@ -3,7 +3,7 @@
 # 2026 Security Incident List (all domestic and overseas)
 
 - By disclosure date, newest first. The record date and classification criteria are in the [README](README_EN.md).
-- Counts: <!--n:kinds_total-->429 domestic, 18 domestic game companies, 30 overseas game companies and 644 overseas incidents, 1121 in all<!--/n-->. Use the `Category` column to filter.
+- Counts: <!--n:kinds_total-->429 domestic, 18 domestic game companies, 30 overseas game companies and 651 overseas incidents, 1128 in all<!--/n-->. Use the `Category` column to filter.
 - Region and failed control for overseas incidents are in each record and in `index.json` (`region`, `control`).
 - License: CC BY 4.0. Please [credit the source](README_EN.md#license-and-attribution) whenever you use it.
 
@@ -522,6 +522,7 @@
 | 11.25 | DHL Korea (DHL코리아; headquarters training management system CIS portal) | Domestic | Medium(inferred) | Use of accounts/keys (inferred) | [INC-2026-1125-DHL-KOREA-CIS](Korea/INC-2026-1125-DHL-KOREA-CIS_EN.md) |  |
 | 11.25 | 80+ Flemish municipalities via Inovim (Belgium) | Overseas | Low | Via vendor/cloud | [INC-2026-1125-INOVIM-FLANDERS](global/INC-2026-1125-INOVIM-FLANDERS_EN.md) |  |
 | 11.25 | 1Password (USA) | Overseas | Medium | Use of accounts/keys | [INC-2026-1125-1PASSWORD](global/INC-2026-1125-1PASSWORD_EN.md) |  |
+| 11.24 | GMI Cloud (AI inference service, US) | Overseas | Medium | Use of accounts/keys | [INC-2026-1124-GMI-CLOUD](global/INC-2026-1124-GMI-CLOUD_EN.md) |  |
 | 11.24 | TokenPost (토큰포스트; virtual asset media website) | Domestic | Medium(inferred) | Use of accounts/keys | [INC-2026-1124-TOKENPOST](Korea/INC-2026-1124-TOKENPOST_EN.md) |  |
 | 11.24 | Sunchon National University (국립순천대학교; legacy Hyangnimtong system) | Domestic | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1124-SUNCHON-UNIV](Korea/INC-2026-1124-SUNCHON-UNIV_EN.md) |  |
 | 11.24 | NHN KCP | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1124-NHN-KCP](Korea/INC-2026-1124-NHN-KCP_EN.md) |  |
@@ -539,6 +540,7 @@
 | 11.23 | HD Hyundai Robotics (HD현대로보틱스; official website members) | Domestic | Unknown | Undisclosed | [INC-2026-1123-HD-HYUNDAI-ROBOTICS](Korea/INC-2026-1123-HD-HYUNDAI-ROBOTICS_EN.md) |  |
 | 11.23 | LaLiga (fan service platform, Spain) | Overseas | Unknown | Undisclosed | [INC-2026-1123-LALIGA-FAN-PLATFORM](global/INC-2026-1123-LALIGA-FAN-PLATFORM_EN.md) |  |
 | 11.22 | Hankan (한칸) (event equipment rental platform) | Domestic | Low | Direct web/API attack | [INC-2026-1122-HANKAN](Korea/INC-2026-1122-HANKAN_EN.md) |  |
+| 11.21 | Together AI (AI inference service, US) | Overseas | Low | Use of accounts/keys | [INC-2026-1121-TOGETHER-AI](global/INC-2026-1121-TOGETHER-AI_EN.md) |  |
 | 11.21 | Wink Company (윙크컴퍼니; lens app Wink and Hapa Kristin website) | Domestic | Low | Direct web/API attack | [INC-2026-1121-WINK-COMPANY](Korea/INC-2026-1121-WINK-COMPANY_EN.md) |  |
 | 11.21 | Samsung Securities (삼성증권) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1121-SAMSUNG-SECURITIES](Korea/INC-2026-1121-SAMSUNG-SECURITIES_EN.md) |  |
 | 11.21 | KIS Information & Communication (KIS정보통신) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1121-KIS-INFO](Korea/INC-2026-1121-KIS-INFO_EN.md) |  |
@@ -552,6 +554,7 @@
 | 11.20 | Cleverbridge (payment platform, Germany) | Overseas | Unknown | Undisclosed | [INC-2026-1120-CLEVERBRIDGE](global/INC-2026-1120-CLEVERBRIDGE_EN.md) |  |
 | 11.20 | Bell Canada (Canada) | Overseas | Unknown | Undisclosed | [INC-2026-1120-BELL-CANADA](global/INC-2026-1120-BELL-CANADA_EN.md) |  |
 | 11.20 | Digital Agency GSS (file-sharing service, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1120-JP-DIGITAL-AGENCY-GSS-FILESHARE](global/INC-2026-1120-JP-DIGITAL-AGENCY-GSS-FILESHARE_EN.md) |  |
+| 11.19 | Prime Intellect (AI inference service, US) | Overseas | Unknown | Undisclosed | [INC-2026-1119-PRIME-INTELLECT](global/INC-2026-1119-PRIME-INTELLECT_EN.md) |  |
 | 11.19 | POSTECH (포항공과대학교; research equipment support portal, IT service portal, university integrated portal) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1119-POSTECH](Korea/INC-2026-1119-POSTECH_EN.md) |  |
 | 11.19 | Hana Savings Bank (하나저축은행; mobile web customer re-verification system) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1119-HANA-SAVINGS](Korea/INC-2026-1119-HANA-SAVINGS_EN.md) |  |
 | 11.19 | Caring (케어링; internal data lookup tool) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1119-CARING](Korea/INC-2026-1119-CARING_EN.md) |  |
@@ -618,9 +621,11 @@
 | 11.11 | MSPs via ConnectWise ScreenConnect (multiple countries) | Overseas | Medium | Via vendor/cloud | [INC-2026-1111-SCREENCONNECT-MSP](global/INC-2026-1111-SCREENCONNECT-MSP_EN.md) |  |
 | 11.11 | Maersk (acquired company legacy systems) (Denmark) | Overseas | Unknown | Undisclosed | [INC-2026-1111-MAERSK](global/INC-2026-1111-MAERSK_EN.md) |  |
 | 11.11 | Dentsu Digital TONARIWA (marketing platform, Japan) | Overseas | Low | Use of accounts/keys | [INC-2026-1111-DENTSU-DIGITAL-TONARIWA](global/INC-2026-1111-DENTSU-DIGITAL-TONARIWA_EN.md) |  |
+| 11.10 | Phala (confidential computing AI cloud, Singapore) | Overseas | Low | Use of accounts/keys | [INC-2026-1110-PHALA](global/INC-2026-1110-PHALA_EN.md) |  |
 | 11.10 | SOCAR (쏘카) | Domestic | Medium | Use of accounts/keys | [INC-2026-1110-SOCAR](Korea/INC-2026-1110-SOCAR_EN.md) |  |
 | 11.10 | Hanil Networks (한일네트웍스; IT infrastructure subsidiary of Ubase Group) | Domestic | Unknown | Undisclosed | [INC-2026-1110-HANIL-NETWORKS](Korea/INC-2026-1110-HANIL-NETWORKS_EN.md) |  |
 | 11.10 | Japan Chamber of Commerce and Industry (internet exam management system, Japan) | Overseas | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1110-JCCI-NET-EXAM](global/INC-2026-1110-JCCI-NET-EXAM_EN.md) |  |
+| 11.09 | NEAR AI (AI inference and agent service, US) | Overseas | High (inferred) | Direct web/API attack | [INC-2026-1109-NEAR-AI](global/INC-2026-1109-NEAR-AI_EN.md) |  |
 | 11.09 | Travolution (트래볼루션; Bank of Trip and Seoul Pass reservation management system) | Domestic | Unknown | Undisclosed | [INC-2026-1109-TRAVOLUTION](Korea/INC-2026-1109-TRAVOLUTION_EN.md) |  |
 | 11.09 | SEGA and SEGA Fave (Japan) | Overseas Game Company | Medium | Via vendor/cloud | [INC-2026-1109-SEGA-ARARA](global/INC-2026-1109-SEGA-ARARA_EN.md) |  |
 | 11.09 | Gyeonggi Credit Guarantee Foundation (경기신용보증재단; website consultation booking system) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1109-GGSINBO](Korea/INC-2026-1109-GGSINBO_EN.md) |  |
@@ -694,6 +699,7 @@
 | 10.27 | Bushiroad (BanG Dream! Our Notes, Japan) | Overseas Game Company | Medium | Via vendor/cloud | [INC-2026-1027-BUSHIROAD](global/INC-2026-1027-BUSHIROAD_EN.md) |  |
 | 10.27 | Bithumb (빗썸) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-1027-BITHUMB](Korea/INC-2026-1027-BITHUMB_EN.md) |  |
 | 10.27 | Sony Network Communications (So-net, plala, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1027-SONY-NETWORK-COMM](global/INC-2026-1027-SONY-NETWORK-COMM_EN.md) |  |
+| 10.26 | Anthropic (sales, HR and IT business systems, US) | Overseas | Medium (inferred) | Via vendor/cloud | [INC-2026-1026-ANTHROPIC-BUSINESS-SYSTEMS](global/INC-2026-1026-ANTHROPIC-BUSINESS-SYSTEMS_EN.md) |  |
 | 10.26 | Mirae Asset Life Insurance (미래에셋생명) | Domestic | Unknown | Undisclosed | [INC-2026-1026-MIRAE-LIFE](Korea/INC-2026-1026-MIRAE-LIFE_EN.md) |  |
 | 10.26 | Bandai Namco Group (Japan) | Overseas Game Company | Medium | Via vendor/cloud | [INC-2026-1026-BANDAI-NAMCO](global/INC-2026-1026-BANDAI-NAMCO_EN.md) |  |
 | 10.26 | UNM Health (USA) | Overseas | Unknown | Undisclosed | [INC-2026-1026-UNM-HEALTH](global/INC-2026-1026-UNM-HEALTH_EN.md) |  |
@@ -733,6 +739,7 @@
 | 10.19 | Cairn AI agent web attacks (USA, Canada, Australia, Japan) | Overseas | Low(inferred) | Direct web/API attack | [INC-2026-1019-CAIRN-AI-AGENT](global/INC-2026-1019-CAIRN-AI-AGENT_EN.md) |  |
 | 10.19 | JETRO (website and e-Venue booking, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1019-JETRO-WEBSITE](global/INC-2026-1019-JETRO-WEBSITE_EN.md) |  |
 | 10.18 | HYBE (하이브) | Domestic | Medium(inferred) | Via vendor/cloud (inferred) | [INC-2026-1018-HYBE](Korea/INC-2026-1018-HYBE_EN.md) |  |
+| 10.17 | OpenCode (AI coding tool, web console, US) | Overseas | Unknown | Undisclosed | [INC-2026-1017-OPENCODE](global/INC-2026-1017-OPENCODE_EN.md) |  |
 | 10.17 | Taekwang Network Information (태광네트웍정보; work Microsoft 365 OneDrive) | Domestic | Medium | Use of accounts/keys | [INC-2026-1017-TAEKWANG-NETINFO](Korea/INC-2026-1017-TAEKWANG-NETINFO_EN.md) |  |
 | 10.17 | Daishin Securities (대신증권) | Domestic | Low | Direct web/API attack | [INC-2026-1017-DAISHIN-SECURITIES](Korea/INC-2026-1017-DAISHIN-SECURITIES_EN.md) |  |
 | 10.17 | Plex2Shell (multiple countries) | Overseas | Low | Direct web/API attack | [INC-2026-1017-PLEX2SHELL](global/INC-2026-1017-PLEX2SHELL_EN.md) |  |

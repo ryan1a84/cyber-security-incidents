@@ -3,7 +3,7 @@ English: [LIST_EN.md](LIST_EN.md)
 # 2026년 보안사고 목록 (국내·해외 전체)
 
 - 공개일 기준, 최신순입니다. 기준일과 분류 기준은 [README](README.md)에 있습니다.
-- 건수: <!--n:kinds_total-->국내 429건, 국내 게임사 18건, 해외 게임사 30건, 해외 644건, 모두 1121건<!--/n-->. `구분`으로 나눠 볼 수 있습니다.
+- 건수: <!--n:kinds_total-->국내 429건, 국내 게임사 18건, 해외 게임사 30건, 해외 651건, 모두 1128건<!--/n-->. `구분`으로 나눠 볼 수 있습니다.
 - 해외 건의 지역·무너진 통제는 각 기록과 `index.json`(`region`, `control`)에 있습니다.
 - 라이선스: CC BY 4.0. 활용할 때는 [출처를 꼭 표기](README.md#라이선스와-출처-표기)해 주세요.
 
@@ -522,6 +522,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 11.25 | DHL코리아 (본사 교육관리 시스템 CIS 포털) | 국내 | 중간(추정) | 계정·키 사용 (추정) | [INC-2026-1125-DHL-KOREA-CIS](Korea/INC-2026-1125-DHL-KOREA-CIS_KR.md) |  |
 | 11.25 | Inovim 경유 플랑드르 지자체 80여 곳 이상 (벨기에) | 해외 | 낮음 | 협력사·클라우드 경유 | [INC-2026-1125-INOVIM-FLANDERS](global/INC-2026-1125-INOVIM-FLANDERS_KR.md) |  |
 | 11.25 | 1Password (미국) | 해외 | 중간 | 계정·키 사용 | [INC-2026-1125-1PASSWORD](global/INC-2026-1125-1PASSWORD_KR.md) |  |
+| 11.24 | GMI Cloud (AI 추론 서비스, 미국) | 해외 | 중간 | 계정·키 사용 | [INC-2026-1124-GMI-CLOUD](global/INC-2026-1124-GMI-CLOUD_KR.md) |  |
 | 11.24 | 토큰포스트 (가상자산 전문매체 홈페이지) | 국내 | 중간(추정) | 계정·키 사용 | [INC-2026-1124-TOKENPOST](Korea/INC-2026-1124-TOKENPOST_KR.md) |  |
 | 11.24 | 국립순천대학교 (구 향림통시스템) | 국내 | 낮음(추정) | 웹·API 직접 공략 (추정) | [INC-2026-1124-SUNCHON-UNIV](Korea/INC-2026-1124-SUNCHON-UNIV_KR.md) |  |
 | 11.24 | NHN KCP | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1124-NHN-KCP](Korea/INC-2026-1124-NHN-KCP_KR.md) |  |
@@ -539,6 +540,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 11.23 | HD현대로보틱스 (공식 홈페이지 회원) | 국내 | 미상 | 미공개 | [INC-2026-1123-HD-HYUNDAI-ROBOTICS](Korea/INC-2026-1123-HD-HYUNDAI-ROBOTICS_KR.md) |  |
 | 11.23 | 라리가 (팬 서비스 플랫폼, 스페인) | 해외 | 미상 | 미공개 | [INC-2026-1123-LALIGA-FAN-PLATFORM](global/INC-2026-1123-LALIGA-FAN-PLATFORM_KR.md) |  |
 | 11.22 | 한칸 (행사장비 렌탈 플랫폼) | 국내 | 낮음 | 웹·API 직접 공략 | [INC-2026-1122-HANKAN](Korea/INC-2026-1122-HANKAN_KR.md) |  |
+| 11.21 | Together AI (AI 추론 서비스, 미국) | 해외 | 낮음 | 계정·키 사용 | [INC-2026-1121-TOGETHER-AI](global/INC-2026-1121-TOGETHER-AI_KR.md) |  |
 | 11.21 | 윙크컴퍼니 (렌즈 앱 윙크·하파크리스틴 홈페이지) | 국내 | 낮음 | 웹·API 직접 공략 | [INC-2026-1121-WINK-COMPANY](Korea/INC-2026-1121-WINK-COMPANY_KR.md) |  |
 | 11.21 | 삼성증권 | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1121-SAMSUNG-SECURITIES](Korea/INC-2026-1121-SAMSUNG-SECURITIES_KR.md) |  |
 | 11.21 | KIS정보통신 | 국내 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-1121-KIS-INFO](Korea/INC-2026-1121-KIS-INFO_KR.md) |  |
@@ -552,6 +554,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 11.20 | Cleverbridge (결제 플랫폼, 독일) | 해외 | 미상 | 미공개 | [INC-2026-1120-CLEVERBRIDGE](global/INC-2026-1120-CLEVERBRIDGE_KR.md) |  |
 | 11.20 | Bell Canada (캐나다) | 해외 | 미상 | 미공개 | [INC-2026-1120-BELL-CANADA](global/INC-2026-1120-BELL-CANADA_KR.md) |  |
 | 11.20 | 디지털청 정부 솔루션 서비스 GSS (파일 공유 서비스, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1120-JP-DIGITAL-AGENCY-GSS-FILESHARE](global/INC-2026-1120-JP-DIGITAL-AGENCY-GSS-FILESHARE_KR.md) |  |
+| 11.19 | Prime Intellect (AI 추론 서비스, 미국) | 해외 | 미상 | 미공개 | [INC-2026-1119-PRIME-INTELLECT](global/INC-2026-1119-PRIME-INTELLECT_KR.md) |  |
 | 11.19 | 포항공과대학교 (연구장비지원포털·IT서비스포털·대학통합포털) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1119-POSTECH](Korea/INC-2026-1119-POSTECH_KR.md) |  |
 | 11.19 | 하나저축은행 (모바일 웹 고객확인 재이행 시스템) | 국내 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-1119-HANA-SAVINGS](Korea/INC-2026-1119-HANA-SAVINGS_KR.md) |  |
 | 11.19 | 케어링 (내부 데이터 조회 도구) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1119-CARING](Korea/INC-2026-1119-CARING_KR.md) |  |
@@ -618,9 +621,11 @@ English: [LIST_EN.md](LIST_EN.md)
 | 11.11 | ConnectWise ScreenConnect 경유 MSP (여러 나라) | 해외 | 중간 | 협력사·클라우드 경유 | [INC-2026-1111-SCREENCONNECT-MSP](global/INC-2026-1111-SCREENCONNECT-MSP_KR.md) |  |
 | 11.11 | Maersk (인수 기업 레거시 시스템) (덴마크) | 해외 | 미상 | 미공개 | [INC-2026-1111-MAERSK](global/INC-2026-1111-MAERSK_KR.md) |  |
 | 11.11 | 덴쓰 디지털 TONARIWA (마케팅 플랫폼, 일본) | 해외 | 낮음 | 계정·키 사용 | [INC-2026-1111-DENTSU-DIGITAL-TONARIWA](global/INC-2026-1111-DENTSU-DIGITAL-TONARIWA_KR.md) |  |
+| 11.10 | Phala (기밀 컴퓨팅 AI 클라우드, 싱가포르) | 해외 | 낮음 | 계정·키 사용 | [INC-2026-1110-PHALA](global/INC-2026-1110-PHALA_KR.md) |  |
 | 11.10 | 쏘카 | 국내 | 중간 | 계정·키 사용 | [INC-2026-1110-SOCAR](Korea/INC-2026-1110-SOCAR_KR.md) |  |
 | 11.10 | 한일네트웍스 (유베이스 그룹 IT 인프라 자회사) | 국내 | 미상 | 미공개 | [INC-2026-1110-HANIL-NETWORKS](Korea/INC-2026-1110-HANIL-NETWORKS_KR.md) |  |
 | 11.10 | 일본상공회의소 (인터넷 시험 관리 시스템, 일본) | 해외 | 낮음(추정) | 웹·API 직접 공략 (추정) | [INC-2026-1110-JCCI-NET-EXAM](global/INC-2026-1110-JCCI-NET-EXAM_KR.md) |  |
+| 11.09 | NEAR AI (AI 추론·에이전트 서비스, 미국) | 해외 | 높음(추정) | 웹·API 직접 공략 | [INC-2026-1109-NEAR-AI](global/INC-2026-1109-NEAR-AI_KR.md) |  |
 | 11.09 | 트래볼루션 (뱅크오브트립·서울패스 예약 관리 시스템) | 국내 | 미상 | 미공개 | [INC-2026-1109-TRAVOLUTION](Korea/INC-2026-1109-TRAVOLUTION_KR.md) |  |
 | 11.09 | 세가·세가 페이브 (일본) | 해외 게임사 | 중간 | 협력사·클라우드 경유 | [INC-2026-1109-SEGA-ARARA](global/INC-2026-1109-SEGA-ARARA_KR.md) |  |
 | 11.09 | 경기신용보증재단 (누리집 상담예약시스템) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1109-GGSINBO](Korea/INC-2026-1109-GGSINBO_KR.md) |  |
@@ -694,6 +699,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 10.27 | 부시로드 (뱅드림! 아워 노츠, 일본) | 해외 게임사 | 중간 | 협력사·클라우드 경유 | [INC-2026-1027-BUSHIROAD](global/INC-2026-1027-BUSHIROAD_KR.md) |  |
 | 10.27 | 빗썸 | 국내 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-1027-BITHUMB](Korea/INC-2026-1027-BITHUMB_KR.md) |  |
 | 10.27 | 소니 네트워크 커뮤니케이션즈 (So-net·plala, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1027-SONY-NETWORK-COMM](global/INC-2026-1027-SONY-NETWORK-COMM_KR.md) |  |
+| 10.26 | 앤트로픽 (영업·인사·IT 업무 시스템, 미국) | 해외 | 중간(추정) | 협력사·클라우드 경유 | [INC-2026-1026-ANTHROPIC-BUSINESS-SYSTEMS](global/INC-2026-1026-ANTHROPIC-BUSINESS-SYSTEMS_KR.md) |  |
 | 10.26 | 미래에셋생명 | 국내 | 미상 | 미공개 | [INC-2026-1026-MIRAE-LIFE](Korea/INC-2026-1026-MIRAE-LIFE_KR.md) |  |
 | 10.26 | 반다이남코 그룹 (일본) | 해외 게임사 | 중간 | 협력사·클라우드 경유 | [INC-2026-1026-BANDAI-NAMCO](global/INC-2026-1026-BANDAI-NAMCO_KR.md) |  |
 | 10.26 | UNM Health (미국) | 해외 | 미상 | 미공개 | [INC-2026-1026-UNM-HEALTH](global/INC-2026-1026-UNM-HEALTH_KR.md) |  |
@@ -733,6 +739,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 10.19 | Cairn AI 에이전트 웹 공격 (미국·캐나다·호주·일본) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1019-CAIRN-AI-AGENT](global/INC-2026-1019-CAIRN-AI-AGENT_KR.md) |  |
 | 10.19 | 일본무역진흥기구 JETRO (웹사이트·행사 예약 e-Venue, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1019-JETRO-WEBSITE](global/INC-2026-1019-JETRO-WEBSITE_KR.md) |  |
 | 10.18 | 하이브 | 국내 | 중간(추정) | 협력사·클라우드 경유 (추정) | [INC-2026-1018-HYBE](Korea/INC-2026-1018-HYBE_KR.md) |  |
+| 10.17 | OpenCode (AI 코딩 도구, 웹 콘솔, 미국) | 해외 | 미상 | 미공개 | [INC-2026-1017-OPENCODE](global/INC-2026-1017-OPENCODE_KR.md) |  |
 | 10.17 | 태광네트웍정보 (업무용 마이크로소프트 365 원드라이브) | 국내 | 중간 | 계정·키 사용 | [INC-2026-1017-TAEKWANG-NETINFO](Korea/INC-2026-1017-TAEKWANG-NETINFO_KR.md) |  |
 | 10.17 | 대신증권 | 국내 | 낮음 | 웹·API 직접 공략 | [INC-2026-1017-DAISHIN-SECURITIES](Korea/INC-2026-1017-DAISHIN-SECURITIES_KR.md) |  |
 | 10.17 | Plex2Shell (여러 나라) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-1017-PLEX2SHELL](global/INC-2026-1017-PLEX2SHELL_KR.md) |  |

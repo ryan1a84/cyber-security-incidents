@@ -267,3 +267,5 @@
 - 규모 기준에 못 미치거나 규모 미공개라 뺀 해외 건: 로저스(캐나다, 3개 주 고객, 인원 미공개), 스파크(뉴질랜드, 약 8만 5천 명), 부스터(뉴질랜드, 인원 미공개), 프랑스 법률사무소 랜섬웨어.
 - 기준 변경: AI 회사 건은 규모와 관계없이 표에 넣습니다. 규모 때문에 뺐던 미스트랄 AI, PromptLayer, TWSC, Mercor(두 번째), Lindy 5건을 넣었습니다.
 - AI 관련이지만 뺀 건: Open Interpreter 저장소(12.22 보도, 유출된 값과 개발사 확인이 없음).
+- AI 회사 소급(1~11월): GMI Cloud, Together AI, Prime Intellect, Phala, NEAR AI, 앤트로픽 업무 시스템, OpenCode 7건을 표에 넣었습니다.
+- 302.ai(홍콩, 10월 보도): 공개로 열린 저장소에서 파일 1,760만 개가 노출됐습니다. 외부인이 내려받은 증거와 회사 확인이 없어 표에 넣지 않았습니다. [보도] (Cybernews, https://cybernews.com/security/302-ai-data-leak-exposed-millions-files/)
