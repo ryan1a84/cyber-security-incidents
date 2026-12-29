@@ -23,6 +23,7 @@
 ## 1. Incident Overview
 
 - The 'Mini Shai-Hulud' attack, which TeamPCP started around May 11 by poisoning TanStack npm packages, spread via developer tokens to the Nx Console extension, GitHub and Grafana Labs [Reported]. Mistral AI, UiPath and OpenSearch packages were also infected [Reported].
+- Knock-on damage: Mistral AI said tampered SDK versions were on npm and PyPI for a few hours on 5.11–5.12 and that one developer device was involved. It reported no impact on its service infrastructure. [Official] ([Mistral AI, MAI-2026-002 (2026.05.14)](https://docs.mistral.ai/resources/security-advisories/MAI-2026-002.md))
 
 ## 2. Attack Techniques
 
@@ -44,6 +45,7 @@
 - Cybersecurity Dive, Grafana Labs links GitHub environment breach to TanStack npm supply chain attack (2026.05.21): https://www.cybersecuritydive.com/news/grafana-labs-github-environment-breach-tanstack-npm-supply-chain/820866/
 - ThreatLocker, How Mini Shai-Hulud worm moved through supply chain (2026.05): https://www.threatlocker.com/blog/how-mini-shai-hulud-worm-moved-through-supply-chain-impacting-github-nx-console-tanstack
 - CERT-EU, Cyber Brief 26-06 - May 2026 (2026.06): https://cert.europa.eu/publications/threat-intelligence/cb26-06/
+- Mistral AI, MAI-2026-002 TanStack supply chain attack advisory (2026.05.14): https://docs.mistral.ai/resources/security-advisories/MAI-2026-002.md
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

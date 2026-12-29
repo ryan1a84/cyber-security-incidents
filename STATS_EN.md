@@ -14,10 +14,10 @@
 | Domestic | 429 |
 | Domestic game | 18 |
 | Overseas game company | 30 |
-| Overseas | 639 |
+| Overseas | 644 |
 | **Korea (domestic + domestic game)** | **447** |
-| **Overseas (overseas + overseas game company)** | **669** |
-| Total | 1116 |
+| **Overseas (overseas + overseas game company)** | **674** |
+| Total | 1121 |
 
 Korea covers every disclosed incident; overseas is a broad collection of company-confirmed or widely reported incidents. The overseas count is what we found, not the number of overseas incidents.
 
@@ -77,30 +77,30 @@ Low attack cost with large impact: **30**. Low = unauthenticated lookup, brute f
 
 ## 6. Korea vs Overseas
 
-| Measure | Korea (447) | Overseas (669) |
+| Measure | Korea (447) | Overseas (674) |
 |---|---:|---:|
-| Path: Direct web/API attack | 163 (36%) | 154 (23%) |
+| Path: Direct web/API attack | 163 (36%) | 157 (23%) |
 | Path: Use of accounts/keys | 57 (13%) | 98 (15%) |
-| Path: Via vendor/cloud | 43 (10%) | 111 (17%) |
-| Path: Undisclosed | 184 (41%) | 306 (46%) |
-| Incidents with known failed control | 244 | 367 |
-| Control: Authentication/authorization (share of known) | 106 (43%) | 46 (13%) |
-| Control: Accounts/keys/sessions (share of known) | 56 (23%) | 95 (26%) |
+| Path: Via vendor/cloud | 43 (10%) | 111 (16%) |
+| Path: Undisclosed | 184 (41%) | 308 (46%) |
+| Incidents with known failed control | 244 | 368 |
+| Control: Authentication/authorization (share of known) | 106 (43%) | 46 (12%) |
+| Control: Accounts/keys/sessions (share of known) | 56 (23%) | 96 (26%) |
 | Control: Vendor/cloud access (share of known) | 37 (15%) | 93 (25%) |
 | Control: Patching (share of known) | 29 (12%) | 77 (21%) |
 | Control: Assets/data (share of known) | 12 (5%) | 23 (6%) |
 | Control: Distribution integrity (share of known) | 2 (1%) | 26 (7%) |
 | Control: Availability (share of known) | 2 (1%) | 7 (2%) |
 | Attack cost Low | 142 (32%) | 136 (20%) |
-| Attack cost Medium | 80 (18%) | 184 (28%) |
+| Attack cost Medium | 80 (18%) | 185 (27%) |
 | Attack cost High | 5 (1%) | 23 (3%) |
-| Attack cost Unknown | 220 (49%) | 326 (49%) |
+| Attack cost Unknown | 220 (49%) | 330 (49%) |
 | Low cost with large impact | 30 | 75 |
 | Large impact | 95 (21%) | 363 (54%) |
 | Ransomware | 25 (6%) | 75 (11%) |
-| Chain mark (one breach, many victims) | - | 139 (21%) |
+| Chain mark (one breach, many victims) | - | 141 (21%) |
 | Median days from occurrence to disclosure | 3 days | 4 days |
-| └ Incidents with an exact occurrence date | 294 | 298 |
+| └ Incidents with an exact occurrence date | 294 | 300 |
 | Disclosed within 30 days | 90% | 86% |
 | Disclosed after 180 days | 1% | 4% |
 

@@ -24,6 +24,7 @@
 
 - Mercor, an AI talent and data company valued at USD 10 billion, confirmed on March 31 a security incident linked to the LiteLLM supply chain attack [Official].
 - The company described itself as "one of thousands of companies" affected by the LiteLLM compromise [Official].
+- The second breach in late November is recorded separately (INC-2026-1215-MERCOR-2).
 
 ## 2. Attack Techniques
 

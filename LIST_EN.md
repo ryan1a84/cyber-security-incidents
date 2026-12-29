@@ -3,7 +3,7 @@
 # 2026 Security Incident List (all domestic and overseas)
 
 - By disclosure date, newest first. The record date and classification criteria are in the [README](README_EN.md).
-- Counts: <!--n:kinds_total-->429 domestic, 18 domestic game companies, 30 overseas game companies and 639 overseas incidents, 1116 in all<!--/n-->. Use the `Category` column to filter.
+- Counts: <!--n:kinds_total-->429 domestic, 18 domestic game companies, 30 overseas game companies and 644 overseas incidents, 1121 in all<!--/n-->. Use the `Category` column to filter.
 - Region and failed control for overseas incidents are in each record and in `index.json` (`region`, `control`).
 - License: CC BY 4.0. Please [credit the source](README_EN.md#license-and-attribution) whenever you use it.
 
@@ -65,6 +65,7 @@
 | 12.25 | Springer Nature (academic publisher; Nature, SpringerLink, Germany) | Overseas | Unknown | Undisclosed | [INC-2026-1225-SPRINGER-NATURE](global/INC-2026-1225-SPRINGER-NATURE_EN.md) |  |
 | 12.25 | ITreview (IT product review site, ITcrowd, Japan) | Overseas | Low (inferred) | Direct web/API attack | [INC-2026-1225-ITREVIEW](global/INC-2026-1225-ITREVIEW_EN.md) |  |
 | 12.25 | Edion (electronics retail, renovation estimate system, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1225-EDION-REFORM](global/INC-2026-1225-EDION-REFORM_EN.md) |  |
+| 12.24 | Mistral AI (AI coding and work tool Vibe, France) | Overseas | Unknown | Undisclosed | [INC-2026-1224-MISTRAL-VIBE](global/INC-2026-1224-MISTRAL-VIBE_EN.md) |  |
 | 12.24 | dk techin (디케이테크인) (Smart Civil Service demo and Smart Village Broadcast) | Domestic | Unknown | Undisclosed | [INC-2026-1224-DKTECHIN-SMARTADMIN](Korea/INC-2026-1224-DKTECHIN-SMARTADMIN_EN.md) |  |
 | 12.24 | Fleetune (플릿튠) (delivery routing and transport management) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1224-FLEETUNE](Korea/INC-2026-1224-FLEETUNE_EN.md) |  |
 | 12.24 | Yonsei University (연세대학교) (main website and academic system, second breach) | Domestic | Unknown | Undisclosed | [INC-2026-1224-YONSEI-UNIV-2](Korea/INC-2026-1224-YONSEI-UNIV-2_EN.md) |  |
@@ -194,6 +195,7 @@
 | 12.20 | Orlando Health (28-hospital system, USA) | Overseas | Unknown | Undisclosed | [INC-2026-1220-ORLANDO-HEALTH](global/INC-2026-1220-ORLANDO-HEALTH_EN.md) |  |
 | 12.20 | Caixa Geral de Depósitos (state-owned bank, Portugal) | Overseas | Unknown | Undisclosed | [INC-2026-1220-CAIXA-GERAL-DEPOSITOS](global/INC-2026-1220-CAIXA-GERAL-DEPOSITOS_EN.md) |  |
 | 12.20 | State of Wyoming government web servers (USA) | Overseas | Low(inferred) | Direct web/API attack | [INC-2026-1220-WYOMING-STATE-SERVERS](global/INC-2026-1220-WYOMING-STATE-SERVERS_EN.md) |  |
+| 12.19 | PromptLayer (AI prompt management platform, US) | Overseas | Medium (inferred) | Direct web/API attack | [INC-2026-1219-PROMPTLAYER](global/INC-2026-1219-PROMPTLAYER_EN.md) |  |
 | 12.19 | Rebellions (리벨리온) (AI chips) | Domestic | Medium | Use of accounts/keys | [INC-2026-1219-REBELLIONS](Korea/INC-2026-1219-REBELLIONS_EN.md) |  |
 | 12.19 | ZIPAIR (airline, chat support system, Japan) | Overseas | Medium | Via vendor/cloud | [INC-2026-1219-ZIPAIR-CHAT](global/INC-2026-1219-ZIPAIR-CHAT_EN.md) |  |
 | 12.19 | Babaground (바바그라운드) (travel platform Noneunbeop, 노는법) | Domestic | Medium | Use of accounts/keys | [INC-2026-1219-NONEUNBEOP](Korea/INC-2026-1219-NONEUNBEOP_EN.md) |  |
@@ -241,6 +243,7 @@
 | 12.18 | Gala Games (blockchain gaming platform, USA) | Overseas Game Company | Medium(inferred) | Use of accounts/keys (inferred) | [INC-2026-1218-GALA-GAMES-BRIDGE](global/INC-2026-1218-GALA-GAMES-BRIDGE_EN.md) |  |
 | 12.18 | White County Sheriff's Office (Illinois, USA) | Overseas | Unknown | Undisclosed | [INC-2026-1218-WHITE-COUNTY-SHERIFF-IL](global/INC-2026-1218-WHITE-COUNTY-SHERIFF-IL_EN.md) |  |
 | 12.18 | Town of Plainville and Plainville Community Schools (Connecticut, USA) | Overseas | Unknown | Undisclosed | [INC-2026-1218-PLAINVILLE-CT](global/INC-2026-1218-PLAINVILLE-CT_EN.md) |  |
+| 12.17 | Taiwan AI Cloud TWSC (member center, Taiwan) | Overseas | Unknown | Direct web/API attack (inferred) | [INC-2026-1217-TWSC-MEMBER-CENTER](global/INC-2026-1217-TWSC-MEMBER-CENTER_EN.md) |  |
 | 12.17 | Seibu Prince Hotels Worldwide (outsourced booking system, Japan) | Overseas | Medium | Via vendor/cloud | [INC-2026-1217-SEIBU-PRINCE-BOOKING](global/INC-2026-1217-SEIBU-PRINCE-BOOKING_EN.md) |  |
 | 12.17 | Korea Credit Card Electronic Settlement (한국신용카드결제, KOCES) (merchant settlement SmartRPA) | Domestic | Medium | Use of accounts/keys | [INC-2026-1217-KOCES-SMARTRPA](Korea/INC-2026-1217-KOCES-SMARTRPA_EN.md) |  |
 | 12.17 | KONAMI (official store Konami Style, Japan) | Overseas Game Company | Unknown | Undisclosed | [INC-2026-1217-KONAMI-STYLE](global/INC-2026-1217-KONAMI-STYLE_EN.md) |  |
@@ -286,6 +289,7 @@
 | 12.16 | Felica Pocket Marketing (municipal apps and local currency, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1216-FELICA-POCKET-MARKETING](global/INC-2026-1216-FELICA-POCKET-MARKETING_EN.md) |  |
 | 12.16 | Directorate State Protection and Intelligence (DSN, Austria) | Overseas | Low(inferred) | Direct web/API attack | [INC-2026-1216-AUSTRIA-DSN](global/INC-2026-1216-AUSTRIA-DSN_EN.md) |  |
 | 12.16 | City of Moraine (Ohio, USA) | Overseas | Unknown | Undisclosed | [INC-2026-1216-MORAINE-OH](global/INC-2026-1216-MORAINE-OH_EN.md) |  |
+| 12.15 | Mercor (AI data labeling, second breach, US) | Overseas | Unknown | Undisclosed | [INC-2026-1215-MERCOR-2](global/INC-2026-1215-MERCOR-2_EN.md) |  |
 | 12.15 | ConnectWave (커넥트웨이브) (store builders MakeShop and Mysoho) | Domestic | Unknown | Undisclosed | [INC-2026-1215-CONNECTWAVE-MAKESHOP](Korea/INC-2026-1215-CONNECTWAVE-MAKESHOP_EN.md) |  |
 | 12.15 | Snow Peak Korea (스노우피크코리아; Japanese headquarters membership system GMP) | Domestic | Unknown | Via vendor/cloud | [INC-2026-1215-SNOWPEAK-KOREA](Korea/INC-2026-1215-SNOWPEAK-KOREA_EN.md) |  |
 | 12.15 | Artbox (아트박스; online mall Poom) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1215-ARTBOX-POOM](Korea/INC-2026-1215-ARTBOX-POOM_EN.md) |  |
@@ -421,6 +425,7 @@
 | 12.05 | Freetelecom (프리텔레콤; MVNO Freet) | Domestic | Unknown | Undisclosed | [INC-2026-1205-FREETELECOM](Korea/INC-2026-1205-FREETELECOM_EN.md) |  |
 | 12.05 | Danal Entertainment (다날엔터테인먼트; music distribution platform Aurora) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1205-DANAL-AURORA](Korea/INC-2026-1205-DANAL-AURORA_EN.md) |  |
 | 12.05 | 11st (11번가) | Domestic | Unknown | Undisclosed | [INC-2026-1205-11ST](Korea/INC-2026-1205-11ST_EN.md) |  |
+| 12.04 | Lindy (AI assistant service, US) | Overseas | Unknown | Direct web/API attack (inferred) | [INC-2026-1204-LINDY-AI](global/INC-2026-1204-LINDY-AI_EN.md) |  |
 | 12.04 | Dain (다인; counseling platform Trost) | Domestic | Unknown | Undisclosed | [INC-2026-1204-TROST](Korea/INC-2026-1204-TROST_EN.md) |  |
 | 12.04 | Toomics (webtoon service) | Domestic | Unknown | Undisclosed | [INC-2026-1204-TOOMICS-OUTAGE](Korea/INC-2026-1204-TOOMICS-OUTAGE_EN.md) |  |
 | 12.04 | Stairs Crusher Club (계단뿌셔클럽; accessibility information app for people with limited mobility) | Domestic | Unknown | Undisclosed | [INC-2026-1204-STAIRCRUSHER-CLUB](Korea/INC-2026-1204-STAIRCRUSHER-CLUB_EN.md) |  |
