@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Accounts/keys/sessions |
 | ATT&CK Initial Access | T1078 Valid Accounts (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-28 |
+| Record Date | 2026-12-29 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - Donors' names, addresses, phones, emails and birth dates are in scope. No My Numbers or card numbers. [Official]
 - Togitsu reported 48,838 and Minamata 22,177. Twenty municipalities are listed; counting methods differ, so the figures cannot be added. [Reported]
 - An outside investigation found no dark web leak or misuse. [Official]
+- Ehime Prefecture (12.28): 11,311 donors’ names and 12,653 donation records were exposed, with 117 addresses. [Official]
 
 ## 2. Attack Techniques
 
@@ -45,6 +46,7 @@
 - Otofuke Town, unauthorized access at the hometown tax contractor (2026.12): https://www.town.otofuke.hokkaido.jp/kurashi/zei/furusatonozei/unauthorized_access.html
 - Kumamoto Prefecture, unauthorized access at the hometown tax contractor (2026.12.2): https://www.pref.kumamoto.jp/soshiki/16/285751.html
 - issoh, leak counts by municipality (2026.12.27): https://www.issoh.co.jp/tech/details/20746/
+- Ehime Prefecture, unauthorized access to contractor’s Chatwork account (2026.12.28): https://www.pref.ehime.jp/page/166086.html
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

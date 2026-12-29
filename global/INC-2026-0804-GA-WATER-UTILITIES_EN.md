@@ -18,13 +18,14 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Overseas (Official/Reported)] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-29 |
 
 ## 1. Incident Overview
 
 - Columbus Water Works (serving 260,000+ people) said it was breached in the week before August 4, and that water supply was not affected [Official].
 - Clayton County Water Authority (serving 250,000+ people) said a service disruption in the week before August 3 caused water outages in some areas and that it was investigating the possibility of a cyberattack [Official].
 - Both said tap water was safe [Official].
+- On the same day (7.27) Coweta County Water and Sewerage Authority’s controls were also breached. Attackers came in over cellular links and changed passwords, and staff ran the system by hand. Service to over 31,000 customers and customer data were not affected. [Reported]
 
 ## 2. Attack Techniques
 
@@ -42,6 +43,7 @@
 ## References
 
 - The Atlanta Journal-Constitution, Georgia water systems were hacked. Were minicomputers the way in? (2026.8.5): https://www.ajc.com/business/2026/08/georgia-water-systems-were-hacked-were-mini-computers-the-way-in/
+- DysruptionHub, Hackers accessed Coweta County water controls (2026.8.7): https://dysruptionhub.com/coweta-county-water-cyberattack-georgia/
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

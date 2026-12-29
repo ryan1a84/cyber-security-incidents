@@ -18,13 +18,14 @@
 | Failed Control (practitioner view) | Vendor/cloud access |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-18 |
+| Record Date | 2026-12-29 |
 
 ## 1. Incident Overview
 
 - 12.6: A security incident at the external cloud management service the company used leaked a cloud access key. The provider's name was not disclosed. [Reported]
 - 12.13–12.14: Abnormal access to the admin site continued for about 11 hours, from 11:17 p.m. to 10:11 a.m. the next day. Detected at 4 p.m. on 12.14; reported to the PIPC and KISA on 12.15. [Reported]
 - 12.16: A leak notice was posted. Affected items: user IDs, names, mobile numbers, emails, dates of birth, employee numbers, companies, departments, job grades, course and test results, and some password hash values. The number of affected members was not disclosed. [Reported]
+- 12.28: Data of GS Class, which GS25 uses to train store owners, was also reported leaked. The number of owners is being checked; GS25 says GetSmart has over 100 clients. [Reported]
 
 ## 2. Attack Techniques
 
@@ -42,6 +43,7 @@
 
 - Dailysecu, Corporate training platform GetSmart hacked… member data stolen via leaked external cloud access key (2026.12.17): https://www.dailysecu.com/news/articleView.html?idxno=210290
 - Boannews, Another supply chain incident... personal data leak at corporate training platform GetSmart (2026.12.17): https://www.boannews.com/news/articleView.html?idxno=148072
+- Newspim, Operator of training platform used by GS25 hacked (2026.12.28): https://www.newspim.com/news/view/20261228001097
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

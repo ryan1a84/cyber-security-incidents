@@ -18,13 +18,14 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Undisclosed (path undisclosed) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-25 |
+| Record Date | 2026-12-29 |
 
 ## 1. Incident Overview
 
 - 12.17 about 11:00: Malware was found while checking a server overload. [Official]
-- 12.24: The notice became visible. It is dated 12.28. [Reported]
+- 12.24: The notice became visible. At the time it was dated 12.28. [Reported]
 - No actual leak is confirmed. It is separate from the employee data leak (INC-2026-1223-WOONGJIN-HOLDINGS). [Official]
+- 12.28: The notice’s posting date was changed from 12.28 to 12.24. The text was unchanged and no correction was noted. [Reported]
 
 ## 2. Attack Techniques
 
@@ -41,6 +42,7 @@
 
 - Woongjin notice no. 631 on SAP B1 Help malware (dated 2026.12.28): https://www.woongjin.com/customer/media/notice/ko/631
 - NBN TV, Woongjin says names, phones and emails may have leaked (2026.12.24): https://www.nbntv.co.kr/news/articleView.html?idxno=4029728
+- NBN TV, Woongjin changes notice date (2026.12.28): https://www.nbntv.co.kr/news/articleView.html?idxno=4029825
 
 ---
 Source: 2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec), Chapter 2

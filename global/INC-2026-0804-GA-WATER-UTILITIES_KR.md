@@ -18,13 +18,14 @@
 | 무너진 통제 (실무 관점) | 미공개 |
 | ATT&CK 초기 침투 | 미상 (경로 미공개) |
 | 근거 | [국외(공식·보도)] |
-| 기록 기준일 | 2026-12-16 |
+| 기록 기준일 | 2026-12-29 |
 
 ## 1. 사건 개요
 
 - Columbus Water Works(26만여 명 급수)는 8월 4일 전주에 침해를 당했다고 밝혔고, 급수에는 영향이 없었다고 했습니다 [공식].
 - Clayton County Water Authority(25만여 명 급수)는 8월 3일 전주 서비스 장애로 일부 지역 단수가 있었고 사이버 공격 가능성을 조사 중이라고 했습니다 [공식].
 - 두 곳 모두 수돗물은 안전하다고 했습니다 [공식].
+- 같은 날(7.27) 코웨타 카운티 수도국도 제어 시스템에 침입당했습니다. 공격자가 휴대통신망 경로로 들어와 비밀번호를 바꿨고 직원들이 수동으로 운전했습니다. 급수 3만 1천여 곳의 공급과 고객 정보에는 영향이 없었습니다. [보도]
 
 ## 2. 공격 기법
 
@@ -42,6 +43,7 @@
 ## 참고 자료
 
 - The Atlanta Journal-Constitution, Georgia water systems were hacked. Were minicomputers the way in? (2026.8.5): https://www.ajc.com/business/2026/08/georgia-water-systems-were-hacked-were-mini-computers-the-way-in/
+- DysruptionHub, 코웨타 카운티 수도 제어 시스템 침입 (2026.8.7): https://dysruptionhub.com/coweta-county-water-cyberattack-georgia/
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 5장·부록 C
