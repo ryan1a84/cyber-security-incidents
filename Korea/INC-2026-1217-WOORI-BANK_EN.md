@@ -7,7 +7,7 @@
 | Incident ID | INC-2026-1217-WOORI-BANK |
 | Target | Woori Bank (우리은행) (partner service application system) |
 | Category | Domestic |
-| Occurred | Undisclosed |
+| Occurred | 12.15 |
 | Disclosed | 12.17 |
 | Type | Business system hacking |
 | Damage | 14,175 records (13,437 employees, 738 applicants) of names, IDs and contacts |
@@ -18,13 +18,15 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-18 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
 - 12.17: The bank said its internal partner service application system was hacked and 14,175 personal data records leaked: 738 records of applicants and 13,437 records of bank employees. [Reported]
 - 12.17: Leaked items were name, user ID, phone number and email address. It explained that resident registration numbers and financial information did not leak. [Reported]
 - 12.17: It sent notification emails to victims and said it would compensate any damage. The dates of occurrence and detection were not disclosed. [Reported]
+- Incident timeline document (reported 12.30): Attack attempts were detected around 13:00 on 12.14. Data left within 17 minutes from 00:53 on 12.15. [Reported]
+- The Financial Security Institute asked for a check at 02:56 on 12.15, but the service was stopped at 18:28 on 12.16, about 40 hours later. [Reported]
 
 ## 2. Attack Techniques
 
@@ -39,6 +41,7 @@
 ## References
 
 - Boannews, Woori Bank leaks 14,000 personal data records... partner service application system hacked (2026.12.17): https://www.boannews.com/news/articleView.html?idxno=148067
+- Seoul Shinmun, Woori Bank hacked despite 12-hour warning (2026.12.30): https://www.seoul.co.kr/news/economy/finance/2026/12/30/20261230031004
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

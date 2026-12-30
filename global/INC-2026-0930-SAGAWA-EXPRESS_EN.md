@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-28 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
@@ -29,6 +29,7 @@
 - Knock-on damage (local government): 7,891 baby goods deliveries in Tokyo, up to about 11,200 voucher shipments in Kyoto and up to 517 pregnant women in Kamakura. [Official/Reported]
 - On 12.25 possible leaks were also announced for 281 Saitama Prefecture survey staff and up to 510 Hiroshima City senior gift recipients. [Reported]
 - Bizen (145 records), Asakuchi, Tamano, Taku, Bifuka and Sakai, which shipped hometown-tax gifts, also announced possible leaks. [Reported]
+- On 12.28 possible leaks were also announced for 21 Fukuyama City tax gift parcels and about 220 contacts in Tokyo's PCR test quality program. [Reported]
 
 ## 2. Attack Techniques
 
@@ -48,6 +49,8 @@
 - Business+IT, Zoffやシャープ、東京都に波及 (2026.12.26): https://www.sbbit.jp/article/cont1/189725
 - Nextlabs, list of organizations that disclosed leaks in 2026 (2026.12): https://nextlabs.jp/insights/security-log/
 - Kankeijinko, data leak news list (2026.12.27, citing Saitama and Hiroshima): https://kankeijinko.jp/mynaportal-data-leak/data-breach-news/
+- Leak tracker, Fukuyama City tax gifts (2026.12.28): https://jouhourouei.clipmaster.jp/cases/a1f6b2f83fdbc10a
+- Leak tracker, Tokyo PCR test quality program (2026.12.28): https://jouhourouei.clipmaster.jp/cases/9c858898aaf02de5
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

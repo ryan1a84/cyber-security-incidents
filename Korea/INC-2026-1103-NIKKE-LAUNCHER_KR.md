@@ -18,7 +18,7 @@
 | 무너진 통제 (실무 관점) | 배포 무결성 |
 | ATT&CK 초기 침투 | T1199 Trusted Relationship (추정 매핑) |
 | 근거 | [보도. 회사 인정] |
-| 기록 기준일 | 2026-12-15 |
+| 기록 기준일 | 2026-12-30 |
 
 ## 1. 사건 개요 (보고서 3.6 니케 PC 런처 (게임 배포 경로 공급망))
 
@@ -51,6 +51,7 @@
 ### 연쇄 피해·후속 공지
 
 - 11.5: 레벨 인피니트가 공식 사과하며 9.27 일부 게임 서비스 도메인이 탈취돼 런처가 내려받는 CDN 스크립트 4개가 변조됐고 10.30부터 이용자 PC에 악성코드가 유입됐다고 밝혔습니다. 11.4 정오까지 보안 패치를 마쳤고 11.5 PC 클라이언트에 자동 검사·제거 기능을 넣었습니다. [보도]
+- 12.27: 레벨 인피니트는 런처가 쓰는 도메인 하나가 자사 관리 밖에 있다고 인정하고 사과했습니다. 연구자가 12.26 경고했습니다. 변조나 악성코드 배포는 확인되지 않았다고 했습니다. [보도]
 
 ## 2. 공격 기법
 
@@ -74,6 +75,7 @@
 - MTN, 니케 해킹 의혹 (2026.11.4): https://news.mtn.co.kr/article/2026110410574629035
 - BleepingComputer, NIKKE launcher hacked (2026.11.4): https://www.bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware/
 - 게임메카, Nikke PC launcher hacking official apology, please conduct inspections and security measures (2026.11.5): https://www.gamemeca.com/en/view.php?gid=1782993
+- 사건사고 정리, 니케 PC 런처 접속처가 관리 밖 (2026.12.27): https://www.jikenjiko-hukabori.com/article/post-543755.html
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 2장·3.8·4.5

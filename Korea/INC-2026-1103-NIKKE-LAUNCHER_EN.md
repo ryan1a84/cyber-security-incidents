@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Distribution integrity |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Reported. Company acknowledged] |
-| Record Date | 2026-12-15 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview (Report 3.6 NIKKE PC launcher (game distribution path supply chain))
 
@@ -51,6 +51,7 @@
 ### Downstream/chain impact and follow-up notices
 
 - 11.5: Level Infinite formally apologized, saying some game service domains were hijacked on 9.27, four CDN scripts downloaded by the launcher were tampered with, and malware reached user PCs from 10.30. It completed a security patch by noon on 11.4 and added automatic scan-and-removal to the PC client on 11.5. [Reported]
+- 12.27: Level Infinite admitted that one domain used by the launcher was outside its control and apologized. A researcher had warned on 12.26. The company said it found no tampering or malware. [Reported]
 
 ## 2. Attack Techniques
 
@@ -74,6 +75,7 @@
 - MTN, NIKKE hacking suspicions (2026.11.4): https://news.mtn.co.kr/article/2026110410574629035
 - BleepingComputer, NIKKE launcher hacked (2026.11.4): https://www.bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware/
 - Gamemeca (게임메카), Nikke PC launcher hacking official apology, please conduct inspections and security measures (2026.11.5): https://www.gamemeca.com/en/view.php?gid=1782993
+- Jikenjiko, NIKKE launcher domain outside company control (2026.12.27): https://www.jikenjiko-hukabori.com/article/post-543755.html
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2, 3.8, 4.5

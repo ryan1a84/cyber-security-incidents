@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Vendor/cloud access |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-29 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
@@ -28,6 +28,7 @@
 - Fukushima City (12.28): Up to 128,758 water users’ names and addresses, 129,055 records in all, duplicates included. [Reported]
 - Oita Prefecture (12.28): Leak history with addresses, names and phone numbers possibly leaked; the count is under review. [Official]
 - Shimonoseki (about 2,205 device numbers) and Fukuoka (8,515 repair locations) are also covered, without names. Over 120 water utilities have used the service. [Reported]
+- Shizuoka City (12.28): 7,717 leak locations, 1,094 nearby residents' surnames and data on 12,590 business sites in a sewer study may have leaked. [Reported]
 
 ## 2. Attack Techniques
 
@@ -46,6 +47,7 @@
 - mediadogs, Up to 128,758 Fukushima water users possibly leaked (2026.12.28): https://mediadogs.jp/2026/12/28/fukushima-water-data-leak-tenchijin/
 - Oita Prefecture, Possible leak from unauthorized access (2026.12.28): https://www.pref.oita.jp/soshiki/13350/20261228.html
 - coki, Tenchijin unauthorized access summary (2026.12.28): https://coki.jp/article/column/105126/
+- Leak tracker, Shizuoka City and Tenchijin cloud storage (2026.12.28): https://jouhourouei.clipmaster.jp/cases/9cd8287d2d651b1d
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C
