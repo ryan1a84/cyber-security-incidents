@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Vendor/cloud access |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Official (investigation)] |
-| Record Date | 2026-12-15 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
@@ -38,7 +38,7 @@
 - Some companies allowed external access without security appliances and stored remote management account credentials on PCs. [Official] ([Financial News (파이낸셜뉴스), Hackers hit hospitals and demand 10% of annual revenue (2026.12.8)](https://www.fnnews.com/news/202612081053554432))
 - The attackers installed a remote control program on the company's systems and spread ransomware to customer hospitals through the company's access path. [Official] ([ZDNet Korea, Korean National Police Agency recovers 6.27 million files at 5 hospitals (2026.12.9)](https://zdnet.co.kr/view?no=20261209124544))
 - After stealing admin accounts and moving laterally to internal servers, they mainly encrypted EMR, PACS and OCS. [Official] ([Financial News, Hackers hit hospitals and demand 10% of annual revenue (2026.12.8)](https://www.fnnews.com/news/202612081053554432))
-- Active since early 2025; police released indicators of compromise (7 IPs, 4 emails, 17 hashes). [Official] ([ZDNet Korea, Korean National Police Agency recovers 6.27 million files at 5 hospitals (2026.12.9)](https://zdnet.co.kr/view?no=20261209124544))
+- Active since early 2025; police distributed an advisory with indicators of compromise (7 IPs, 4 emails, 17 hashes) to related agencies, medical institutions and about 6,100 KISA C-TAS members. [Official] ([ZDNet Korea, Korean National Police Agency recovers 6.27 million files at 5 hospitals (2026.12.9)](https://zdnet.co.kr/view?no=20261209124544))
 - In overseas cases, NightSpire used AnyDesk, Chrome Remote Desktop and MEGASync exfiltration after RDP access. [Reported] ([Huntress, Leveling Up with NightSpire Ransomware (2026.4.7)](https://www.huntress.com/blog/nightspire-ransomware))
 
 ## 4. Prevention Checkpoints

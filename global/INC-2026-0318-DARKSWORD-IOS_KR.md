@@ -1,6 +1,6 @@
 # [사고 기록] DarkSword iOS 익스플로잇 체인 (사우디·튀르키예·말레이시아·우크라이나)
 
-> 한 줄 요약: 국가 배후·상용 감시업체가 iPhone 무클릭 체인으로 4개국 사용자 정보를 탈취.
+> 한 줄 요약: 국가 배후·상용 감시업체가 웹페이지 방문으로 감염되는 iPhone 익스플로잇 체인으로 4개국 사용자 정보를 탈취.
 
 | 항목 | 내용 |
 |---|---|
@@ -18,7 +18,7 @@
 | 무너진 통제 (실무 관점) | 패치 |
 | ATT&CK 초기 침투 | T1189 Drive-by Compromise (추정) |
 | 근거 | [국외(공식)] |
-| 기록 기준일 | 2026-12-16 |
+| 기록 기준일 | 2026-12-30 |
 
 ## 1. 사건 개요
 
@@ -28,6 +28,7 @@
 ## 2. 공격 기법
 
 - 체인은 취약점 6개로 이뤄졌고, 이 중 CVE-2026-20700(dyld PAC 우회)·CVE-2025-43529(JavaScriptCore)·CVE-2025-14174(ANGLE)가 제로데이로 쓰였습니다. [공식] ([Google Threat Intelligence Group, DarkSword iOS 익스플로잇 체인 분석 (2026.3)](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain))
+- 나머지 셋은 이미 패치된 결함인 CVE-2025-31277(JavaScriptCore)·CVE-2025-43510·CVE-2025-43520(iOS 커널)입니다. [공식] ([Google Threat Intelligence Group, DarkSword iOS 익스플로잇 체인 분석 (2026.3)](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain))
 - Snapchat 위장 사이트, 튀르키예·말레이시아 미끼 페이지, 침해된 우크라이나 웹사이트에 심은 스크립트(워터링홀)로 기기를 감염시켰습니다. [공식] ([Google Threat Intelligence Group, DarkSword iOS 익스플로잇 체인 분석 (2026.3)](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain))
 - GHOSTBLADE 등 악성코드는 iMessage·텔레그램·WhatsApp 기록, 키체인, 위치, 사진, 건강 데이터, 암호화폐 지갑 정보를 빼냈습니다. [공식] ([Google Threat Intelligence Group, DarkSword iOS 익스플로잇 체인 분석 (2026.3)](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain))
 - 애플은 iOS 26.3까지 6개 취약점을 모두 고쳤고 GTIG는 유포 도메인을 세이프 브라우징에 등록했습니다. [공식] ([Google Threat Intelligence Group, DarkSword iOS 익스플로잇 체인 분석 (2026.3)](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain))

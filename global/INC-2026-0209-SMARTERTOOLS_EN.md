@@ -8,7 +8,7 @@
 | Target | SmarterTools (USA) |
 | Category | Overseas |
 | Occurred | 1.29 |
-| Disclosed | 2.9 |
+| Disclosed | 2.3 |
 | Type | Ransomware |
 | Damage | 12 internal Windows servers and a secondary data center breached |
 | Cause | Authentication bypass vulnerability in a neglected SmarterMail VM |
@@ -18,11 +18,11 @@
 | Failed Control (practitioner view) | Patching |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred) |
 | Evidence | [Overseas (Official/Reported)] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
-- SmarterTools, developer of the mail server product SmarterMail, confirmed that its internal network was breached through a vulnerability in its own product [Official]. A SmarterMail VM that an employee had set up separately and never updated was the entry point, and the Warlock ransomware group spread via AD to neighboring servers [Reported].
+- SmarterTools, developer of the mail server product SmarterMail, disclosed in a community post on February 3 that its internal network had been breached [Official]. A SmarterMail VM that an employee had set up separately and never updated was the entry point, and the Warlock ransomware group spread via AD to neighboring servers [Reported].
 
 ## 2. Attack Techniques
 
@@ -41,6 +41,7 @@
 
 - BleepingComputer, Hackers breach SmarterTools network using flaw in its own software (2026.2): https://www.bleepingcomputer.com/news/security/hackers-breach-smartertools-network-using-flaw-in-its-own-software/
 - CM-Alliance, February 2026: Recent Cyber Attacks, Data Breaches, Ransomware Attacks (2026.3): https://www.cm-alliance.com/cybersecurity-blog/february-2026-recent-cyber-attacks-data-breaches-ransomware-attacks
+- SmarterTools, Summary of SmarterTools Breach and SmarterMail CVEs (2026.2.3): https://portal.smartertools.com/community/a97747/summary-of-smartertools-breach-and-smartermail-cves.aspx
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

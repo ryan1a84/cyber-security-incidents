@@ -8,6 +8,7 @@ These records split the incidents covered in the Chapter 2 table, Chapter 5 and 
 
 - Counts: <!--n:kinds-->441 domestic, 19 domestic game companies, 30 overseas game companies and 680 overseas incidents<!--/n-->. The full list is in [LIST_EN.md](LIST_EN.md). `index.json` contains them all, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
 - Overseas incidents are collected mainly for large cases, while game company, government and AI company cases are included at any size; the overseas list is not exhaustive.
+- For security staff, [detection/](detection/README_EN.md) links the incident records to an IOC CSV, the CVEs used with fixed versions, and detection points by intrusion path.
 - Incidents left out of the table (attacker claims, not hacking, original source unconfirmed) and the reasons are in [analysis/](analysis/).
 - Counts and shares are in [STATS_EN.md](STATS_EN.md), regenerated daily from `index.json` by `scripts/make_stats.py`. The same script fills in the counts and record date in this README and LIST.
 - License: records and data are CC BY 4.0, scripts are MIT. Please [credit the source](#license-and-attribution) whenever you use them.
@@ -72,6 +73,7 @@ For example an online shop, a school or clinic website, or a members' database r
 | [global/](global/README_EN.md) | Overseas and overseas game company records (Korean, English) |
 | [deep/](deep/) | Deep analysis of major incidents |
 | [analysis/](analysis/) | Incidents left out of the table, with reasons |
+| [detection/](detection/README_EN.md) | Check and detection data: IOCs, CVEs, detection points (Korean and English) |
 | [scripts/](scripts/) | Statistics script |
 | [LIST_EN.md](LIST_EN.md) | Full list of domestic and overseas incidents |
 | `index.json` | Full list (machine-readable); `file` holds each record's path |
@@ -108,7 +110,7 @@ Major incidents are analyzed separately in `deep/{Incident ID}_DEEP_KR.md` / `_D
 - ATT&CK initial access: mechanically mapped from the path (T1190, T1078, T1199). All are inferred.
 - Evidence tags: [Official] company or agency announcement, [Reported] media reports, [Claimed] attacker or third-party claims (unverified), [Inferred] this record's judgment
 - Evidence level and damage size are marked separately. Even if damage is large, if the only evidence is [Reported], it stays that way.
-- The disclosure date is the earliest of the company notice, the report to authorities, and the first media report. On 2026-12-15, 5 incidents were corrected and their incident IDs changed (Hyundai Card 1206→1208, Internet Post Office 1125→1127, Yellow Umbrella 1110→1114, Lezhin Comics 1130→1203, SOOP 1206→1209). On 2026-12-16, 3 more were corrected (KEPCO 1122→1120, Happy ICT 1211→1207, Cashwalk 1101→1203: the occurrence date had been recorded as the disclosure date).
+- The disclosure date is the earliest of the company notice, the report to authorities, and the first media report. On 2026-12-15, 5 incidents were corrected and their incident IDs changed (Hyundai Card 1206→1208, Internet Post Office 1125→1127, Yellow Umbrella 1110→1114, Lezhin Comics 1130→1203, SOOP 1206→1209). On 2026-12-16, 3 more were corrected (KEPCO 1122→1120, Happy ICT 1211→1207, Cashwalk 1101→1203: the occurrence date had been recorded as the disclosure date). Since 2026-12-30, incident IDs and filenames stay the same even when a disclosure date is corrected, so that external links do not break. Ten incidents were corrected that day, so the date in their ID differs from the disclosure date. Follow the disclosure date in the record and `index.json`.
 
 Attack cost distribution (domestic and game companies, incl. inferred): <!--n:cost-->Low 155, Medium 96, High 5, Unknown 234<!--/n-->
 Attack techniques (same scope): <!--n:technique-->confirmed from public sources 267, undisclosed 223<!--/n-->
@@ -130,7 +132,7 @@ The full list of domestic and overseas incidents is in [LIST_EN.md](LIST_EN.md).
 
 | Material | License |
 |---|---|
-| Records (`Korea/`, `global/`, `deep/`, `analysis/`), README, STATS, `index.json` | [CC BY 4.0](LICENSE) |
+| Records (`Korea/`, `global/`, `deep/`, `analysis/`), `detection/`, README, STATS, `index.json` | [CC BY 4.0](LICENSE) |
 | Scripts (`scripts/`) | [MIT](scripts/LICENSE) |
 
 Commercial use, modification and redistribution are all allowed, but **you must credit the source whenever you use this material** (the attribution condition of CC BY 4.0).

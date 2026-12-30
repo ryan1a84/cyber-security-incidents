@@ -144,7 +144,6 @@
 | 12.23 | Kelag (power utility, Austria) | Overseas | Unknown | Undisclosed | [INC-2026-1223-KELAG](global/INC-2026-1223-KELAG_EN.md) |  |
 | 12.23 | Janpara (used PC dealer, Japan) | Overseas | Medium | Via vendor/cloud | [INC-2026-1223-JANPARA](global/INC-2026-1223-JANPARA_EN.md) |  |
 | 12.23 | Interbank (bank, Peru) | Overseas | Unknown | Undisclosed | [INC-2026-1223-INTERBANK-PERU](global/INC-2026-1223-INTERBANK-PERU_EN.md) |  |
-| 12.23 | AI-assisted campaign against aerospace and defense firms (USA, Europe) | Overseas | Unknown | Direct web/API attack (inferred) | [INC-2026-1223-HUNTIO-AEROSPACE-AI](global/INC-2026-1223-HUNTIO-AEROSPACE-AI_EN.md) |  |
 | 12.23 | H.I.S. International Tours France (hotel booking system, France) | Overseas | Unknown | Undisclosed | [INC-2026-1223-HIS-FRANCE-HOTEL-BOOKING](global/INC-2026-1223-HIS-FRANCE-HOTEL-BOOKING_EN.md) |  |
 | 12.23 | CleverReach (newsletter SaaS, Germany) | Overseas | High(inferred) | Direct web/API attack | [INC-2026-1223-CLEVERREACH](global/INC-2026-1223-CLEVERREACH_EN.md) |  |
 | 12.23 | ARTEX AI agents against US government and defense suppliers (USA) | Overseas | Low | Direct web/API attack | [INC-2026-1223-ARTEX-US-GOV-DEFENSE](global/INC-2026-1223-ARTEX-US-GOV-DEFENSE_EN.md) |  |
@@ -216,6 +215,7 @@
 | 12.21 | W3C (web standards body, HTML validator and internal systems, US) | Overseas | Low(inferred) | Direct web/API attack | [INC-2026-1221-W3C](global/INC-2026-1221-W3C_EN.md) |  |
 | 12.21 | Libya Telecom and Technology LTT (state-owned, government web hosting, Libya) | Overseas | Unknown | Undisclosed | [INC-2026-1221-LIBYA-LTT](global/INC-2026-1221-LIBYA-LTT_EN.md) |  |
 | 12.21 | Erkapharm (pharmacy chains with over 1,100 stores, Russia) | Overseas | Unknown | Undisclosed | [INC-2026-1221-ERKAPHARM](global/INC-2026-1221-ERKAPHARM_EN.md) |  |
+| 12.21 | AI-assisted campaign against aerospace and defense firms (USA, Europe) | Overseas | Unknown | Direct web/API attack (inferred) | [INC-2026-1223-HUNTIO-AEROSPACE-AI](global/INC-2026-1223-HUNTIO-AEROSPACE-AI_EN.md) |  |
 | 12.20 | Homeplus (홈플러스) (internal information system) | Domestic | Unknown | Undisclosed | [INC-2026-1220-HOMEPLUS](Korea/INC-2026-1220-HOMEPLUS_EN.md) |  |
 | 12.20 | H&M Korea (vendor return service) | Domestic | Medium | Via vendor/cloud | [INC-2026-1220-HM-KOREA-RETURNS](Korea/INC-2026-1220-HM-KOREA-RETURNS_EN.md) |  |
 | 12.20 | Landing Jeju Development (람정제주개발) (Jeju Shinhwa World booking system) | Domestic | Unknown | Undisclosed | [INC-2026-1220-SHINHWAWORLD](Korea/INC-2026-1220-SHINHWAWORLD_EN.md) |  |
@@ -323,6 +323,7 @@
 | 12.16 | Felica Pocket Marketing (municipal apps and local currency, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1216-FELICA-POCKET-MARKETING](global/INC-2026-1216-FELICA-POCKET-MARKETING_EN.md) |  |
 | 12.16 | Directorate State Protection and Intelligence (DSN, Austria) | Overseas | Low(inferred) | Direct web/API attack | [INC-2026-1216-AUSTRIA-DSN](global/INC-2026-1216-AUSTRIA-DSN_EN.md) |  |
 | 12.16 | City of Moraine (Ohio, USA) | Overseas | Unknown | Undisclosed | [INC-2026-1216-MORAINE-OH](global/INC-2026-1216-MORAINE-OH_EN.md) |  |
+| 12.16 | Cisco Secure Firewall ASA/FTD zero-day CVE-2026-131524 (multiple countries) | Overseas | High | Direct web/API attack | [INC-2026-1215-CISCO-ASA-FTD-ZERODAY](global/INC-2026-1215-CISCO-ASA-FTD-ZERODAY_EN.md) |  |
 | 12.15 | Hot Seasoner (핫시즈너) (Dongdaemun Yupdduk franchisor web server) | Domestic | Low (inferred) | Direct web/API attack | [INC-2026-1215-HOTSEASONER-YUPDDUK](Korea/INC-2026-1215-HOTSEASONER-YUPDDUK_EN.md) |  |
 | 12.15 | Mercor (AI data labeling, second breach, US) | Overseas | Unknown | Undisclosed | [INC-2026-1215-MERCOR-2](global/INC-2026-1215-MERCOR-2_EN.md) |  |
 | 12.15 | ConnectWave (커넥트웨이브) (store builders MakeShop and Mysoho) | Domestic | Unknown | Undisclosed | [INC-2026-1215-CONNECTWAVE-MAKESHOP](Korea/INC-2026-1215-CONNECTWAVE-MAKESHOP_EN.md) |  |
@@ -334,7 +335,6 @@
 | 12.15 | MetLife (insurance, USA) | Overseas | Unknown | Undisclosed | [INC-2026-1215-METLIFE](global/INC-2026-1215-METLIFE_EN.md) |  |
 | 12.15 | Meitetsu World Travel (travel agency, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-1215-MEITETSU-WORLD-TRAVEL](global/INC-2026-1215-MEITETSU-WORLD-TRAVEL_EN.md) |  |
 | 12.15 | Linxo (account aggregation, Crédit Agricole group, France) | Overseas | Unknown | Undisclosed | [INC-2026-1215-LINXO](global/INC-2026-1215-LINXO_EN.md) |  |
-| 12.15 | Cisco Secure Firewall ASA/FTD zero-day CVE-2026-131524 (multiple countries) | Overseas | High | Direct web/API attack | [INC-2026-1215-CISCO-ASA-FTD-ZERODAY](global/INC-2026-1215-CISCO-ASA-FTD-ZERODAY_EN.md) |  |
 | 12.15 | CDS Superstores (The Range, Wilko, Homebase; retail, UK) | Overseas | Unknown | Undisclosed | [INC-2026-1215-CDS-SUPERSTORES](global/INC-2026-1215-CDS-SUPERSTORES_EN.md) |  |
 | 12.15 | Cdiscount (online marketplace, France) | Overseas | Unknown | Direct web/API attack (inferred) | [INC-2026-1215-CDISCOUNT](global/INC-2026-1215-CDISCOUNT_EN.md) |  |
 | 12.15 | Allstate (property insurance, USA) | Overseas | Unknown | Undisclosed | [INC-2026-1215-ALLSTATE](global/INC-2026-1215-ALLSTATE_EN.md) |  |
@@ -655,7 +655,6 @@
 | 11.12 | Premise Health (USA) | Overseas | Low(inferred) | Use of accounts/keys | [INC-2026-1112-PREMISE-HEALTH](global/INC-2026-1112-PREMISE-HEALTH_EN.md) |  |
 | 11.12 | N-able N-central 4EverAble2Shell (multiple countries) | Overseas | High | Direct web/API attack | [INC-2026-1112-NABLE-NCENTRAL](global/INC-2026-1112-NABLE-NCENTRAL_EN.md) |  |
 | 11.12 | Expedia (USA) | Overseas | Medium | Via vendor/cloud | [INC-2026-1112-EXPEDIA](global/INC-2026-1112-EXPEDIA_EN.md) |  |
-| 11.12 | BossAI AI agent attacks (11 countries incl. Taiwan, Mexico, Thailand) | Overseas | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1112-BOSSAI-CAMPAIGN](global/INC-2026-1112-BOSSAI-CAMPAIGN_EN.md) |  |
 | 11.12 | Apify (web scraping platform, Czech Republic) | Overseas | Medium | Use of accounts/keys | [INC-2026-1112-APIFY](global/INC-2026-1112-APIFY_EN.md) |  |
 | 11.11 | Multicampus (멀티캠퍼스; learning platform) | Domestic | Unknown | Undisclosed | [INC-2026-1111-MULTICAMPUS](Korea/INC-2026-1111-MULTICAMPUS_EN.md) |  |
 | 11.11 | MSPs via ConnectWise ScreenConnect (multiple countries) | Overseas | Medium | Via vendor/cloud | [INC-2026-1111-SCREENCONNECT-MSP](global/INC-2026-1111-SCREENCONNECT-MSP_EN.md) |  |
@@ -697,6 +696,7 @@
 | 11.05 | DigiCert (USA) | Overseas | Low | Direct web/API attack | [INC-2026-1105-DIGICERT](global/INC-2026-1105-DIGICERT_EN.md) |  |
 | 11.04 | RevSpring (USA) | Overseas | Unknown | Undisclosed | [INC-2026-1104-REVSPRING](global/INC-2026-1104-REVSPRING_EN.md) |  |
 | 11.04 | Crédit Mutuel Arkéa (France) | Overseas | Medium | Via vendor/cloud | [INC-2026-1104-CM-ARKEA](global/INC-2026-1104-CM-ARKEA_EN.md) |  |
+| 11.04 | BossAI AI agent attacks (11 countries incl. Taiwan, Mexico, Thailand) | Overseas | Low | Direct web/API attack | [INC-2026-1112-BOSSAI-CAMPAIGN](global/INC-2026-1112-BOSSAI-CAMPAIGN_EN.md) |  |
 | 11.03 | Goddess of Victory: NIKKE PC launcher (승리의 여신: 니케) | Domestic Game | Medium | Via vendor/cloud | [INC-2026-1103-NIKKE-LAUNCHER](Korea/INC-2026-1103-NIKKE-LAUNCHER_EN.md) | [View](deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_EN.md) |
 | 11.03 | Hanyang Securities (한양증권) | Domestic | High(inferred) | Via vendor/cloud (inferred) | [INC-2026-1103-HANYANG-SECURITIES](Korea/INC-2026-1103-HANYANG-SECURITIES_EN.md) |  |
 | 11.03 | Hanpass (한패스; overseas remittance and Hanpass Mobile) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-1103-HANPASS](Korea/INC-2026-1103-HANPASS_EN.md) |  |
@@ -827,7 +827,7 @@
 | 10.05 | Danish Central Person Register (CPR) (Denmark) | Overseas | Medium(inferred) | Use of accounts/keys (inferred) | [INC-2026-1005-DENMARK-CPR](global/INC-2026-1005-DENMARK-CPR_EN.md) |  |
 | 10.05 | Daiwa Securities (outsourced processor Scala Communications, Japan) | Overseas | Medium | Via vendor/cloud | [INC-2026-1005-DAIWA-SCALA](global/INC-2026-1005-DAIWA-SCALA_EN.md) |  |
 | 10.04 | Nikkei (employee Google/MS email accounts, Japan) | Overseas | Medium(inferred) | Use of accounts/keys (inferred) | [INC-2026-1004-NIKKEI-MAIL-ACCOUNTS](global/INC-2026-1004-NIKKEI-MAIL-ACCOUNTS_EN.md) |  |
-| 10.02 | Warlock ransomware exploiting SharePoint (multiple Portuguese- and Spanish-speaking countries) | Overseas | Low | Direct web/API attack | [INC-2026-1002-WARLOCK-SHAREPOINT](global/INC-2026-1002-WARLOCK-SHAREPOINT_EN.md) |  |
+| 10.01 | Warlock ransomware exploiting SharePoint (multiple Portuguese- and Spanish-speaking countries) | Overseas | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-1002-WARLOCK-SHAREPOINT](global/INC-2026-1002-WARLOCK-SHAREPOINT_EN.md) |  |
 | 09.30 | Parnas Hotel & Resorts (파르나스호텔앤리조트; Parnas Rewards) | Domestic | Unknown | Undisclosed | [INC-2026-0930-PARNAS](Korea/INC-2026-0930-PARNAS_EN.md) |  |
 | 09.30 | Sagawa Express (parcel inquiry service, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-0930-SAGAWA-EXPRESS](global/INC-2026-0930-SAGAWA-EXPRESS_EN.md) |  |
 | 09.29 | Ministry of the Interior and Safety (Government24) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-0929-GOV24](Korea/INC-2026-0929-GOV24_EN.md) | [View](deep/INC-2026-0929-GOV24_DEEP_EN.md) |
@@ -865,8 +865,7 @@
 | 09.07 | Springfield Public Schools (Massachusetts, USA) | Overseas | Unknown | Undisclosed | [INC-2026-0907-SPRINGFIELD-SCHOOLS](global/INC-2026-0907-SPRINGFIELD-SCHOOLS_EN.md) |  |
 | 09.07 | Everett City Hall (Massachusetts, USA) | Overseas | Unknown | Undisclosed | [INC-2026-0907-EVERETT-CITY](global/INC-2026-0907-EVERETT-CITY_EN.md) |  |
 | 09.06 | Weverse Company (위버스컴퍼니; Weverse) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-0906-WEVERSE](Korea/INC-2026-0906-WEVERSE_EN.md) | [View](deep/INC-2026-0906-WEVERSE_DEEP_EN.md) |
-| 09.05 | Mathspace (Australia) | Overseas | High(inferred) | Direct web/API attack | [INC-2026-0905-MATHSPACE](global/INC-2026-0905-MATHSPACE_EN.md) |  |
-| 09.05 | JetBrains Cadence (Czech Republic) | Overseas | Low | Direct web/API attack | [INC-2026-0905-JETBRAINS-CADENCE](global/INC-2026-0905-JETBRAINS-CADENCE_EN.md) |  |
+| 09.05 | Mathspace (Australia) | Overseas | Low | Direct web/API attack | [INC-2026-0905-MATHSPACE](global/INC-2026-0905-MATHSPACE_EN.md) |  |
 | 09.03 | Quinn Emanuel law firm (USA) | Overseas | Medium | Use of accounts/keys | [INC-2026-0903-QUINN-EMANUEL](global/INC-2026-0903-QUINN-EMANUEL_EN.md) |  |
 | 09.02 | SK Innovation (SK이노베이션; internal work system) | Domestic | Unknown | Undisclosed | [INC-2026-0902-SK-INNOVATION](Korea/INC-2026-0902-SK-INNOVATION_EN.md) |  |
 | 09.01 | Novocure (USA) | Overseas | Unknown | Undisclosed | [INC-2026-0901-NOVOCURE](global/INC-2026-0901-NOVOCURE_EN.md) |  |
@@ -874,6 +873,7 @@
 | 08.31 | Lotte Chemical (롯데케미칼; construction management system ECOMS) | Domestic | Unknown | Undisclosed | [INC-2026-0831-LOTTE-CHEMICAL](Korea/INC-2026-0831-LOTTE-CHEMICAL_EN.md) |  |
 | 08.30 | Musinsa (무신사; 29CM) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-0830-29CM](Korea/INC-2026-0830-29CM_EN.md) |  |
 | 08.28 | McKesson (pharmaceutical distribution and healthcare IT, USA) | Overseas | Medium(inferred) | Use of accounts/keys (inferred) | [INC-2026-0828-MCKESSON](global/INC-2026-0828-MCKESSON_EN.md) |  |
+| 08.28 | JetBrains Cadence (Czech Republic) | Overseas | Low | Direct web/API attack | [INC-2026-0905-JETBRAINS-CADENCE](global/INC-2026-0905-JETBRAINS-CADENCE_EN.md) |  |
 | 08.27 | Daehang Hospital (대항병원; website) | Domestic | Unknown | Direct web/API attack (inferred) | [INC-2026-0827-DAEHANG-HOSPITAL](Korea/INC-2026-0827-DAEHANG-HOSPITAL_EN.md) |  |
 | 08.27 | Manchester Airports Group MAG (Manchester, Stansted, East Midlands, UK) | Overseas | Unknown | Undisclosed | [INC-2026-0827-MAG-AIRPORTS](global/INC-2026-0827-MAG-AIRPORTS_EN.md) |  |
 | 08.27 | US Bureau of Alcohol, Tobacco, Firearms and Explosives ATF (USA) | Overseas | Unknown | Undisclosed | [INC-2026-0827-ATF](global/INC-2026-0827-ATF_EN.md) |  |
@@ -883,7 +883,6 @@
 | 08.25 | Los Angeles County Museum of Art LACMA (USA) | Overseas | Unknown | Undisclosed | [INC-2026-0825-LACMA](global/INC-2026-0825-LACMA_EN.md) |  |
 | 08.24 | Nutex Health (hospital operator, USA) | Overseas | Unknown | Undisclosed | [INC-2026-0824-NUTEX-HEALTH](global/INC-2026-0824-NUTEX-HEALTH_EN.md) |  |
 | 08.21 | Chungdahm JLS (정상제이엘에스; Chungdahm Language Institute member system) | Domestic | Unknown | Undisclosed | [INC-2026-0821-JUNGSANG-JLS](Korea/INC-2026-0821-JUNGSANG-JLS_EN.md) |  |
-| 08.21 | Zimbra mail server SNMP vulnerability CVE-2026-73570 mass exploitation (multiple countries) | Overseas | Low | Direct web/API attack | [INC-2026-0821-ZIMBRA-SNMP](global/INC-2026-0821-ZIMBRA-SNMP_EN.md) |  |
 | 08.21 | Toronto Hospital for Sick Children SickKids (Canada) | Overseas | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-0821-SICKKIDS](global/INC-2026-0821-SICKKIDS_EN.md) |  |
 | 08.21 | Apollo Global Management (private equity, USA) | Overseas | Medium | Use of accounts/keys | [INC-2026-0821-APOLLO](global/INC-2026-0821-APOLLO_EN.md) |  |
 | 08.20 | Alation (data catalog and AI data SaaS, USA) | Overseas | Unknown | Undisclosed | [INC-2026-0820-ALATION](global/INC-2026-0820-ALATION_EN.md) |  |
@@ -891,6 +890,7 @@
 | 08.17 | Pokémon Center UK and Germany online stores (via CEVA Logistics, UK and Germany) | Overseas Game Company | Medium | Via vendor/cloud | [INC-2026-0817-POKEMON-CENTER](global/INC-2026-0817-POKEMON-CENTER_EN.md) |  |
 | 08.17 | University of Texas at San Antonio UTSA (USA) | Overseas | Unknown | Undisclosed | [INC-2026-0817-UTSA](global/INC-2026-0817-UTSA_EN.md) |  |
 | 08.17 | Sakura Internet (cloud and hosting, Japan) | Overseas | Medium(inferred) | Use of accounts/keys (inferred) | [INC-2026-0817-SAKURA-INTERNET](global/INC-2026-0817-SAKURA-INTERNET_EN.md) |  |
+| 08.17 | Zimbra mail server SNMP vulnerability CVE-2026-73570 mass exploitation (multiple countries) | Overseas | Low | Direct web/API attack | [INC-2026-0821-ZIMBRA-SNMP](global/INC-2026-0821-ZIMBRA-SNMP_EN.md) |  |
 | 08.16 | SafePal (virtual asset hardware wallet, country unknown) | Overseas | Low(inferred) | Direct web/API attack | [INC-2026-0816-SAFEPAL](global/INC-2026-0816-SAFEPAL_EN.md) |  |
 | 08.16 | Bits of Gold (virtual asset brokerage, Israel) | Overseas | Medium | Via vendor/cloud | [INC-2026-0816-BITS-OF-GOLD](global/INC-2026-0816-BITS-OF-GOLD_EN.md) |  |
 | 08.16 | Upper Austria Chamber of Labour AK OÖ (Austria) | Overseas | Unknown | Undisclosed | [INC-2026-0816-AK-OOE](global/INC-2026-0816-AK-OOE_EN.md) |  |
@@ -907,12 +907,12 @@
 | 08.10 | MyDr (electronic medical records platform, Poland) | Overseas | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-0810-MYDR](global/INC-2026-0810-MYDR_EN.md) |  |
 | 08.09 | Hanil Leisure (한일레저; Solmoro CC) | Domestic | Unknown | Undisclosed | [INC-2026-0809-SOLMORO-CC](Korea/INC-2026-0809-SOLMORO-CC_EN.md) |  |
 | 08.09 | eBroadcasting (Sampro TV app) | Domestic | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-0809-SAMPRO-TV](Korea/INC-2026-0809-SAMPRO-TV_EN.md) |  |
-| 08.08 | Distribution of backdoored installers via TrueConf server vulnerability exploitation (Head Mare, Russia) | Overseas | Low | Direct web/API attack | [INC-2026-0808-TRUECONF-HEADMARE](global/INC-2026-0808-TRUECONF-HEADMARE_EN.md) |  |
 | 08.08 | Small Polish combined heat and power plant (OT attack via private APN, Poland) | Overseas | Low | Direct web/API attack (inferred) | [INC-2026-0808-POLAND-CHP-APN](global/INC-2026-0808-POLAND-CHP-APN_EN.md) |  |
 | 08.07 | Suisun City (California, US) | Overseas | Unknown | Undisclosed | [INC-2026-0807-SUISUN-CITY](global/INC-2026-0807-SUISUN-CITY_EN.md) |  |
 | 08.07 | City of Coweta (Oklahoma, US) | Overseas | Unknown | Undisclosed | [INC-2026-0807-COWETA-OKLAHOMA](global/INC-2026-0807-COWETA-OKLAHOMA_EN.md) |  |
 | 08.07 | Levi Strauss & Co. (apparel, USA) | Overseas | Medium | Use of accounts/keys | [INC-2026-0807-LEVI-STRAUSS](global/INC-2026-0807-LEVI-STRAUSS_EN.md) |  |
 | 08.07 | Fidelity Services Group (private security company, South Africa) | Overseas | Unknown | Undisclosed | [INC-2026-0807-FIDELITY-SERVICES](global/INC-2026-0807-FIDELITY-SERVICES_EN.md) |  |
+| 08.07 | Distribution of backdoored installers via TrueConf server vulnerability exploitation (Head Mare, Russia) | Overseas | Low | Direct web/API attack | [INC-2026-0808-TRUECONF-HEADMARE](global/INC-2026-0808-TRUECONF-HEADMARE_EN.md) |  |
 | 08.06 | Swiss Federal Office of Information Technology, Systems and Telecommunication BIT (SharePoint server, Switzerland) | Overseas | Low(inferred) | Direct web/API attack (inferred) | [INC-2026-0806-SWISS-BIT-SHAREPOINT](global/INC-2026-0806-SWISS-BIT-SHAREPOINT_EN.md) |  |
 | 08.06 | UNC6671 help desk voice phishing campaign (Wall Street hedge funds incl. Point72, USA) | Overseas | Medium | Use of accounts/keys | [INC-2026-0806-HEDGEFUND-VISHING](global/INC-2026-0806-HEDGEFUND-VISHING_EN.md) |  |
 | 08.06 | Framework (laptop maker, via Metabase, USA) | Overseas | High | Via vendor/cloud | [INC-2026-0806-FRAMEWORK-METABASE](global/INC-2026-0806-FRAMEWORK-METABASE_EN.md) |  |
@@ -1016,8 +1016,8 @@
 | 06.04 | Visual Arts (Key "anemoi", Japan) | Overseas Game Company | Medium | Use of accounts/keys | [INC-2026-0604-VISUAL-ARTS](global/INC-2026-0604-VISUAL-ARTS_EN.md) |  |
 | 06.04 | Well-known domestic plastic surgery clinic (name undisclosed, patient information) | Domestic | Unknown | Undisclosed | [INC-2026-0604-PLASTIC-SURGERY-0604](Korea/INC-2026-0604-PLASTIC-SURGERY-0604_EN.md) |  |
 | 06.04 | University of Oxford (career platform CareerConnect, UK) | Overseas | Medium | Via vendor/cloud | [INC-2026-0604-OXFORD-CAREERCONNECT](global/INC-2026-0604-OXFORD-CAREERCONNECT_EN.md) |  |
-| 06.04 | IronWorm npm supply chain attack (36 packages, multiple countries) | Overseas | Medium | Use of accounts/keys | [INC-2026-0604-IRONWORM-NPM](global/INC-2026-0604-IRONWORM-NPM_EN.md) |  |
 | 06.03 | TVING (티빙) | Domestic | Medium(inferred) | Use of accounts/keys | [INC-2026-0603-TVING](Korea/INC-2026-0603-TVING_EN.md) |  |
+| 06.03 | IronWorm npm supply chain attack (37 packages, multiple countries) | Overseas | Medium | Use of accounts/keys | [INC-2026-0604-IRONWORM-NPM](global/INC-2026-0604-IRONWORM-NPM_EN.md) |  |
 | 06.02 | Atlas Menu (GTA V/CS2 cheat selling service, country unknown) | Overseas | Unknown | Undisclosed | [INC-2026-0602-ATLAS-MENU-CHEAT](global/INC-2026-0602-ATLAS-MENU-CHEAT_EN.md) |  |
 | 06.01 | Red Hat npm packages (@redhat-cloud-services, Miasma worm, USA) | Overseas | Medium | Use of accounts/keys | [INC-2026-0601-REDHAT-NPM-MIASMA](global/INC-2026-0601-REDHAT-NPM-MIASMA_EN.md) |  |
 | 06.01 | Iran-linked 'Ababil of Minab' destructive attacks (USA, Israel, Türkiye) | Overseas | Medium(inferred) | Use of accounts/keys (inferred) | [INC-2026-0601-ABABIL-MINAB-WIPER](global/INC-2026-0601-ABABIL-MINAB-WIPER_EN.md) |  |
@@ -1047,10 +1047,10 @@
 | 05.01 | Mediaworks (Hungarian pro-government media company, Hungary) | Overseas | Unknown | Undisclosed | [INC-2026-0501-MEDIAWORKS](global/INC-2026-0501-MEDIAWORKS_EN.md) |  |
 | 05.01 | Instructure (Canvas LMS, USA) | Overseas | Low(inferred) | Direct web/API attack | [INC-2026-0501-INSTRUCTURE-CANVAS](global/INC-2026-0501-INSTRUCTURE-CANVAS_EN.md) |  |
 | 04.30 | Denso (group companies in Italy and Morocco, Japan) | Overseas | Unknown | Undisclosed | [INC-2026-0430-DENSO](global/INC-2026-0430-DENSO_EN.md) |  |
-| 04.28 | Checkmarx KICS second tampering and Bitwarden CLI npm (Israel) | Overseas | Medium | Use of accounts/keys | [INC-2026-0428-CHECKMARX](global/INC-2026-0428-CHECKMARX_EN.md) |  |
 | 04.24 | ADT (USA) | Overseas | Medium(inferred) | Use of accounts/keys (inferred) | [INC-2026-0424-ADT](global/INC-2026-0424-ADT_EN.md) |  |
 | 04.23 | Sri Lanka Ministry of Finance (Sri Lanka) | Overseas | Unknown | Undisclosed | [INC-2026-0423-SRI-LANKA-MOF](global/INC-2026-0423-SRI-LANKA-MOF_EN.md) |  |
 | 04.22 | Rituals (Netherlands) | Overseas | Unknown | Undisclosed | [INC-2026-0422-RITUALS](global/INC-2026-0422-RITUALS_EN.md) |  |
+| 04.22 | Checkmarx KICS second tampering and Bitwarden CLI npm (Israel) | Overseas | Medium | Use of accounts/keys | [INC-2026-0428-CHECKMARX](global/INC-2026-0428-CHECKMARX_EN.md) |  |
 | 04.21 | Canada Life (insurance, Canada) | Overseas | Medium | Use of accounts/keys | [INC-2026-0421-CANADA-LIFE](global/INC-2026-0421-CANADA-LIFE_EN.md) |  |
 | 04.21 | Adaptavist Group (Atlassian partner, UK) | Overseas | Unknown | Undisclosed | [INC-2026-0421-ADAPTAVIST](global/INC-2026-0421-ADAPTAVIST_EN.md) |  |
 | 04.20 | France Titres (ANTS, France) | Overseas | Unknown | Undisclosed | [INC-2026-0420-FRANCE-TITRES](global/INC-2026-0420-FRANCE-TITRES_EN.md) |  |
@@ -1139,7 +1139,6 @@
 | 02.12 | Odido (Netherlands) | Overseas | Unknown | Undisclosed | [INC-2026-0212-ODIDO](global/INC-2026-0212-ODIDO_EN.md) |  |
 | 02.12 | BeyondTrust remote support RCE mass exploitation CVE-2026-1731 (multiple countries) | Overseas | Low | Direct web/API attack | [INC-2026-0212-BEYONDTRUST](global/INC-2026-0212-BEYONDTRUST_EN.md) |  |
 | 02.11 | Phishing via hijacked Outlook add-in AgreeTo (multiple countries) | Overseas | Low | Via vendor/cloud | [INC-2026-0211-AGREETO-OUTLOOK-ADDIN](global/INC-2026-0211-AGREETO-OUTLOOK-ADDIN_EN.md) |  |
-| 02.09 | SmarterTools (USA) | Overseas | Low | Direct web/API attack | [INC-2026-0209-SMARTERTOOLS](global/INC-2026-0209-SMARTERTOOLS_EN.md) |  |
 | 02.09 | Four Singapore telcos Singtel, StarHub, M1, SIMBA (Singapore) | Overseas | High | Direct web/API attack | [INC-2026-0209-SG-TELCOS-UNC3886](global/INC-2026-0209-SG-TELCOS-UNC3886_EN.md) |  |
 | 02.06 | GEX (ジェックス) (Japan) | Overseas | Unknown | Undisclosed | [INC-2026-0206-GEX](global/INC-2026-0206-GEX_EN.md) |  |
 | 02.06 | Flickr (USA) | Overseas | Medium | Via vendor/cloud | [INC-2026-0206-FLICKR](global/INC-2026-0206-FLICKR_EN.md) |  |
@@ -1149,6 +1148,7 @@
 | 02.04 | PS Technology (피에스테크놀러지; Pure Surface Technology, Korean subsidiary of ULVAC) | Domestic | Unknown | Undisclosed | [INC-2026-0204-PURE-SURFACE-TECH](Korea/INC-2026-0204-PURE-SURFACE-TECH_EN.md) |  |
 | 02.04 | Conpet (Romania) | Overseas | Unknown | Undisclosed | [INC-2026-0204-CONPET](global/INC-2026-0204-CONPET_EN.md) |  |
 | 02.03 | Sapienza University of Rome (Italy) | Overseas | Unknown | Undisclosed | [INC-2026-0203-SAPIENZA](global/INC-2026-0203-SAPIENZA_EN.md) |  |
+| 02.03 | SmarterTools (USA) | Overseas | Low | Direct web/API attack | [INC-2026-0209-SMARTERTOOLS](global/INC-2026-0209-SMARTERTOOLS_EN.md) |  |
 | 01.30 | Seoul Facilities Corporation (서울시설공단; public bicycle Ttareungyi) | Domestic | Low(inferred) | Direct web/API attack | [INC-2026-0130-SEOUL-BIKE-DDAREUNGI](Korea/INC-2026-0130-SEOUL-BIKE-DDAREUNGI_EN.md) |  |
 | 01.29 | Kangwon National University Hospital (강원대학교병원) | Domestic | Unknown | Undisclosed | [INC-2026-0129-KNUH-GANGWON](Korea/INC-2026-0129-KNUH-GANGWON_EN.md) |  |
 | 01.29 | Ivanti EPMM zero-day CVE-2026-1281/1340 (multiple countries) | Overseas | High | Direct web/API attack | [INC-2026-0129-IVANTI-EPMM](global/INC-2026-0129-IVANTI-EPMM_EN.md) |  |

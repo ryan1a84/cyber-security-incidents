@@ -1,6 +1,6 @@
 # [Incident Record] DarkSword iOS exploit chain (Saudi Arabia, Türkiye, Malaysia, Ukraine)
 
-> Summary: State-backed actors and a commercial surveillance vendor stole user data in 4 countries using a zero-click iPhone chain.
+> Summary: State-backed actors and a commercial surveillance vendor stole user data in 4 countries with an iPhone exploit chain triggered by visiting web pages.
 
 | Field | Value |
 |---|---|
@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Patching |
 | ATT&CK Initial Access | T1189 Drive-by Compromise (inferred) |
 | Evidence | [Overseas (Official)] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
@@ -28,6 +28,7 @@
 ## 2. Attack Techniques
 
 - The chain consisted of 6 vulnerabilities, of which CVE-2026-20700 (dyld PAC bypass), CVE-2025-43529 (JavaScriptCore) and CVE-2025-14174 (ANGLE) were used as zero-days. [Official] ([Google Threat Intelligence Group, Analysis of the DarkSword iOS exploit chain (2026.3)](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain))
+- The other three were already patched: CVE-2025-31277 (JavaScriptCore), CVE-2025-43510 and CVE-2025-43520 (iOS kernel). [Official] ([Google Threat Intelligence Group, DarkSword iOS Exploit Chain (2026.3)](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain))
 - Devices were infected via a fake Snapchat site, Turkish and Malaysian lure pages, and scripts planted on compromised Ukrainian websites (watering hole). [Official] ([Google Threat Intelligence Group, Analysis of the DarkSword iOS exploit chain (2026.3)](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain))
 - Malware such as GHOSTBLADE extracted iMessage, Telegram and WhatsApp records, keychain, location, photos, health data and cryptocurrency wallet information. [Official] ([Google Threat Intelligence Group, Analysis of the DarkSword iOS exploit chain (2026.3)](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain))
 - Apple fixed all 6 vulnerabilities by iOS 26.3, and GTIG added the distribution domains to Safe Browsing. [Official] ([Google Threat Intelligence Group, Analysis of the DarkSword iOS exploit chain (2026.3)](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain))

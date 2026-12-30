@@ -8,7 +8,7 @@
 | 대상 | SmarterTools (미국) |
 | 구분 | 해외 |
 | 발생일 | 1.29 |
-| 공개일 | 2.9 |
+| 공개일 | 2.3 |
 | 유형 | 랜섬웨어 |
 | 피해 | 사내 윈도 서버 12대·보조 데이터센터 침해 |
 | 원인 | 방치된 SmarterMail VM 인증 우회 취약점 |
@@ -18,11 +18,11 @@
 | 무너진 통제 (실무 관점) | 패치 |
 | ATT&CK 초기 침투 | T1190 Exploit Public-Facing Application (추정) |
 | 근거 | [국외(공식·보도)] |
-| 기록 기준일 | 2026-12-16 |
+| 기록 기준일 | 2026-12-30 |
 
 ## 1. 사건 개요
 
-- 메일 서버 제품 SmarterMail 개발사 SmarterTools가 자사 제품 취약점으로 사내망이 뚫렸다고 확인했습니다 [공식]. 직원이 따로 만든 뒤 업데이트하지 않은 SmarterMail VM이 입구였고, Warlock 랜섬웨어 조직이 AD로 옆 서버까지 퍼졌습니다 [보도].
+- 메일 서버 제품 SmarterMail 개발사 SmarterTools가 2월 3일 커뮤니티 글에서 사내망이 뚫렸다고 공개했습니다 [공식]. 직원이 따로 만든 뒤 업데이트하지 않은 SmarterMail VM이 입구였고, Warlock 랜섬웨어 조직이 AD로 옆 서버까지 퍼졌습니다 [보도].
 
 ## 2. 공격 기법
 
@@ -41,6 +41,7 @@
 
 - BleepingComputer, Hackers breach SmarterTools network using flaw in its own software (2026.2): https://www.bleepingcomputer.com/news/security/hackers-breach-smartertools-network-using-flaw-in-its-own-software/
 - CM-Alliance, February 2026: Recent Cyber Attacks, Data Breaches, Ransomware Attacks (2026.3): https://www.cm-alliance.com/cybersecurity-blog/february-2026-recent-cyber-attacks-data-breaches-ransomware-attacks
+- SmarterTools, Summary of SmarterTools Breach and SmarterMail CVEs (2026.2.3): https://portal.smartertools.com/community/a97747/summary-of-smartertools-breach-and-smartermail-cves.aspx
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 5장·부록 C

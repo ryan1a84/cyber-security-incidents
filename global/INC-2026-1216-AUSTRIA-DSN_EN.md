@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Patching (inferred) |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Official] |
-| Record Date | 2026-12-27 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
@@ -28,7 +28,7 @@
 ## 2. Attack Techniques
 
 - It says AI-supported tools automatically found vulnerable Microsoft web servers and attacked them at high speed. [Official] ([DSN, information on AI-generated bot attacks on Microsoft technology (2026.12)](https://www.dsn.gv.at/news50cc.html?id=6a53575a534b494d372f553d))
-- Timing and technology point to the IIS flaw NemesIIS (CVE-2026-142748) published on Dec 8, though the notice gives no number. [Inferred] ([DSN, information on AI-generated bot attacks on Microsoft technology (2026.12)](https://www.dsn.gv.at/news50cc.html?id=6a53575a534b494d372f553d))
+- Timing and technology point to NemesIIS (CVE-2026-142748), the .NET Framework flaw published on Dec 8, though the notice gives no number. [Inferred] ([DSN, information on AI-generated bot attacks on Microsoft technology (2026.12)](https://www.dsn.gv.at/news50cc.html?id=6a53575a534b494d372f553d))
 - Where we looked: DSN notice.
 
 ## 3. Prevention Checkpoints

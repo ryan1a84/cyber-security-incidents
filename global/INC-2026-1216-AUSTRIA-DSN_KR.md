@@ -18,7 +18,7 @@
 | 무너진 통제 (실무 관점) | 패치 (추정) |
 | ATT&CK 초기 침투 | T1190 Exploit Public-Facing Application (추정 매핑) |
 | 근거 | [공식] |
-| 기록 기준일 | 2026-12-27 |
+| 기록 기준일 | 2026-12-30 |
 
 ## 1. 사건 개요
 
@@ -28,7 +28,7 @@
 ## 2. 공격 기법
 
 - AI 기반 도구가 취약한 Microsoft 웹서버를 자동으로 찾아 빠르게 공격했다고 설명했습니다. [공식] ([오스트리아 DSN, AI 생성 봇의 Microsoft 기술 공격 안내 (2026.12)](https://www.dsn.gv.at/news50cc.html?id=6a53575a534b494d372f553d))
-- 시기와 대상 기술로 보아 12.8 공개된 IIS 취약점 NemesIIS(CVE-2026-142748)로 보이지만 공지에 번호는 없습니다. [추정] ([오스트리아 DSN, AI 생성 봇의 Microsoft 기술 공격 안내 (2026.12)](https://www.dsn.gv.at/news50cc.html?id=6a53575a534b494d372f553d))
+- 시기와 대상 기술로 보아 12.8 공개된 .NET Framework 취약점 NemesIIS(CVE-2026-142748)로 보이지만 공지에 번호는 없습니다. [추정] ([오스트리아 DSN, AI 생성 봇의 Microsoft 기술 공격 안내 (2026.12)](https://www.dsn.gv.at/news50cc.html?id=6a53575a534b494d372f553d))
 - 찾아본 곳: DSN 공지.
 
 ## 3. 재발 방지 점검 포인트

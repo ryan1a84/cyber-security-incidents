@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Patching |
 | ATT&CK Initial Access | T1190 (inferred) |
 | Evidence | [Overseas (Official/Reported)] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
@@ -31,11 +31,12 @@
 - It is an out-of-bounds write vulnerability in the web management interface CGI; a crafted HTTP request alone executes OS commands without authentication. [Reported] ([BleepingComputer, Zyxel fixes zero-day exploited to hack nearly 1,000 network switches (2026.11.4)](https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/))
 - The attacker corrupted a parameter counter before validation to bypass the June CVE-2026-7273 patch. Binarly confirmed the attack worked on all 10 firmware versions patched on September 28. [Reported] ([BleepingComputer, Zyxel fixes zero-day exploited to hack nearly 1,000 network switches (2026.11.4)](https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/))
 - Jitterly and Sixzut malware variants were planted on the compromised devices. [Reported] ([SecurityWeek, Zyxel Switch Hacks Blamed on Patched Flaw Actually Exploited a Zero-Day (2026.11.5)](https://www.securityweek.com/zyxel-switch-hacks-blamed-on-patched-flaw-actually-exploited-a-zero-day/))
+- Of the 996 victims GreyNoise identified, 564 still had factory default credentials. The intrusions themselves used the unauthenticated vulnerability. [Reported] ([GreyNoise, Open Season on Kapibala (2026.9.21)](https://www.greynoise.io/blog/open-season-on-kapibala-attacker-steals-government-records-wordpress-exploitation))
 - The attacker is presumed to be a Chinese-speaking group (Kapibala), and GreyNoise linked it to the Red Heron campaign. [Reported] ([BleepingComputer, Zyxel fixes zero-day exploited to hack nearly 1,000 network switches (2026.11.4)](https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/))
 
 ## 3. Prevention Checkpoints
 
-- **Switch management interface:** Separate the management web interface from the internet and user networks and open it only on the management network.
+- **Switch management interface:** Separate the management web interface from the internet and user networks, open it only on the management network, and change default passwords.
 - **Patch verification:** Keep tracking bypass reports even after patching, and separately check already-compromised devices for indicators of compromise.
 - **Device monitoring:** Collect and review switch configuration changes and abnormal outbound communications.
 
@@ -43,6 +44,7 @@
 
 - BleepingComputer, Zyxel fixes zero-day exploited to hack nearly 1,000 network switches (2026.11.4): https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/
 - SecurityWeek, Zyxel Switch Hacks Blamed on Patched Flaw Actually Exploited a Zero-Day (2026.11.5): https://www.securityweek.com/zyxel-switch-hacks-blamed-on-patched-flaw-actually-exploited-a-zero-day/
+- GreyNoise, Open Season on Kapibala (2026.9.21): https://www.greynoise.io/blog/open-season-on-kapibala-attacker-steals-government-records-wordpress-exploitation
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

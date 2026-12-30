@@ -7,7 +7,7 @@
 | 사고 ID | INC-2026-1214-PARKING-SG |
 | 대상 | Parking.sg (정부 주차 결제 앱 내부 관리 시스템, 싱가포르) |
 | 구분 | 해외 |
-| 발생일 | 12.11 전후 |
+| 발생일 | 12.12 |
 | 공개일 | 12.14 |
 | 유형 | 정보 유출 |
 | 피해 | 주차 기록 4만 7,820건, 차량번호 3만 8,679개 |
@@ -17,8 +17,8 @@
 | 최초 침투 경로 (공격자 관점) | 웹·API 직접 공략 |
 | 무너진 통제 (실무 관점) | 인증·인가 |
 | ATT&CK 초기 침투 | T1190 Exploit Public-Facing Application (추정 매핑) |
-| 근거 | [보도] |
-| 기록 기준일 | 2026-12-27 |
+| 근거 | [공식·보도] |
+| 기록 기준일 | 2026-12-30 |
 
 ## 1. 사건 개요
 
@@ -28,9 +28,10 @@
 ## 2. 공격 기법
 
 - 인증 서비스 Auth0에서 쓰지 않는 비밀번호 없는 로그인이 켜져 있어 외부인이 스스로 가입해 접근 토큰을 받을 수 있었습니다. [보도] ([iThome, 新加坡政府停車管理系統遭人利用ARTEX攻擊，揭露登入設定與API授權兩大缺失 (2026.12)](https://www.ithome.com.tw/news/181390))
+- 12월 12일 19시 45분에 계정을 스스로 만들고 19시 47분부터 20시 6분까지 기록을 조회했으며, 20시 7분 웹 방화벽에서 차단됐습니다. [공식] ([OGP, Parking.sg security incident: how did it happen (2026.12.15)](https://opengovsg.substack.com/p/parkingsg-security-incident-how-did))
 - 조회 API 6개는 토큰이 유효한지만 확인하고 기관별 권한은 화면에서만 걸러, 다른 기관 기록까지 조회됐습니다. [보도] ([iThome, 新加坡政府停車管理系統遭人利用ARTEX攻擊，揭露登入設定與API授權兩大缺失 (2026.12)](https://www.ithome.com.tw/news/181390))
 - 침해지표에 AI 자동 침투 도구 ARTEX가 포함됐습니다. 성공한 조회는 오류율 기반 모니터링에 걸리지 않았습니다. [보도] ([iThome, 新加坡政府停車管理系統遭人利用ARTEX攻擊，揭露登入設定與API授權兩大缺失 (2026.12)](https://www.ithome.com.tw/news/181390))
-- 찾아본 곳: iThome.
+- 찾아본 곳: OGP 기술 보고서, iThome.
 
 ## 3. 재발 방지 점검 포인트
 
@@ -41,6 +42,7 @@
 ## 참고 자료
 
 - iThome, 新加坡政府停車管理系統遭人利用ARTEX攻擊，揭露登入設定與API授權兩大缺失 (2026.12.16): https://www.ithome.com.tw/news/181390
+- OGP, Parking.sg security incident: how did it happen (2026.12.15): https://opengovsg.substack.com/p/parkingsg-security-incident-how-did
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 5장·부록 C

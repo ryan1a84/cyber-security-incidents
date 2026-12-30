@@ -8,7 +8,7 @@
 | Target | JetBrains Cadence (Czech Republic) |
 | Category | Overseas |
 | Occurred | 8.8 |
-| Disclosed | 9.5 |
+| Disclosed | 8.28 |
 | Type | Data leak |
 | Damage | User data, AWS credentials and full server backups leaked |
 | Cause | Exploitation of a server unpatched for a KEV-listed TeamCity vulnerability |
@@ -18,11 +18,11 @@
 | Failed Control (practitioner view) | Patching |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred) |
 | Evidence | [Overseas (Official/Reported)] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
-- Cadence is a JetBrains-hosted service that runs cloud GPU jobs from a PyCharm plugin. The breach occurred August 8–24, and JetBrains told users to rotate all secrets used to run Cadence [Official]. The disclosure date is based on the first confirmed report (9.5); the date of the company's first notice could not be confirmed.
+- Cadence is a JetBrains-hosted service that runs cloud GPU jobs from a PyCharm plugin. The breach occurred August 8–24; JetBrains disclosed it on August 28 and told users to rotate all secrets used to run Cadence [Official].
 
 ## 2. Attack Techniques
 
@@ -40,6 +40,7 @@
 ## References
 
 - The Hacker News, Attackers breached JetBrains Cadence (2026.9.5): https://thehackernews.com/2026/09/attackers-breached-jetbrains-cadence.html
+- JetBrains, Security Incident Affecting JetBrains Cadence (2026.8.28, 9.3 update): https://blog.jetbrains.com/pycharm/2026/08/cadence-security-incident-august-2026/
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Accounts/keys/sessions |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Overseas (Official/Reported)] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
@@ -30,18 +30,20 @@
 
 - How the attacker got into the TeamUpdraft site has not been disclosed. [Reported] ([BleepingComputer, Stolen UpdraftCentral keys used to backdoor WordPress sites (2026.10.20)](https://bleepingcomputer.com/news/security/stolen-updraftcentral-keys-used-to-backdoor-wordpress-sites))
 - From October 18 the attacker used the stolen connection keys to send signed commands over the UpdraftCentral remote management channel and execute code on connected sites. [Reported] ([BleepingComputer, Stolen UpdraftCentral keys used to backdoor WordPress sites (2026.10.20)](https://bleepingcomputer.com/news/security/stolen-updraftcentral-keys-used-to-backdoor-wordpress-sites))
-- The attacker created super-administrator accounts and installed backdoor plugins disguised as maintenance tools such as 'Site Health Cache'. [Reported] ([BleepingComputer, Stolen UpdraftCentral keys used to backdoor WordPress sites (2026.10.20)](https://bleepingcomputer.com/news/security/stolen-updraftcentral-keys-used-to-backdoor-wordpress-sites))
+- The backdoor plugins were disguised as maintenance tools such as 'Site Health Cache'. Depending on the variant, they created a full administrator, or an account that is listed as an Editor but has the extra `manage_options` and `install_plugins` capabilities. [Reported] ([Patchstack, UpdraftCentral key compromise used to plant WordPress backdoors (2026.10.19)](https://patchstack.com/articles/updraftcentral-key-compromise-wordpress-backdoors/), [Nethemba, UpdraftCentral backdoor analysis (2026.10.19)](https://nethemba.com/updraftcentral-backdoor-analysis/))
 - The 1.26.12 update intended to delete cloud keys failed to do so because of a bug, so 1.26.13 was released. [Reported] ([BleepingComputer, Stolen UpdraftCentral keys used to backdoor WordPress sites (2026.10.20)](https://bleepingcomputer.com/news/security/stolen-updraftcentral-keys-used-to-backdoor-wordpress-sites))
 
 ## 3. Prevention Checkpoints
 
 - **Remote management keys:** Rotate site connection keys given to external remote management services periodically, and disconnect unused connections.
-- **Catch it earlier:** Receive alerts on creation of WordPress admin accounts and installation of new plugins.
+- **Catch it earlier:** Receive alerts on creation of WordPress admin accounts, extra capabilities added to Editor accounts, and installation of new plugins.
 - **Supplier breach response:** Have a procedure to immediately revoke connection keys and rotate credentials when a supplier announces a breach.
 
 ## References
 
 - BleepingComputer, Stolen UpdraftCentral keys used to backdoor WordPress sites (2026.10.20): https://bleepingcomputer.com/news/security/stolen-updraftcentral-keys-used-to-backdoor-wordpress-sites
+- Patchstack, UpdraftCentral key compromise used to plant WordPress backdoors (2026.10.19): https://patchstack.com/articles/updraftcentral-key-compromise-wordpress-backdoors/
+- Nethemba, UpdraftCentral backdoor analysis (2026.10.19): https://nethemba.com/updraftcentral-backdoor-analysis/
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

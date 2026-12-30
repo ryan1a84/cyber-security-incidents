@@ -144,7 +144,6 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.23 | Kelag (전력, 오스트리아) | 해외 | 미상 | 미공개 | [INC-2026-1223-KELAG](global/INC-2026-1223-KELAG_KR.md) |  |
 | 12.23 | 잔파라 (중고 PC 매매, 일본) | 해외 | 중간 | 협력사·클라우드 경유 | [INC-2026-1223-JANPARA](global/INC-2026-1223-JANPARA_KR.md) |  |
 | 12.23 | Interbank (은행, 페루) | 해외 | 미상 | 미공개 | [INC-2026-1223-INTERBANK-PERU](global/INC-2026-1223-INTERBANK-PERU_KR.md) |  |
-| 12.23 | 항공우주·방산 기업 대상 AI 공격 캠페인 (미국·유럽) | 해외 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-1223-HUNTIO-AEROSPACE-AI](global/INC-2026-1223-HUNTIO-AEROSPACE-AI_KR.md) |  |
 | 12.23 | HIS 프랑스 법인 (유럽 호텔 예약 관리 시스템, 프랑스) | 해외 | 미상 | 미공개 | [INC-2026-1223-HIS-FRANCE-HOTEL-BOOKING](global/INC-2026-1223-HIS-FRANCE-HOTEL-BOOKING_KR.md) |  |
 | 12.23 | CleverReach (뉴스레터 발송 SaaS, 독일) | 해외 | 높음(추정) | 웹·API 직접 공략 | [INC-2026-1223-CLEVERREACH](global/INC-2026-1223-CLEVERREACH_KR.md) |  |
 | 12.23 | ARTEX AI 에이전트의 미국 정부·방산 협력사 침투 (미국) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-1223-ARTEX-US-GOV-DEFENSE](global/INC-2026-1223-ARTEX-US-GOV-DEFENSE_KR.md) |  |
@@ -216,6 +215,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.21 | W3C (웹 표준 기구, HTML 검사기·내부 시스템, 미국) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1221-W3C](global/INC-2026-1221-W3C_KR.md) |  |
 | 12.21 | 리비아 국영 통신사 LTT (정부 웹사이트 호스팅, 리비아) | 해외 | 미상 | 미공개 | [INC-2026-1221-LIBYA-LTT](global/INC-2026-1221-LIBYA-LTT_KR.md) |  |
 | 12.21 | Erkapharm (약국 체인 1,100여 곳, 러시아) | 해외 | 미상 | 미공개 | [INC-2026-1221-ERKAPHARM](global/INC-2026-1221-ERKAPHARM_KR.md) |  |
+| 12.21 | 항공우주·방산 기업 대상 AI 공격 캠페인 (미국·유럽) | 해외 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-1223-HUNTIO-AEROSPACE-AI](global/INC-2026-1223-HUNTIO-AEROSPACE-AI_KR.md) |  |
 | 12.20 | 홈플러스 (사내 정보시스템) | 국내 | 미상 | 미공개 | [INC-2026-1220-HOMEPLUS](Korea/INC-2026-1220-HOMEPLUS_KR.md) |  |
 | 12.20 | H&M 한국법인 (위탁사 반품 서비스) | 국내 | 중간 | 협력사·클라우드 경유 | [INC-2026-1220-HM-KOREA-RETURNS](Korea/INC-2026-1220-HM-KOREA-RETURNS_KR.md) |  |
 | 12.20 | 람정제주개발 (제주신화월드 예약시스템) | 국내 | 미상 | 미공개 | [INC-2026-1220-SHINHWAWORLD](Korea/INC-2026-1220-SHINHWAWORLD_KR.md) |  |
@@ -323,6 +323,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.16 | 펠리카포켓마케팅 (지자체 지역 앱·지역화폐, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1216-FELICA-POCKET-MARKETING](global/INC-2026-1216-FELICA-POCKET-MARKETING_KR.md) |  |
 | 12.16 | 오스트리아 국가보호정보국(DSN, 오스트리아) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1216-AUSTRIA-DSN](global/INC-2026-1216-AUSTRIA-DSN_KR.md) |  |
 | 12.16 | 모레인시 (오하이오주, 미국) | 해외 | 미상 | 미공개 | [INC-2026-1216-MORAINE-OH](global/INC-2026-1216-MORAINE-OH_KR.md) |  |
+| 12.16 | Cisco Secure Firewall ASA·FTD 제로데이 CVE-2026-131524 (여러 나라) | 해외 | 높음 | 웹·API 직접 공략 | [INC-2026-1215-CISCO-ASA-FTD-ZERODAY](global/INC-2026-1215-CISCO-ASA-FTD-ZERODAY_KR.md) |  |
 | 12.15 | 핫시즈너 (동대문엽기떡볶이 가맹본부 웹서버) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1215-HOTSEASONER-YUPDDUK](Korea/INC-2026-1215-HOTSEASONER-YUPDDUK_KR.md) |  |
 | 12.15 | Mercor (AI 데이터 라벨링, 두 번째 침해, 미국) | 해외 | 미상 | 미공개 | [INC-2026-1215-MERCOR-2](global/INC-2026-1215-MERCOR-2_KR.md) |  |
 | 12.15 | 커넥트웨이브 (쇼핑몰 구축 메이크샵·마이소호) | 국내 | 미상 | 미공개 | [INC-2026-1215-CONNECTWAVE-MAKESHOP](Korea/INC-2026-1215-CONNECTWAVE-MAKESHOP_KR.md) |  |
@@ -334,7 +335,6 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.15 | MetLife (보험, 미국) | 해외 | 미상 | 미공개 | [INC-2026-1215-METLIFE](global/INC-2026-1215-METLIFE_KR.md) |  |
 | 12.15 | 메이테쓰관광서비스 (여행사, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1215-MEITETSU-WORLD-TRAVEL](global/INC-2026-1215-MEITETSU-WORLD-TRAVEL_KR.md) |  |
 | 12.15 | Linxo (계좌 통합 조회, Crédit Agricole 계열, 프랑스) | 해외 | 미상 | 미공개 | [INC-2026-1215-LINXO](global/INC-2026-1215-LINXO_KR.md) |  |
-| 12.15 | Cisco Secure Firewall ASA·FTD 제로데이 CVE-2026-131524 (여러 나라) | 해외 | 높음 | 웹·API 직접 공략 | [INC-2026-1215-CISCO-ASA-FTD-ZERODAY](global/INC-2026-1215-CISCO-ASA-FTD-ZERODAY_KR.md) |  |
 | 12.15 | CDS Superstores (The Range·Wilko·Homebase, 유통, 영국) | 해외 | 미상 | 미공개 | [INC-2026-1215-CDS-SUPERSTORES](global/INC-2026-1215-CDS-SUPERSTORES_KR.md) |  |
 | 12.15 | Cdiscount (온라인몰, 프랑스) | 해외 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-1215-CDISCOUNT](global/INC-2026-1215-CDISCOUNT_KR.md) |  |
 | 12.15 | Allstate (손해보험, 미국) | 해외 | 미상 | 미공개 | [INC-2026-1215-ALLSTATE](global/INC-2026-1215-ALLSTATE_KR.md) |  |
@@ -655,7 +655,6 @@ English: [LIST_EN.md](LIST_EN.md)
 | 11.12 | Premise Health (미국) | 해외 | 낮음(추정) | 계정·키 사용 | [INC-2026-1112-PREMISE-HEALTH](global/INC-2026-1112-PREMISE-HEALTH_KR.md) |  |
 | 11.12 | N-able N-central 4EverAble2Shell (여러 나라) | 해외 | 높음 | 웹·API 직접 공략 | [INC-2026-1112-NABLE-NCENTRAL](global/INC-2026-1112-NABLE-NCENTRAL_KR.md) |  |
 | 11.12 | Expedia (미국) | 해외 | 중간 | 협력사·클라우드 경유 | [INC-2026-1112-EXPEDIA](global/INC-2026-1112-EXPEDIA_KR.md) |  |
-| 11.12 | BossAI AI 에이전트 공격 (대만·멕시코·태국 등 11개국) | 해외 | 낮음(추정) | 웹·API 직접 공략 (추정) | [INC-2026-1112-BOSSAI-CAMPAIGN](global/INC-2026-1112-BOSSAI-CAMPAIGN_KR.md) |  |
 | 11.12 | Apify (웹 스크래핑 플랫폼, 체코) | 해외 | 중간 | 계정·키 사용 | [INC-2026-1112-APIFY](global/INC-2026-1112-APIFY_KR.md) |  |
 | 11.11 | 멀티캠퍼스 (러닝플랫폼) | 국내 | 미상 | 미공개 | [INC-2026-1111-MULTICAMPUS](Korea/INC-2026-1111-MULTICAMPUS_KR.md) |  |
 | 11.11 | ConnectWise ScreenConnect 경유 MSP (여러 나라) | 해외 | 중간 | 협력사·클라우드 경유 | [INC-2026-1111-SCREENCONNECT-MSP](global/INC-2026-1111-SCREENCONNECT-MSP_KR.md) |  |
@@ -697,6 +696,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 11.05 | DigiCert (미국) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-1105-DIGICERT](global/INC-2026-1105-DIGICERT_KR.md) |  |
 | 11.04 | RevSpring (미국) | 해외 | 미상 | 미공개 | [INC-2026-1104-REVSPRING](global/INC-2026-1104-REVSPRING_KR.md) |  |
 | 11.04 | Crédit Mutuel Arkéa (프랑스) | 해외 | 중간 | 협력사·클라우드 경유 | [INC-2026-1104-CM-ARKEA](global/INC-2026-1104-CM-ARKEA_KR.md) |  |
+| 11.04 | BossAI AI 에이전트 공격 (대만·멕시코·태국 등 11개국) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-1112-BOSSAI-CAMPAIGN](global/INC-2026-1112-BOSSAI-CAMPAIGN_KR.md) |  |
 | 11.03 | 승리의 여신: 니케 PC 런처 | 국내 게임 | 중간 | 협력사·클라우드 경유 | [INC-2026-1103-NIKKE-LAUNCHER](Korea/INC-2026-1103-NIKKE-LAUNCHER_KR.md) | [보기](deep/INC-2026-1103-NIKKE-LAUNCHER_DEEP_KR.md) |
 | 11.03 | 한양증권 | 국내 | 높음(추정) | 협력사·클라우드 경유 (추정) | [INC-2026-1103-HANYANG-SECURITIES](Korea/INC-2026-1103-HANYANG-SECURITIES_KR.md) |  |
 | 11.03 | 한패스 (해외송금·한패스모바일) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1103-HANPASS](Korea/INC-2026-1103-HANPASS_KR.md) |  |
@@ -827,7 +827,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 10.05 | 덴마크 중앙주민등록부(CPR) (덴마크) | 해외 | 중간(추정) | 계정·키 사용 (추정) | [INC-2026-1005-DENMARK-CPR](global/INC-2026-1005-DENMARK-CPR_KR.md) |  |
 | 10.05 | 다이와증권 (위탁사 스칼라커뮤니케이션즈, 일본) | 해외 | 중간 | 협력사·클라우드 경유 | [INC-2026-1005-DAIWA-SCALA](global/INC-2026-1005-DAIWA-SCALA_KR.md) |  |
 | 10.04 | 닛케이 (직원 구글·MS 메일 계정, 일본) | 해외 | 중간(추정) | 계정·키 사용 (추정) | [INC-2026-1004-NIKKEI-MAIL-ACCOUNTS](global/INC-2026-1004-NIKKEI-MAIL-ACCOUNTS_KR.md) |  |
-| 10.02 | Warlock 랜섬웨어 SharePoint 악용 (포르투갈어·스페인어권 여러 나라) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-1002-WARLOCK-SHAREPOINT](global/INC-2026-1002-WARLOCK-SHAREPOINT_KR.md) |  |
+| 10.01 | Warlock 랜섬웨어 SharePoint 악용 (포르투갈어·스페인어권 여러 나라) | 해외 | 낮음(추정) | 웹·API 직접 공략 (추정) | [INC-2026-1002-WARLOCK-SHAREPOINT](global/INC-2026-1002-WARLOCK-SHAREPOINT_KR.md) |  |
 | 09.30 | 파르나스호텔앤리조트 (파르나스 리워즈) | 국내 | 미상 | 미공개 | [INC-2026-0930-PARNAS](Korea/INC-2026-0930-PARNAS_KR.md) |  |
 | 09.30 | 사가와익스프레스 (택배 조회 서비스, 일본) | 해외 | 미상 | 미공개 | [INC-2026-0930-SAGAWA-EXPRESS](global/INC-2026-0930-SAGAWA-EXPRESS_KR.md) |  |
 | 09.29 | 행정안전부 (정부24) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-0929-GOV24](Korea/INC-2026-0929-GOV24_KR.md) | [보기](deep/INC-2026-0929-GOV24_DEEP_KR.md) |
@@ -865,8 +865,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 09.07 | 스프링필드 공립학교 (매사추세츠, 미국) | 해외 | 미상 | 미공개 | [INC-2026-0907-SPRINGFIELD-SCHOOLS](global/INC-2026-0907-SPRINGFIELD-SCHOOLS_KR.md) |  |
 | 09.07 | 에버렛시청 (매사추세츠, 미국) | 해외 | 미상 | 미공개 | [INC-2026-0907-EVERETT-CITY](global/INC-2026-0907-EVERETT-CITY_KR.md) |  |
 | 09.06 | 위버스컴퍼니 (위버스) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-0906-WEVERSE](Korea/INC-2026-0906-WEVERSE_KR.md) | [보기](deep/INC-2026-0906-WEVERSE_DEEP_KR.md) |
-| 09.05 | Mathspace (호주) | 해외 | 높음(추정) | 웹·API 직접 공략 | [INC-2026-0905-MATHSPACE](global/INC-2026-0905-MATHSPACE_KR.md) |  |
-| 09.05 | JetBrains Cadence (체코) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-0905-JETBRAINS-CADENCE](global/INC-2026-0905-JETBRAINS-CADENCE_KR.md) |  |
+| 09.05 | Mathspace (호주) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-0905-MATHSPACE](global/INC-2026-0905-MATHSPACE_KR.md) |  |
 | 09.03 | Quinn Emanuel 로펌 (미국) | 해외 | 중간 | 계정·키 사용 | [INC-2026-0903-QUINN-EMANUEL](global/INC-2026-0903-QUINN-EMANUEL_KR.md) |  |
 | 09.02 | SK이노베이션 (사내 업무 시스템) | 국내 | 미상 | 미공개 | [INC-2026-0902-SK-INNOVATION](Korea/INC-2026-0902-SK-INNOVATION_KR.md) |  |
 | 09.01 | Novocure (미국) | 해외 | 미상 | 미공개 | [INC-2026-0901-NOVOCURE](global/INC-2026-0901-NOVOCURE_KR.md) |  |
@@ -874,6 +873,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 08.31 | 롯데케미칼 (공사관리시스템 ECOMS) | 국내 | 미상 | 미공개 | [INC-2026-0831-LOTTE-CHEMICAL](Korea/INC-2026-0831-LOTTE-CHEMICAL_KR.md) |  |
 | 08.30 | 무신사 (29CM) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-0830-29CM](Korea/INC-2026-0830-29CM_KR.md) |  |
 | 08.28 | 맥케슨 (의약품 유통·헬스케어 IT, 미국) | 해외 | 중간(추정) | 계정·키 사용 (추정) | [INC-2026-0828-MCKESSON](global/INC-2026-0828-MCKESSON_KR.md) |  |
+| 08.28 | JetBrains Cadence (체코) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-0905-JETBRAINS-CADENCE](global/INC-2026-0905-JETBRAINS-CADENCE_KR.md) |  |
 | 08.27 | 대항병원 (홈페이지) | 국내 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-0827-DAEHANG-HOSPITAL](Korea/INC-2026-0827-DAEHANG-HOSPITAL_KR.md) |  |
 | 08.27 | 맨체스터 공항 그룹 MAG (맨체스터·스탠스테드·이스트미들랜즈, 영국) | 해외 | 미상 | 미공개 | [INC-2026-0827-MAG-AIRPORTS](global/INC-2026-0827-MAG-AIRPORTS_KR.md) |  |
 | 08.27 | 미국 주류·담배·화기단속국 ATF (미국) | 해외 | 미상 | 미공개 | [INC-2026-0827-ATF](global/INC-2026-0827-ATF_KR.md) |  |
@@ -883,7 +883,6 @@ English: [LIST_EN.md](LIST_EN.md)
 | 08.25 | 로스앤젤레스 카운티 미술관 LACMA (미국) | 해외 | 미상 | 미공개 | [INC-2026-0825-LACMA](global/INC-2026-0825-LACMA_KR.md) |  |
 | 08.24 | Nutex Health (병원 운영사, 미국) | 해외 | 미상 | 미공개 | [INC-2026-0824-NUTEX-HEALTH](global/INC-2026-0824-NUTEX-HEALTH_KR.md) |  |
 | 08.21 | 정상제이엘에스 (정상어학원 회원 시스템) | 국내 | 미상 | 미공개 | [INC-2026-0821-JUNGSANG-JLS](Korea/INC-2026-0821-JUNGSANG-JLS_KR.md) |  |
-| 08.21 | Zimbra 메일 서버 SNMP 취약점 CVE-2026-73570 대량 악용 (여러 나라) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-0821-ZIMBRA-SNMP](global/INC-2026-0821-ZIMBRA-SNMP_KR.md) |  |
 | 08.21 | 토론토 아동병원 SickKids (캐나다) | 해외 | 낮음(추정) | 웹·API 직접 공략 (추정) | [INC-2026-0821-SICKKIDS](global/INC-2026-0821-SICKKIDS_KR.md) |  |
 | 08.21 | 아폴로 글로벌 매니지먼트 (사모펀드, 미국) | 해외 | 중간 | 계정·키 사용 | [INC-2026-0821-APOLLO](global/INC-2026-0821-APOLLO_KR.md) |  |
 | 08.20 | Alation (데이터 카탈로그·AI 데이터 SaaS, 미국) | 해외 | 미상 | 미공개 | [INC-2026-0820-ALATION](global/INC-2026-0820-ALATION_KR.md) |  |
@@ -891,6 +890,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 08.17 | 포켓몬센터 영국·독일 온라인 스토어 (CEVA Logistics 경유, 영국·독일) | 해외 게임사 | 중간 | 협력사·클라우드 경유 | [INC-2026-0817-POKEMON-CENTER](global/INC-2026-0817-POKEMON-CENTER_KR.md) |  |
 | 08.17 | 텍사스대 샌안토니오 UTSA (미국) | 해외 | 미상 | 미공개 | [INC-2026-0817-UTSA](global/INC-2026-0817-UTSA_KR.md) |  |
 | 08.17 | 사쿠라인터넷 (클라우드·호스팅, 일본) | 해외 | 중간(추정) | 계정·키 사용 (추정) | [INC-2026-0817-SAKURA-INTERNET](global/INC-2026-0817-SAKURA-INTERNET_KR.md) |  |
+| 08.17 | Zimbra 메일 서버 SNMP 취약점 CVE-2026-73570 대량 악용 (여러 나라) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-0821-ZIMBRA-SNMP](global/INC-2026-0821-ZIMBRA-SNMP_KR.md) |  |
 | 08.16 | SafePal (가상자산 하드웨어 지갑, 국가 미상) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-0816-SAFEPAL](global/INC-2026-0816-SAFEPAL_KR.md) |  |
 | 08.16 | Bits of Gold (가상자산 중개, 이스라엘) | 해외 | 중간 | 협력사·클라우드 경유 | [INC-2026-0816-BITS-OF-GOLD](global/INC-2026-0816-BITS-OF-GOLD_KR.md) |  |
 | 08.16 | 오버외스터라이히주 노동회의소 AK OÖ (오스트리아) | 해외 | 미상 | 미공개 | [INC-2026-0816-AK-OOE](global/INC-2026-0816-AK-OOE_KR.md) |  |
@@ -907,12 +907,12 @@ English: [LIST_EN.md](LIST_EN.md)
 | 08.10 | MyDr (전자의무기록 플랫폼, 폴란드) | 해외 | 낮음(추정) | 웹·API 직접 공략 (추정) | [INC-2026-0810-MYDR](global/INC-2026-0810-MYDR_KR.md) |  |
 | 08.09 | 한일레저 (솔모로CC) | 국내 | 미상 | 미공개 | [INC-2026-0809-SOLMORO-CC](Korea/INC-2026-0809-SOLMORO-CC_KR.md) |  |
 | 08.09 | 이브로드캐스팅 (삼프로TV 앱) | 국내 | 낮음(추정) | 웹·API 직접 공략 (추정) | [INC-2026-0809-SAMPRO-TV](Korea/INC-2026-0809-SAMPRO-TV_KR.md) |  |
-| 08.08 | TrueConf 서버 취약점 악용 백도어 설치 파일 유포 (Head Mare, 러시아) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-0808-TRUECONF-HEADMARE](global/INC-2026-0808-TRUECONF-HEADMARE_KR.md) |  |
 | 08.08 | 폴란드 소규모 열병합발전소 (사설 APN 경유 OT 공격, 폴란드) | 해외 | 낮음 | 웹·API 직접 공략 (추정) | [INC-2026-0808-POLAND-CHP-APN](global/INC-2026-0808-POLAND-CHP-APN_KR.md) |  |
 | 08.07 | 서순시 (캘리포니아주, 미국) | 해외 | 미상 | 미공개 | [INC-2026-0807-SUISUN-CITY](global/INC-2026-0807-SUISUN-CITY_KR.md) |  |
 | 08.07 | 코위타시 (오클라호마주, 미국) | 해외 | 미상 | 미공개 | [INC-2026-0807-COWETA-OKLAHOMA](global/INC-2026-0807-COWETA-OKLAHOMA_KR.md) |  |
 | 08.07 | 리바이스 Levi Strauss & Co. (의류, 미국) | 해외 | 중간 | 계정·키 사용 | [INC-2026-0807-LEVI-STRAUSS](global/INC-2026-0807-LEVI-STRAUSS_KR.md) |  |
 | 08.07 | Fidelity Services Group (민간 보안업체, 남아프리카공화국) | 해외 | 미상 | 미공개 | [INC-2026-0807-FIDELITY-SERVICES](global/INC-2026-0807-FIDELITY-SERVICES_KR.md) |  |
+| 08.07 | TrueConf 서버 취약점 악용 백도어 설치 파일 유포 (Head Mare, 러시아) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-0808-TRUECONF-HEADMARE](global/INC-2026-0808-TRUECONF-HEADMARE_KR.md) |  |
 | 08.06 | 스위스 연방 정보통신청 BIT (SharePoint 서버, 스위스) | 해외 | 낮음(추정) | 웹·API 직접 공략 (추정) | [INC-2026-0806-SWISS-BIT-SHAREPOINT](global/INC-2026-0806-SWISS-BIT-SHAREPOINT_KR.md) |  |
 | 08.06 | UNC6671 헬프데스크 보이스피싱 캠페인 (Point72 등 월가 헤지펀드, 미국) | 해외 | 중간 | 계정·키 사용 | [INC-2026-0806-HEDGEFUND-VISHING](global/INC-2026-0806-HEDGEFUND-VISHING_KR.md) |  |
 | 08.06 | Framework (노트북 제조사, Metabase 경유, 미국) | 해외 | 높음 | 협력사·클라우드 경유 | [INC-2026-0806-FRAMEWORK-METABASE](global/INC-2026-0806-FRAMEWORK-METABASE_KR.md) |  |
@@ -1016,8 +1016,8 @@ English: [LIST_EN.md](LIST_EN.md)
 | 06.04 | 비주얼아츠 (Key 『anemoi』, 일본) | 해외 게임사 | 중간 | 계정·키 사용 | [INC-2026-0604-VISUAL-ARTS](global/INC-2026-0604-VISUAL-ARTS_KR.md) |  |
 | 06.04 | 국내 유명 성형외과 (실명 미공개, 환자 정보) | 국내 | 미상 | 미공개 | [INC-2026-0604-PLASTIC-SURGERY-0604](Korea/INC-2026-0604-PLASTIC-SURGERY-0604_KR.md) |  |
 | 06.04 | 옥스퍼드대학교 (진로 플랫폼 CareerConnect, 영국) | 해외 | 중간 | 협력사·클라우드 경유 | [INC-2026-0604-OXFORD-CAREERCONNECT](global/INC-2026-0604-OXFORD-CAREERCONNECT_KR.md) |  |
-| 06.04 | IronWorm npm 공급망 공격 (패키지 36개, 여러 나라) | 해외 | 중간 | 계정·키 사용 | [INC-2026-0604-IRONWORM-NPM](global/INC-2026-0604-IRONWORM-NPM_KR.md) |  |
 | 06.03 | 티빙 | 국내 | 중간(추정) | 계정·키 사용 | [INC-2026-0603-TVING](Korea/INC-2026-0603-TVING_KR.md) |  |
+| 06.03 | IronWorm npm 공급망 공격 (패키지 37개, 여러 나라) | 해외 | 중간 | 계정·키 사용 | [INC-2026-0604-IRONWORM-NPM](global/INC-2026-0604-IRONWORM-NPM_KR.md) |  |
 | 06.02 | 아틀라스 메뉴 (GTA V·CS2 치트 판매 서비스, 국가 미상) | 해외 | 미상 | 미공개 | [INC-2026-0602-ATLAS-MENU-CHEAT](global/INC-2026-0602-ATLAS-MENU-CHEAT_KR.md) |  |
 | 06.01 | 레드햇 npm 패키지 (@redhat-cloud-services, Miasma 웜, 미국) | 해외 | 중간 | 계정·키 사용 | [INC-2026-0601-REDHAT-NPM-MIASMA](global/INC-2026-0601-REDHAT-NPM-MIASMA_KR.md) |  |
 | 06.01 | 이란 연계 'Ababil of Minab' 파괴 공격 (미국·이스라엘·튀르키예) | 해외 | 중간(추정) | 계정·키 사용 (추정) | [INC-2026-0601-ABABIL-MINAB-WIPER](global/INC-2026-0601-ABABIL-MINAB-WIPER_KR.md) |  |
@@ -1047,10 +1047,10 @@ English: [LIST_EN.md](LIST_EN.md)
 | 05.01 | 미디어웍스 (헝가리 친정부 언론사, 헝가리) | 해외 | 미상 | 미공개 | [INC-2026-0501-MEDIAWORKS](global/INC-2026-0501-MEDIAWORKS_KR.md) |  |
 | 05.01 | 인스트럭처 (캔버스 LMS, 미국) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-0501-INSTRUCTURE-CANVAS](global/INC-2026-0501-INSTRUCTURE-CANVAS_KR.md) |  |
 | 04.30 | 덴소 (이탈리아·모로코 그룹사, 일본) | 해외 | 미상 | 미공개 | [INC-2026-0430-DENSO](global/INC-2026-0430-DENSO_KR.md) |  |
-| 04.28 | Checkmarx KICS 2차 변조·Bitwarden CLI npm (이스라엘) | 해외 | 중간 | 계정·키 사용 | [INC-2026-0428-CHECKMARX](global/INC-2026-0428-CHECKMARX_KR.md) |  |
 | 04.24 | ADT (미국) | 해외 | 중간(추정) | 계정·키 사용 (추정) | [INC-2026-0424-ADT](global/INC-2026-0424-ADT_KR.md) |  |
 | 04.23 | 스리랑카 재무부 (스리랑카) | 해외 | 미상 | 미공개 | [INC-2026-0423-SRI-LANKA-MOF](global/INC-2026-0423-SRI-LANKA-MOF_KR.md) |  |
 | 04.22 | Rituals (네덜란드) | 해외 | 미상 | 미공개 | [INC-2026-0422-RITUALS](global/INC-2026-0422-RITUALS_KR.md) |  |
+| 04.22 | Checkmarx KICS 2차 변조·Bitwarden CLI npm (이스라엘) | 해외 | 중간 | 계정·키 사용 | [INC-2026-0428-CHECKMARX](global/INC-2026-0428-CHECKMARX_KR.md) |  |
 | 04.21 | Canada Life (보험, 캐나다) | 해외 | 중간 | 계정·키 사용 | [INC-2026-0421-CANADA-LIFE](global/INC-2026-0421-CANADA-LIFE_KR.md) |  |
 | 04.21 | Adaptavist Group (아틀라시안 파트너, 영국) | 해외 | 미상 | 미공개 | [INC-2026-0421-ADAPTAVIST](global/INC-2026-0421-ADAPTAVIST_KR.md) |  |
 | 04.20 | France Titres (ANTS, 프랑스) | 해외 | 미상 | 미공개 | [INC-2026-0420-FRANCE-TITRES](global/INC-2026-0420-FRANCE-TITRES_KR.md) |  |
@@ -1139,7 +1139,6 @@ English: [LIST_EN.md](LIST_EN.md)
 | 02.12 | Odido (네덜란드) | 해외 | 미상 | 미공개 | [INC-2026-0212-ODIDO](global/INC-2026-0212-ODIDO_KR.md) |  |
 | 02.12 | BeyondTrust 원격지원 RCE 대량 악용 CVE-2026-1731 (여러 나라) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-0212-BEYONDTRUST](global/INC-2026-0212-BEYONDTRUST_KR.md) |  |
 | 02.11 | Outlook 추가 기능 AgreeTo 탈취 피싱 (여러 나라) | 해외 | 낮음 | 협력사·클라우드 경유 | [INC-2026-0211-AGREETO-OUTLOOK-ADDIN](global/INC-2026-0211-AGREETO-OUTLOOK-ADDIN_KR.md) |  |
-| 02.09 | SmarterTools (미국) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-0209-SMARTERTOOLS](global/INC-2026-0209-SMARTERTOOLS_KR.md) |  |
 | 02.09 | 싱가포르 통신 4사 Singtel·StarHub·M1·SIMBA (싱가포르) | 해외 | 높음 | 웹·API 직접 공략 | [INC-2026-0209-SG-TELCOS-UNC3886](global/INC-2026-0209-SG-TELCOS-UNC3886_KR.md) |  |
 | 02.06 | GEX(ジェックス) (일본) | 해외 | 미상 | 미공개 | [INC-2026-0206-GEX](global/INC-2026-0206-GEX_KR.md) |  |
 | 02.06 | Flickr (미국) | 해외 | 중간 | 협력사·클라우드 경유 | [INC-2026-0206-FLICKR](global/INC-2026-0206-FLICKR_KR.md) |  |
@@ -1149,6 +1148,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 02.04 | 피에스테크놀러지 (Pure Surface Technology, ULVAC 한국 자회사) | 국내 | 미상 | 미공개 | [INC-2026-0204-PURE-SURFACE-TECH](Korea/INC-2026-0204-PURE-SURFACE-TECH_KR.md) |  |
 | 02.04 | Conpet (루마니아) | 해외 | 미상 | 미공개 | [INC-2026-0204-CONPET](global/INC-2026-0204-CONPET_KR.md) |  |
 | 02.03 | 로마 사피엔차 대학교 (이탈리아) | 해외 | 미상 | 미공개 | [INC-2026-0203-SAPIENZA](global/INC-2026-0203-SAPIENZA_KR.md) |  |
+| 02.03 | SmarterTools (미국) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-0209-SMARTERTOOLS](global/INC-2026-0209-SMARTERTOOLS_KR.md) |  |
 | 01.30 | 서울시설공단 (공공자전거 따릉이) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-0130-SEOUL-BIKE-DDAREUNGI](Korea/INC-2026-0130-SEOUL-BIKE-DDAREUNGI_KR.md) |  |
 | 01.29 | 강원대학교병원 | 국내 | 미상 | 미공개 | [INC-2026-0129-KNUH-GANGWON](Korea/INC-2026-0129-KNUH-GANGWON_KR.md) |  |
 | 01.29 | Ivanti EPMM 제로데이 CVE-2026-1281·1340 (여러 나라) | 해외 | 높음 | 웹·API 직접 공략 | [INC-2026-0129-IVANTI-EPMM](global/INC-2026-0129-IVANTI-EPMM_KR.md) |  |

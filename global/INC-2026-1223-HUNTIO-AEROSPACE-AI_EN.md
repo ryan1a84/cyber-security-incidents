@@ -7,8 +7,8 @@
 | Incident ID | INC-2026-1223-HUNTIO-AEROSPACE-AI |
 | Target | AI-assisted campaign against aerospace and defense firms (USA, Europe) |
 | Category | Overseas |
-| Occurred | 2026.10 to 11 |
-| Disclosed | 12.23 |
+| Occurred | 2026.7 to 11 |
+| Disclosed | 12.21 |
 | Type | Intrusion campaign |
 | Damage | 130+ firms targeted, admin access on 138 Artifactory servers |
 | Cause | AI agents attacking package repositories and exposed services |
@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Authentication/authorization (inferred) |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-27 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
@@ -30,7 +30,8 @@
 
 - Reconnaissance, exploitation, probing of AI services and collection were split across servers, with agents on DeepSeek and Grok models running most steps. [Reported] ([SecurityWeek, AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe (2026.12)](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/))
 - A human only set target lists and scope. The report does not say how Artifactory admin access was obtained. [Reported] ([SecurityWeek, AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe (2026.12)](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/))
-- Where we looked: SecurityWeek, reports citing Hunt.io.
+- The mass Artifactory sweep took place on July 30 and 31. The figures of 320 tested and 138 with admin access come from the operator's own report. [Reported] ([Hunt.io, Autonomous AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers (2026.12.21)](https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers))
+- Where we looked: Hunt.io analysis, SecurityWeek.
 
 ## 3. Prevention Checkpoints
 
@@ -40,6 +41,7 @@
 ## References
 
 - SecurityWeek, AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe (2026.12.23): https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/
+- Hunt.io, Autonomous AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers (2026.12.21): https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

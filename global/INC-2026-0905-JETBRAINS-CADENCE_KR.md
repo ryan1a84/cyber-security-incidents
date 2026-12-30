@@ -8,7 +8,7 @@
 | 대상 | JetBrains Cadence (체코) |
 | 구분 | 해외 |
 | 발생일 | 8.8 |
-| 공개일 | 9.5 |
+| 공개일 | 8.28 |
 | 유형 | 정보 유출 |
 | 피해 | 사용자 정보·AWS 자격증명·서버 전체 백업 유출 |
 | 원인 | KEV 등재 TeamCity 취약점 미패치 서버 공략 |
@@ -18,11 +18,11 @@
 | 무너진 통제 (실무 관점) | 패치 |
 | ATT&CK 초기 침투 | T1190 Exploit Public-Facing Application (추정) |
 | 근거 | [국외(공식·보도)] |
-| 기록 기준일 | 2026-12-16 |
+| 기록 기준일 | 2026-12-30 |
 
 ## 1. 사건 개요
 
-- Cadence는 PyCharm 플러그인으로 클라우드 GPU 작업을 돌리는 JetBrains 호스팅 서비스입니다. 8월 8~24일 침해가 있었고, JetBrains는 사용자에게 Cadence 실행에 쓴 비밀값을 모두 교체하라고 안내했습니다 [공식]. 공개일은 확인된 첫 보도(9.5) 기준이며 회사 첫 공지일은 확인하지 못했습니다.
+- Cadence는 PyCharm 플러그인으로 클라우드 GPU 작업을 돌리는 JetBrains 호스팅 서비스입니다. 8월 8~24일 침해가 있었고, JetBrains는 8월 28일 이를 공개하며 사용자에게 Cadence 실행에 쓴 비밀값을 모두 교체하라고 안내했습니다 [공식].
 
 ## 2. 공격 기법
 
@@ -40,6 +40,7 @@
 ## 참고 자료
 
 - The Hacker News, Attackers breached JetBrains Cadence (2026.9.5): https://thehackernews.com/2026/09/attackers-breached-jetbrains-cadence.html
+- JetBrains, Security Incident Affecting JetBrains Cadence (2026.8.28, 9.3 갱신): https://blog.jetbrains.com/pycharm/2026/08/cadence-security-incident-august-2026/
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 5장·부록 C

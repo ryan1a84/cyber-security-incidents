@@ -91,16 +91,16 @@ Low attack cost with large impact: **32**. Low = unauthenticated lookup, brute f
 | Control: Assets/data (share of known) | 12 (5%) | 24 (6%) |
 | Control: Distribution integrity (share of known) | 2 (1%) | 27 (7%) |
 | Control: Availability (share of known) | 2 (1%) | 7 (2%) |
-| Attack cost Low | 150 (33%) | 145 (20%) |
+| Attack cost Low | 150 (33%) | 146 (21%) |
 | Attack cost Medium | 82 (18%) | 195 (27%) |
-| Attack cost High | 5 (1%) | 25 (4%) |
+| Attack cost High | 5 (1%) | 24 (3%) |
 | Attack cost Unknown | 223 (48%) | 345 (49%) |
-| Low cost with large impact | 32 | 80 |
+| Low cost with large impact | 32 | 81 |
 | Large impact | 97 (21%) | 378 (53%) |
 | Ransomware | 25 (5%) | 76 (11%) |
 | Chain mark (one breach, many victims) | - | 151 (21%) |
 | Median days from occurrence to disclosure | 3.5 days | 4 days |
-| └ Incidents with an exact occurrence date | 308 | 324 |
+| └ Incidents with an exact occurrence date | 308 | 326 |
 | Disclosed within 30 days | 91% | 86% |
 | Disclosed after 180 days | 2% | 4% |
 

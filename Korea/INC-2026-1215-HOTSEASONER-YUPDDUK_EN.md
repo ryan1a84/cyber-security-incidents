@@ -29,7 +29,7 @@
 ## 2. Attack Techniques
 
 - The company believes an IIS web server flaw was used. Details are under investigation. [Reported] ([Naeoe Economic TV, possible Yupdduk data leak (2026.12.29)](https://www.nbntv.co.kr/news/articleView.html?idxno=4029895))
-- Attacks on the IIS flaw NemesIIS (CVE-2026-142748) spread in December. Whether it is the same flaw is undisclosed. [Inferred]
+- Attacks on NemesIIS (CVE-2026-142748), a .NET Framework flaw that hits IIS servers, spread in December. Whether it is the same flaw is undisclosed. [Inferred]
 - Where we looked: Naeoe Economic TV, Boannews.
 
 ## 3. Prevention Checkpoints

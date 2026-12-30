@@ -1,6 +1,6 @@
 # [Incident Record] European government agencies Ivanti EPMM breach (Netherlands, EU, Finland)
 
-> Summary: Government employees' names and work contact info, up to 50,000 people. Exploitation of Ivanti EPMM zero-days (CVE-2026-1281, 1340).
+> Summary: Government employees' names and work contact info, up to 50,000 people. Exploitation of Ivanti EPMM zero-days (CVE-2026-1281 and others).
 
 | Field | Value |
 |---|---|
@@ -11,14 +11,14 @@
 | Disclosed | 2.6 |
 | Type | Vulnerability exploitation |
 | Damage | Government employees' names and work contact info, up to 50,000 people |
-| Cause | Exploitation of Ivanti EPMM zero-days (CVE-2026-1281, 1340) |
+| Cause | Exploitation of Ivanti EPMM zero-days (CVE-2026-1281 and others) |
 | Impact Scale | Medium |
 | Attack Cost | High |
 | Initial Access Path (attacker view) | Direct web/API attack |
 | Failed Control (practitioner view) | Patching |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred) |
 | Evidence | [Overseas (Official/Reported)] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
@@ -27,6 +27,7 @@
 ## 2. Attack Techniques
 
 - CVE-2026-1281 and CVE-2026-1340 are CVSS 9.8 vulnerabilities allowing unauthenticated remote code execution, exploited as zero-days before the January 29 patch. [Reported] ([The Hacker News, Dutch Authorities Confirm Ivanti Zero-Day Exploit (2026.2)](https://thehackernews.com/2026/02/dutch-authorities-confirm-ivanti-zero.html))
+- At disclosure, only CVE-2026-1281 was confirmed as exploited as a zero-day. Whether CVE-2026-1340 had been exploited was unclear at the time, and CISA added it to KEV only on April 8. [Reported] ([Rapid7, Critical Ivanti EPMM zero-day exploited in the wild (2026.1.30)](https://rapid7.com/blog/post/etr-critical-ivanti-endpoint-manager-mobile-epmm-zero-day-exploited-in-the-wild-eitw-cve-2026-1281-1340), [Cybersecurity Dive, CISA adds second critical flaw in Ivanti EPMM to KEV (2026.4)](https://cybersecuritydive.com/news/cisa-second-critical-flaw-ivanti-epmm-exploited/817080))
 - The Dutch AP and Council for the Judiciary confirmed the damage in a report to parliament on February 6; employees' names, work emails, and phone numbers were exposed. [Official] ([The Hacker News, Dutch Authorities Confirm Ivanti Zero-Day Exploit (2026.2)](https://thehackernews.com/2026/02/dutch-authorities-confirm-ivanti-zero.html))
 - The European Commission found traces of the attack on its central MDM, blocked it within 9 hours, and said no devices were infected. [Official] ([The Hacker News, Dutch Authorities Confirm Ivanti Zero-Day Exploit (2026.2)](https://thehackernews.com/2026/02/dutch-authorities-confirm-ivanti-zero.html))
 - Valtori confirmed the breach on January 30 and said that because deleted data was only 'marked as deleted' and actually retained, information on all agencies that had used the service may have been exposed. [Reported] ([The Hacker News, Dutch Authorities Confirm Ivanti Zero-Day Exploit (2026.2)](https://thehackernews.com/2026/02/dutch-authorities-confirm-ivanti-zero.html))
@@ -41,6 +42,8 @@
 ## References
 
 - The Hacker News, Dutch Authorities Confirm Ivanti Zero-Day Exploit (2026.2): https://thehackernews.com/2026/02/dutch-authorities-confirm-ivanti-zero.html
+- Rapid7, Critical Ivanti EPMM zero-day exploited in the wild (2026.1.30): https://rapid7.com/blog/post/etr-critical-ivanti-endpoint-manager-mobile-epmm-zero-day-exploited-in-the-wild-eitw-cve-2026-1281-1340
+- Cybersecurity Dive, CISA adds second critical flaw in Ivanti EPMM to KEV (2026.4): https://cybersecuritydive.com/news/cisa-second-critical-flaw-ivanti-epmm-exploited/817080
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

@@ -7,8 +7,8 @@
 | 사고 ID | INC-2026-1223-HUNTIO-AEROSPACE-AI |
 | 대상 | 항공우주·방산 기업 대상 AI 공격 캠페인 (미국·유럽) |
 | 구분 | 해외 |
-| 발생일 | 2026.10~11 |
-| 공개일 | 12.23 |
+| 발생일 | 2026.7~11 |
+| 공개일 | 12.21 |
 | 유형 | 침해 캠페인 |
 | 피해 | 130여 곳 표적, Artifactory 138대 관리자 권한 탈취 |
 | 원인 | AI 에이전트로 소프트웨어 저장소·외부 노출 서비스 공략 |
@@ -18,7 +18,7 @@
 | 무너진 통제 (실무 관점) | 인증·인가 (추정) |
 | ATT&CK 초기 침투 | T1190 Exploit Public-Facing Application (추정 매핑) |
 | 근거 | [보도] |
-| 기록 기준일 | 2026-12-27 |
+| 기록 기준일 | 2026-12-30 |
 
 ## 1. 사건 개요
 
@@ -30,7 +30,8 @@
 
 - 정찰, 취약점 공격, AI 서비스 탐색, 정보 정리를 서버별로 나눠 맡겼고, DeepSeek·Grok 모델을 쓰는 AI 에이전트가 대부분의 작업을 실행했습니다. [보도] ([SecurityWeek, AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe (2026.12)](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/))
 - 사람은 표적 목록과 범위만 정했습니다. Artifactory 관리자 권한을 얻은 구체적인 방법은 보도에 나오지 않았습니다. [보도] ([SecurityWeek, AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe (2026.12)](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/))
-- 찾아본 곳: SecurityWeek, Hunt.io 분석 인용 보도.
+- Artifactory 대량 점검은 7월 30~31일에 이뤄졌습니다. 320대 시험·138대 관리자 권한은 공격자 자신의 보고서에 나온 집계입니다. [보도] ([Hunt.io, Autonomous AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers (2026.12.21)](https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers))
+- 찾아본 곳: Hunt.io 분석 원문, SecurityWeek.
 
 ## 3. 재발 방지 점검 포인트
 
@@ -40,6 +41,7 @@
 ## 참고 자료
 
 - SecurityWeek, AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe (2026.12.23): https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/
+- Hunt.io, Autonomous AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers (2026.12.21): https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 5장·부록 C

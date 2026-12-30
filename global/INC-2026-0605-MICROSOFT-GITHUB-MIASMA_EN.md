@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Accounts/keys/sessions (inferred) |
 | ATT&CK Initial Access | T1078 Valid Accounts (inferred mapping) |
 | Evidence | [Overseas (Official/Reported)] |
-| Record Date | 2026-12-16 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
@@ -31,6 +31,7 @@
 - The affected repositories were 73 across 4 organizations (Azure, Azure-Samples, Microsoft, MicrosoftDocs), many in the durabletask family. [Reported] ([The Hacker News, Miasma worm hits 73 Microsoft GitHub repositories (2026.6)](https://thehackernews.com/2026/06/miasma-worm-hits-73-microsoft-github.html))
 - A single commit added 5 files, such as `.claude/settings.json`, `.gemini/settings.json`, `.cursor/rules/setup.mdc` and `.vscode/tasks.json`, so the code ran when development tools opened. [Reported] ([The Hacker News, Miasma worm hits 73 Microsoft GitHub repositories (2026.6)](https://thehackernews.com/2026/06/miasma-worm-hits-73-microsoft-github.html))
 - A contributor account used in the May compromise was used again, raising the possibility that not all credentials were rotated after May 19. [Inferred] ([The Hacker News, Miasma worm hits 73 Microsoft GitHub repositories (2026.6)](https://thehackernews.com/2026/06/miasma-worm-hits-73-microsoft-github.html))
+- SafeDep found that the durabletask repository commit was pushed with a personal access token (PAT) stolen from a real Microsoft contributor and backdated to 2020. [Reported] ([SafeDep, Miasma Worm Targets AI Coding Agents via GitHub Repos (2026.6.5)](https://safedep.io/miasma-worm-ai-coding-agent-config-injection/))
 - Stolen secrets were uploaded to public repositories with descriptions such as "Miasma: The Spreading Blight". [Reported] ([The Hacker News, Miasma worm hits 73 Microsoft GitHub repositories (2026.6)](https://thehackernews.com/2026/06/miasma-worm-hits-73-microsoft-github.html))
 
 ## 3. Prevention Checkpoints
@@ -42,6 +43,7 @@
 ## References
 
 - The Hacker News, Miasma worm hits 73 Microsoft GitHub repositories (2026.6.6): https://thehackernews.com/2026/06/miasma-worm-hits-73-microsoft-github.html
+- SafeDep, Miasma Worm Targets AI Coding Agents via GitHub Repos (2026.6.5): https://safedep.io/miasma-worm-ai-coding-agent-config-injection/
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

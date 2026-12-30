@@ -1,6 +1,6 @@
 # [Incident Record] Rapides Parish Sheriff's Office (Louisiana, USA)
 
-> Summary: Inmate lookup site offline, no spread to other servers. Unauthenticated NemesIIS flaw in Microsoft IIS exploited.
+> Summary: Inmate lookup site offline, no spread to other servers. Unauthenticated exploitation of NemesIIS, a .NET Framework flaw on IIS servers.
 
 | Field | Value |
 |---|---|
@@ -11,14 +11,14 @@
 | Disclosed | 12.15 |
 | Type | Unauthorized access |
 | Damage | Inmate lookup site offline, no spread to other servers |
-| Cause | Unauthenticated NemesIIS flaw in Microsoft IIS exploited |
+| Cause | Unauthenticated exploitation of NemesIIS, a .NET Framework flaw on IIS servers |
 | Impact Scale | Small |
 | Attack Cost | Low |
 | Initial Access Path (attacker view) | Direct web/API attack |
 | Failed Control (practitioner view) | Patching |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-27 |
+| Record Date | 2026-12-30 |
 
 ## 1. Incident Overview
 
