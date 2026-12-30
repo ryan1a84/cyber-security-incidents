@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <title>2026 보안사고 기록 검색</title>
-<meta name="description" content="2026년 국내·해외 보안사고를 업체명, 침투 경로, 공격 비용, 공개 월로 찾아보는 검색 페이지">
+<meta name="description" content="2026년 국내·해외 보안사고와 IOC, CVE, 탐지 포인트를 찾아보는 검색 페이지">
 <meta property="og:title" content="2026 보안사고 기록 검색">
-<meta property="og:description" content="업체명, 침투 경로, 공격 비용으로 찾는 국내·해외 보안사고 기록">
+<meta property="og:description" content="국내·해외 보안사고 기록과 IOC, CVE, 탐지 포인트 검색">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:,">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no,url=no">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -20,7 +21,7 @@
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
-button,input{font:inherit;color:inherit}
+button,input,select{font:inherit;color:inherit}
 button{cursor:pointer;background:none;border:0;padding:0}
 :focus-visible{outline:3px solid var(--web);outline-offset:2px}
 a{color:inherit;text-underline-offset:3px}
@@ -30,6 +31,9 @@ header{background:var(--head)}
 header .wrap{padding-block:20px 16px;display:grid;gap:14px}
 h1{margin:0;font-size:clamp(25px,4.4vw,40px);line-height:1.1;font-weight:750;letter-spacing:-.02em}
 header p{margin:4px 0 0;font-size:15px}
+.nav{display:grid;grid-template-columns:1.25fr .8fr .8fr 1.35fr;border-bottom:2px solid var(--ink)}
+.nav a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:6px 6px 0 0;font-weight:600;text-decoration:none;white-space:nowrap}
+.nav [aria-current]{background:var(--key);color:var(--onkey);font-weight:750}
 .find{display:flex;align-items:center;background:var(--bg);border:2px solid var(--ink);border-radius:6px}
 .find input{flex:1;height:50px;padding:0 14px;border:0;background:none;font-size:17px;outline:0;border-radius:6px;-webkit-appearance:none;appearance:none}
 .find:focus-within{outline:3px solid var(--web);outline-offset:2px}
@@ -120,45 +124,72 @@ dt{color:var(--mute)}dd{margin:0}
 .empty{padding:28px 0;display:grid;gap:10px;justify-items:start}.empty p{margin:0}
 .empty b{font-size:19px}
 
+.fld{display:grid;gap:6px;margin-top:12px;font-size:14px;color:var(--mute)}
+.fld select{width:100%;height:48px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font-size:16px}
+.side .scope{margin-top:12px;grid-template-columns:repeat(auto-fit,minmax(74px,1fr))}
+.side .scope button{border-color:var(--line)}.side .scope [aria-pressed=true]{border-color:var(--key)}
+.side p{margin:0 0 6px;font-size:15px}
+a.tool{display:inline-flex;align-items:center;text-decoration:none}
+.grp a{text-decoration:underline}.grp small{font-size:14px;font-weight:450;color:var(--mute);white-space:nowrap}
+.io{padding:12px 0;border-bottom:1px solid var(--line);display:grid;gap:6px;font-size:15px}
+.iv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start}
+.iv code{font:15px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere;word-break:break-all;padding-top:10px}
+.io .tg{margin:0}.io p{margin:0}
+.io .src{color:var(--mute);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cs{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px;font-size:15px}
+.cs li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:start}
+.cs a{color:var(--mute);font-size:14px}
+.rel{margin-top:14px;font-size:15px}.rel:empty{display:none}
+.rel b{display:block;margin-bottom:6px}
+.rel span{display:flex;flex-wrap:wrap;gap:8px}
+.rel a{border-color:var(--ink)}
+
 footer{background:var(--soft);border-top:1px solid var(--line);font-size:15px}
 footer .wrap{padding-block:24px 36px;display:grid;gap:20px}
 footer h2{font-size:16px;margin:0 0 6px}footer p{margin:0 0 6px;max-width:70ch}
 footer dl{grid-template-columns:120px 1fr;margin-bottom:8px}
 @media(max-width:899px){
 #fold{display:block}
-.folded .fbody{display:none}
+.folded .fbody,.brief #vhint{display:none}
 .jump{display:block;position:fixed;z-index:3;left:16px;right:16px;bottom:14px;min-height:52px;border-radius:8px;background:var(--key);color:var(--onkey);font-weight:700;box-shadow:0 2px 12px rgb(0 0 0/.3)}
 }
 @media(max-width:380px){.acts .tool{padding:0 9px}.mx .row{padding:4px;gap:5px;font-size:13px}}
 @media(min-width:900px){
 header .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:end;padding-block:30px 24px;column-gap:40px}
-.scope{grid-column:2}.scope button{min-height:46px}
+.nav{grid-column:1/-1;grid-template-columns:repeat(4,max-content)}.nav a{padding:0 24px}
+header .find,header .scope{grid-column:2}.scope button{min-height:46px}
+header .wrap>div:not([class]){grid-column:1}
 main{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;padding-top:22px;align-items:start}
 .side{position:sticky;top:12px}
 .mx>*{min-height:60px}.mx .row,.mx .col{font-size:15px}.mx .row{padding-inline:10px;gap:8px}
 .mo button{--h:60px}
 .it>button{grid-template-columns:62px 1fr}
 .it>button:hover .n{text-decoration:underline;text-underline-offset:4px}
-.it.open .more{padding-left:70px}
+.it.open .more{padding-left:70px}.nav a:hover{text-decoration:underline;text-underline-offset:5px}
 footer .wrap{grid-template-columns:5fr 7fr;gap:40px}
 }
 </style>
 </head>
 <body>
 <header><div class="wrap">
+  <nav class="nav" id="nav" aria-label="메뉴"><a href="#s" data-go="inc">사고 검색</a><a href="#ioc" data-go="ioc">IOC</a><a href="#cve" data-go="cve">CVE</a><a href="#detect" data-go="detect">탐지 포인트</a></nav>
   <div>
     <h1>2026 보안사고 기록 검색</h1>
     <!-- 기준일은 README와 같은 표시라 make_stats.py가 채울 수 있음 -->
     <p><span id="total">기록을 불러오는 중</span> · 기준일 <!--n:date-->2026-12-30<!--/n--></p>
   </div>
-  <div class="find" role="search">
+  <div class="find" role="search" data-v="inc">
     <input id="q" type="search" placeholder="업체·서비스·위탁사 이름" aria-label="업체, 서비스, 위탁사 이름으로 검색" autocomplete="off" spellcheck="false" enterkeyhint="search">
     <button id="qx" type="button" hidden>지우기</button>
   </div>
-  <div class="scope" id="scope" role="group" aria-label="지역과 게임사"></div>
+  <div class="scope" id="scope" role="group" aria-label="지역과 게임사" data-v="inc"></div>
+  <div class="find" role="search" data-v="data" hidden>
+    <input id="vq" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+    <button id="vqx" type="button" hidden>지우기</button>
+  </div>
 </div></header>
 
-<main class="wrap">
+<main class="wrap" data-v="inc">
   <section class="side" id="side" aria-label="필터">
     <div class="bar">
       <h2>침투 경로 × 공격 비용</h2>
@@ -192,7 +223,33 @@ footer .wrap{grid-template-columns:5fr 7fr;gap:40px}
     <button type="button" class="next" id="next" hidden></button>
   </section>
 </main>
-<button type="button" class="jump" id="jump" hidden></button>
+<div data-v="inc"><button type="button" class="jump" id="jump" hidden></button></div>
+
+<!-- IOC·CVE·탐지 포인트: detection/ 파일을 그때그때 읽어 그림 -->
+<main class="wrap" data-v="data" hidden>
+  <section class="side" id="vside" aria-label="안내와 거르기">
+    <div id="vhint"></div>
+    <div class="scope" id="vseg" role="group" aria-label="거르기"></div>
+    <label class="fld" id="vfld"><span id="vlab"></span><select id="vsel"></select></label>
+  </section>
+  <section aria-label="자료 목록">
+    <div class="top">
+      <div class="bar">
+        <p class="count" id="vcount" aria-live="polite"></p>
+        <span class="acts">
+          <button type="button" class="tool" id="vreset" hidden>초기화</button>
+          <button type="button" class="tool" id="vshare">링크 복사</button>
+        </span>
+      </div>
+      <div class="chips" id="vchips"></div>
+      <p id="vsay" class="hint" role="status" hidden></p>
+      <label class="link" id="vmanual" hidden>자동 복사가 막혀 있어요. 아래 내용을 직접 복사하세요.<input id="vmanualv" readonly></label>
+    </div>
+    <p class="hint" id="vnote" hidden></p>
+    <ol id="vlist"></ol>
+    <button type="button" class="next" id="vnext" hidden></button>
+  </section>
+</main>
 
 <footer><div class="wrap">
   <div>
@@ -231,7 +288,7 @@ const num = n => n.toLocaleString('ko-KR');
 const norm = s => String(s ?? '').normalize('NFC').toLowerCase().replace(/[\s\-_·.,()'"&]/g, '');
 const EST = /\s*\(추정\)\s*$/;
 
-let rows = [], shown = PAGE, open = '';
+let rows = [], shown = PAGE, open = '', view = 'inc';
 const fresh = () => ({q:'', r:'', g:false, x:false, p:new Set(), c:new Set(), m:new Set()});
 let st = fresh();
 
@@ -240,7 +297,7 @@ function prep(r, i) {
   const [mm, dd] = r.pub.split('.').map(Number);
   const pi = PATHS.findIndex(p => p[0] === r.path.replace(EST, ''));
   const ci = COSTS.indexOf(r.attack_cost.replace(EST, ''));
-  return {...r, i, mm, day: mm*100 + dd, date: String(mm).padStart(2,'0') + '.' + String(dd).padStart(2,'0'),
+  return {...r, name:plain(r.name), damage:plain(r.damage), cause:plain(r.cause), i, mm, day: mm*100 + dd, date: String(mm).padStart(2,'0') + '.' + String(dd).padStart(2,'0'),
     pi: pi < 0 ? 3 : pi, ci: ci < 0 ? 3 : ci, pe: EST.test(r.path), ce: EST.test(r.attack_cost),
     kr: r.kind.startsWith('국내'), game: r.kind.includes('게임'),
     claim: /주장/.test(r.damage + r.cause + r.evidence),
@@ -324,6 +381,7 @@ function detail(r, raw) {
   const f = REPO + r.file.split('/').map(encodeURIComponent).join('/');
   return `<div class="more"><dl>${d.map(([a,b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>
 ${r.claim ? '<p class="warn"><span class="k say">주장 포함</span> 위 내용에 확인되지 않은 주장이 섞여 있습니다. 기록의 근거 태그를 확인하세요.</p>' : ''}
+<div class="rel" data-rel="${esc(r.id)}">${rel(r.id)}</div>
 <div class="go"><a href="${esc(f)}">GitHub 기록 보기</a><a href="${esc(f.replace('_KR.md','_EN.md'))}">English</a>${r.deep ? `<a href="${esc(REPO + 'deep/' + r.id + '_DEEP_KR.md')}">심층 분석</a>` : ''}<button type="button" data-copy="link">이 건 링크 복사</button><button type="button" data-copy="cite">출처 문구 복사</button></div></div>`;
 }
 
@@ -387,6 +445,7 @@ function draw() {
   $('list').innerHTML = out;
   const left = list.length - shown;
   $('next').hidden = left <= 0; $('next').textContent = `${num(Math.min(PAGE, left))}건 더 보기 (남은 ${num(left)}건)`;
+  fillRel();
 }
 function redraw(keep) {               // 누른 버튼에 포커스 유지
   const id = document.activeElement?.id;
@@ -405,10 +464,11 @@ function fold() {
 
 // ── 복사 ──
 let tick;
-function say(t) { $('say').textContent = t; clearTimeout(tick); tick = setTimeout(() => $('say').textContent = '', 3000); }
+const at = id => $(view === 'inc' ? id : 'v' + id);      // 지금 보는 화면의 안내 자리
+function say(t) { const el = at('say'); el.textContent = t; el.hidden = !t; clearTimeout(tick); tick = setTimeout(() => { el.textContent = ''; el.hidden = true; }, 3000); }
 function copy(text, done, btn) {
-  const ok = () => { $('manual').hidden = true; say(done); if (btn) { const o = btn.dataset.t ??= btn.textContent; btn.textContent = '복사했어요'; setTimeout(() => btn.textContent = o, 1800); } };
-  const no = () => { $('manual').hidden = false; $('manualv').value = text; $('manualv').focus(); $('manualv').select(); };
+  const ok = () => { at('manual').hidden = true; say(done); if (btn) { const o = btn.dataset.t ??= btn.textContent; btn.textContent = '복사했어요'; setTimeout(() => btn.textContent = o, 1800); } };
+  const no = () => { at('manual').hidden = false; const v = at('manualv'); v.value = text; v.focus(); v.select(); };
   try { navigator.clipboard.writeText(text).then(ok, no); } catch { no(); }
 }
 
@@ -461,10 +521,248 @@ $('list').addEventListener('click', e => {
     const nu = t.content.firstElementChild; el.replaceWith(nu);
     if (el === li) nu.querySelector('button').focus({preventScroll:true});
   });
+  fillRel();
 });
-addEventListener('hashchange', () => { if (cur() === mine) return; mine = null; decode(cur()); start(); });
+// ── 점검·탐지 자료(IOC·CVE·탐지 포인트) ──
+// 주소: #ioc, #cve, #detect. 뒤에 /사고 ID, /q<글자 코드>, /f<거르기>, /t-<종류>, /<CVE 번호·항목 번호>
+const VIEW = /^(ioc|cve|detect)(?:\/(.*))?$/;
+const FILES = {ioc:'detection/ioc.csv', cve:'detection/cve.csv', map:'detection/detection_map.csv', points:'detection/DETECTION.md'};
+const TYPES = {sha256:'SHA-256', sha1:'SHA-1', md5:'MD5', ipv4:'IP', ipv6:'IPv6', cidr:'IP 대역', domain:'도메인', url:'URL', email:'이메일', package:'패키지', 'ide-extension':'IDE 확장', 'git-commit':'Git 커밋', filepath:'파일 경로', filename:'파일 이름', 'file-extension':'파일 확장자', string:'문자열', wallet:'지갑 주소', account:'계정 이름', useragent:'User-Agent', 'http-header':'HTTP 헤더', registry:'레지스트리', mutex:'뮤텍스', ja3:'JA3', ja4:'JA4', hassh:'HASSH', 'tls-cert-sha256':'인증서 지문'};
+const USES = ['차단 검토','조사','패턴'];
+const gh = (path, t) => `<a href="${esc(REPO + 'detection/' + path)}">${t}</a>`;
+const VIEWS = {
+  ioc: {name:'IOC', unit:'행', needs:['ioc'], ph:'값·사고·용도로 찾기', segs:['전체', ...USES], lab:'종류',
+    hint:`<p>주소는 무해화해 표시하고, 복사해도 같은 값입니다. 접속하지 마세요.</p><p><b>차단 검토</b>도 자사 로그에서 먼저 확인하세요. 90일 지난 IP와 오탐 위험이 있는 값은 <b>조사</b>입니다.</p><p><a href="detection/ioc.csv" download>CSV 받기</a> · ${gh('README.md', '쓰는 법')}</p>`},
+  cve: {name:'CVE', unit:'종', needs:['cve'], ph:'제품·CVE 번호·사고로 찾기', segs:['전체','랜섬웨어 악용','인증 불필요'],
+    hint:`<p>사고에 쓰인 취약점과 패치 버전입니다. <b>추정</b>은 원문이 그 사고를 이 번호로 확인하지 않은 경우입니다.</p><p><a href="detection/cve.csv" download>CSV 받기</a> · ${gh('CVE.md', '표로 보기')}</p>`},
+  detect: {name:'탐지 포인트', unit:'개', needs:['points','map'], ph:'로그·제품·사고로 찾기', segs:[], lab:'침투 경로',
+    hint:`<p><b>원문</b>은 당국·보안업체가 제시한 방법입니다. <b>제안</b>은 이 저장소가 만든 조건으로, 실제 환경에서 검증하지 않았고 숫자는 시작값입니다.</p><p>${gh('DETECTION.md', '문서로 보기')}</p>`}
+};
+const D = {}, busy = {};
+const freshV = () => ({q:'', i:'', f:0, t:'', one:'', open:new Set(), shown:PAGE});
+let vs = freshV();
 
-function start() { $('q').value = st.q; shown = PAGE; draw(); fold(); }
+function csv(text) {                  // 따옴표 안의 쉼표·줄바꿈까지 읽음. 첫 줄은 칸 이름
+  const out = []; let row = [], s = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c !== '"') s += c; else if (text[i+1] === '"') { s += c; i++; } else q = false; }
+    else if (c === '"') q = true;
+    else if (c === ',') { row.push(s); s = ''; }
+    else if (c === '\n') { row.push(s); out.push(row); row = []; s = ''; }
+    else if (c !== '\r' && c !== '\uFEFF') s += c;
+  }
+  if (s || row.length) { row.push(s); out.push(row); }
+  const head = out.shift() || [];
+  return out.filter(r => r.length === head.length).map(r => Object.fromEntries(head.map((h, i) => [h, r[i]])));
+}
+const plain = s => s.replace(/\\([!-\/:-@\[-`{-~])/g, '$1');      // 마크다운 이스케이프 풀기
+function points(text) {
+  const out = []; let group = '', p = null;
+  for (const l of text.split(/\r?\n/)) {
+    let m;
+    if (/^## /.test(l)) { group = plain(l.slice(3).trim()); p = null; }
+    else if (m = /^### ([A-Z]\d+)\. (.+)$/.exec(l)) out.push(p = {id:m[1], title:plain(m[2]), group, conds:[], ex:[], log:'', fp:'', attack:''});
+    else if (!p) continue;
+    else if (m = /^- \[(원문|제안)\] (.+)$/.exec(l)) {
+      const k = /^(.+) \(\[(.+)\]\((https?:\/\/\S+)\)\)$/.exec(m[2]);
+      p.conds.push({kind:m[1], text:plain(k ? k[1] : m[2]), src:k ? plain(k[2]) : '', url:k ? k[3] : ''});
+    }
+    else if (m = /^- \*\*(.+?):\*\* (.+)$/.exec(l)) {
+      if (m[1] === '로그') p.log = plain(m[2]);
+      else if (m[1] === '오탐 줄이기') p.fp = plain(m[2]);
+      else if (m[1] === 'ATT&CK') p.attack = plain(m[2]);
+      else if (m[1] === '사고 예') p.ex = [...m[2].matchAll(/\/(INC-[A-Z0-9-]+)_KR\.md\)/g)].map(x => x[1]);
+    }
+  }
+  return out;
+}
+const ids = s => (s || '').split(';').map(x => x.trim()).filter(Boolean);
+const READ = {
+  ioc: t => csv(t).map(x => ({...x, ids:ids(x.incident_id)})),
+  cve: t => csv(t).map(x => ({...x, ids:ids(x.incident_ids), guess:ids(x.incident_ids_inferred)})),
+  map: t => new Map(csv(t).map(x => [x.incident_id, {pts:ids(x.detection_ids), basis:x.basis}])),
+  points
+};
+const need = k => busy[k] ??= fetch(FILES[k]).then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+  .then(t => { const d = READ[k](t); if (!(d.size ?? d.length)) throw new Error('empty'); D[k] = d; }).catch(e => { delete busy[k]; throw e; });
+const load4 = v => Promise.all(VIEWS[v].needs.map(need));
+
+// 사고 상세에 붙는 이동 버튼
+function rel(id) {
+  if (!D.ioc || !D.cve || !D.map) return '연결된 자료를 확인하는 중';
+  const a = D.ioc.filter(x => x.ids.includes(id)), sure = D.cve.filter(x => x.ids.includes(id)).length, guess = D.cve.filter(x => x.guess.includes(id)).length, m = D.map.get(id);
+  const b = [];
+  if (a.length) b.push(['ioc', `IOC ${num(a.length)}행${a.every(x => x.relation === '연관 추정') ? ' (연관 추정)' : ''}`]);
+  if (sure + guess) b.push(['cve', `CVE ${sure + guess}종${guess ? sure ? ` (추정 ${guess})` : ' (추정)' : ''}`]);
+  if (m?.pts.length) b.push(['detect', `${/^경로/.test(m.basis) ? '공통 ' : ''}탐지 포인트 ${m.pts.length}개`]);
+  return b.length ? `<b>연결된 점검·탐지 자료</b><span>${b.map(([v,t]) => `<a class="tool" href="#${v}/${esc(id)}">${t}</a>`).join('')}</span>` : '';
+}
+function fillRel() {
+  const put = f => document.querySelectorAll('[data-rel]').forEach(el => el.innerHTML = f(el.dataset.rel));
+  if (!document.querySelector('[data-rel]') || (D.ioc && D.cve && D.map)) return;
+  Promise.all(['ioc','cve','map'].map(need)).then(() => put(rel), () => put(() => '연결된 자료를 불러오지 못했습니다. 상세를 닫았다가 다시 열어 주세요.'));
+}
+
+const refang = s => s.replace(/\[(.)\]/g, '$1').replace(/hxxp/gi, 'http').toLowerCase();
+const rowOf = id => rows.find(r => r.id === id);
+const nameOf = id => rowOf(id)?.name || id;
+const incLink = id => rowOf(id) ? `<a href="#${esc(id)}">${esc(nameOf(id))}</a>` : esc(id);
+const day = d => d.slice(5).replace('-', '.');
+const out = (url, t) => /^https?:\/\//.test(url) ? `<a href="${esc(url)}" rel="noopener">${esc(t)}</a>` : esc(t);
+function hay(x) {                     // 찾을 글자 모음은 한 번만 만듦
+  if (x.hay) return x.hay;
+  const linked = view === 'detect' ? x.ex : [...x.ids, ...(x.guess || [])];
+  const text = view === 'ioc' ? [x.value, x.role, TYPES[x.type] || x.type, x.source, x.caution]
+    : view === 'cve' ? [x.cve, x.product, x.vuln_type, x.fixed, x.affected, x.note]
+    : [x.id, x.title, x.group, x.log, x.fp, x.attack, ...x.conds.flatMap(c => [c.text, c.src])];
+  return x.hay = [refang(text.join(' ') + ' ' + linked.join(' ')), norm(linked.map(nameOf).join('|'))];
+}
+const finds = x => vs.q.trim().split(/\s+/).filter(Boolean).every(w => { const h = hay(x), n = norm(w); return h[0].includes(refang(w)) || (n && h[1].includes(n)); });
+const inInc = x => !vs.i || (view === 'detect' ? !!D.map.get(vs.i)?.pts.includes(x.id) : x.ids.includes(vs.i) || !!x.guess?.includes(vs.i));
+const SEG = {ioc:(x, f) => x.use === USES[f-1], cve:(x, f) => f === 1 ? x.ransomware === '확인' : x.auth === '불필요', detect:() => true};
+const kindOf = x => view === 'ioc' ? x.type : x.group;
+
+const Vitem = {
+  ioc: (x, i, list, n) => (i && list[i-1].incident_id === x.incident_id ? '' : `<li class="grp">${day(x.incident_date)} ${x.ids.map(incLink).join(', ')} <small>${num(n[x.incident_id])}행</small></li>`)
+    + `<li class="io"><div class="iv"><code translate="no">${esc(x.value)}</code><button type="button" class="tool" data-val="${esc(x.value)}">복사</button></div>
+<div class="tg"><span class="k${x.use === USES[0] ? ' lo' : x.use === USES[2] ? ' un' : ''}">${esc(x.use)}</span><span>${esc(TYPES[x.type] || x.type)}</span>${x.relation === '사고 직접' ? '' : `<span class="k${/추정/.test(x.relation) ? ' est' : ' un'}">${esc(x.relation)}</span>`}</div>
+<p>${esc(x.role)}</p>${x.caution ? `<p>주의: ${esc(x.caution)}</p>` : ''}<p class="src">[${esc(x.evidence)}] ${out(x.source_url, x.source)}</p></li>`,
+  cve: x => {
+    const inc = x.ids.map(incLink).concat(x.guess.map(g => incLink(g) + ' (추정)')).join(', ');
+    const d = [['패치 버전', esc(x.fixed)], ['영향 버전', esc(x.affected)], ['인증', esc(x.auth)], ['악용 근거', esc(x.exploited_basis)],
+      ['KEV 등재', esc(x.kev_added || '미등재')], ['랜섬웨어', esc(x.ransomware)], ['CVSS', esc(x.cvss || '미확인')], ['관련 사고', inc]];
+    if (x.note) d.push(['참고', esc(x.note)]);
+    return fold4(x.cve, day(x.incident_date), x.product, `${x.cve} · ${x.vuln_type}`,
+      `<span>${esc(x.cve)}</span>${x.ransomware === '확인' ? '<span class="k lo">랜섬웨어 악용</span>' : ''}${x.auth === '불필요' ? '<span class="k">인증 불필요</span>' : ''}${x.ids.length ? '' : '<span class="k est">사고 연결 추정</span>'}`,
+      () => `<dl><dt>유형</dt><dd>${esc(x.vuln_type)}</dd>${d.map(([a,b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>
+<div class="go">${/^https?:/.test(x.vendor_url) ? out(x.vendor_url, '권고·분석 원문') : ''}${out(x.nvd_url, 'NVD')}<button type="button" data-one="${esc(x.cve)}">이 항목 링크 복사</button></div>`);
+  },
+  detect: (x, i, list) => (i && list[i-1].group === x.group ? '' : `<li class="grp">${esc(x.group)}</li>`)
+    + fold4(x.id, x.id, x.title, '', `<span>조건 ${x.conds.length}개${x.conds.some(c => c.kind === '제안') ? `, 이 중 제안 ${x.conds.filter(c => c.kind === '제안').length}개` : ''}</span>`,
+      () => `<ul class="cs">${x.conds.map(c => `<li><span class="k ${c.kind === '원문' ? 'lo' : 'est'}">${c.kind}</span><span>${esc(c.text)}${c.url ? ` ${out(c.url, c.src)}` : ''}</span></li>`).join('')}</ul>
+<dl><dt>로그</dt><dd>${esc(x.log)}</dd><dt>오탐 줄이기</dt><dd>${esc(x.fp)}</dd><dt>ATT&amp;CK</dt><dd>${esc(x.attack)}</dd><dt>사고 예</dt><dd>${x.ex.map(i => `${rowOf(i)?.date || ''} ${incLink(i)}`).join(', ')}</dd></dl>
+<div class="go"><button type="button" data-one="${esc(x.id)}">이 항목 링크 복사</button></div>`)
+};
+function fold4(id, left, title, sub, tags, body) {
+  const on = vs.open.has(id);
+  return `<li class="it${on ? ' open' : ''}" data-id="${esc(id)}"><button type="button" aria-expanded="${on}"><time>${esc(left)}</time><span class="n">${esc(title)}</span>${sub ? `<span class="s">${esc(sub.split(' · ').slice(1).join(' · '))}</span>` : ''}<span class="tg">${tags}</span></button>${on ? `<div class="more">${body()}</div>` : ''}</li>`;
+}
+
+function encodeV() {
+  const t = [view];
+  if (vs.i) t.push(vs.i); if (vs.one) t.push(vs.one); if (vs.f) t.push('f' + vs.f); if (vs.t) t.push(view === 'ioc' ? 't-' + vs.t : 'g' + vs.t);
+  if (vs.q.trim()) t.push('q' + hex(vs.q.trim()));
+  return t.join('/');
+}
+function decodeV(h) {
+  vs = freshV();
+  for (const t of h.split('/').slice(1)) {
+    if (/^INC-[A-Z0-9-]+$/i.test(t)) vs.i = rows.find(r => r.id.toLowerCase() === t.toLowerCase())?.id || '';
+    else if (/^q([0-9a-f]{2})+$/.test(t)) vs.q = unhex(t.slice(1));
+    else if (/^f\d$/.test(t) && +t[1] < VIEWS[view].segs.length) vs.f = +t[1];
+    else if (view === 'ioc' && /^t-[a-z0-9-]+$/.test(t)) vs.t = t.slice(2);
+    else if (view === 'detect' && /^g[A-Z]$/.test(t)) vs.t = t[1];
+    else if (view === 'cve' ? /^CVE-\d{4}-\d+$/.test(t) : view === 'detect' && /^[A-Z]\d+$/.test(t)) { vs.one = t; vs.open.add(t); }
+  }
+}
+function saveV() { const h = encodeV(); if (cur() === h) return; mine = h; try { location.replace('#' + h); } catch {} }
+
+function vdraw() {
+  const c = VIEWS[view], all = D[view === 'detect' ? 'points' : view];
+  if (!all || !c.needs.every(k => D[k])) {
+    $('vcount').textContent = '자료를 불러오는 중'; $('vlist').innerHTML = ''; $('vnext').hidden = true;
+    const v = view; return load4(v).then(() => { if (view === v) vdraw(); }, () => { if (view === v) { $('vcount').textContent = ''; $('vlist').innerHTML = '<li class="empty"><b>자료를 불러오지 못했습니다</b><button type="button" class="tool" id="vretry">다시 시도</button></li>'; } });
+  }
+  const key = x => view === 'detect' ? x.id[0] : x.type;
+  const hit = all.filter(x => inInc(x) && (!vs.one || (x.cve || x.id) === vs.one) && finds(x));
+  const okF = x => !vs.f || SEG[view](x, vs.f), okT = x => !vs.t || key(x) === vs.t;
+  const list = hit.filter(x => okF(x) && okT(x));
+
+  $('vseg').hidden = !c.segs.length;
+  $('vseg').innerHTML = c.segs.map((t, f) => `<button type="button" id="vf-${f}" data-f="${f}" aria-pressed="${vs.f === f}">${t}<small>${num(hit.filter(x => okT(x) && (!f || SEG[view](x, f))).length)}</small></button>`).join('');
+  $('vfld').hidden = !c.lab; $('vlab').textContent = c.lab || '';
+  if (c.lab) {
+    const n = new Map(); for (const x of hit) if (okF(x)) n.set(key(x), (n.get(key(x)) || 0) + 1);
+    if (vs.t && !n.has(vs.t)) n.set(vs.t, 0);
+    const opt = [...n]; if (view === 'ioc') opt.sort((a,b) => b[1] - a[1]);
+    const label = k => view === 'ioc' ? TYPES[k] || k : all.find(x => x.id[0] === k)?.group || k;
+    $('vsel').innerHTML = '<option value="">전체</option>' + opt.map(([k, v]) => `<option value="${esc(k)}"${k === vs.t ? ' selected' : ''}>${esc(label(k))} (${num(v)})</option>`).join('');
+  }
+  const on = encodeV() !== view;
+  $('vcount').innerHTML = `<strong>${num(list.length)}</strong>${c.unit}${on ? ` / ${num(all.length)}${c.unit}` : view === 'detect' ? '' : ' · 최근 사고 공개순'}`;
+  $('vside').classList.toggle('brief', !!(vs.i || vs.one || vs.q));
+  $('vreset').hidden = !on; $('vqx').hidden = !vs.q;
+  $('vchips').innerHTML = (vs.i ? `<button type="button" data-k="i" aria-label="사고 조건 빼기">${esc(nameOf(vs.i))} ×</button>` : '') + (vs.one ? `<button type="button" data-k="one" aria-label="${esc(vs.one)} 조건 빼기">${esc(vs.one)} ×</button>` : '');
+  const m = view === 'detect' && vs.i ? D.map.get(vs.i)?.basis : '';
+  const why = !m ? '' : /^경로 미공개/.test(m) ? '침투 경로가 공개되지 않아 침투 뒤 공통 항목을 연결했습니다. ' : /^경로/.test(m) ? '세부 원인이 공개되지 않아 공통 항목을 연결했습니다. ' : '사고 원인 문구로 자동 연결한 항목입니다. ';
+  $('vnote').hidden = !vs.i; $('vnote').innerHTML = vs.i ? `${why}<a href="#${esc(vs.i)}">사고 기록으로 가기</a>` : '';
+
+  const n = {}; if (view === 'ioc') for (const x of list) n[x.incident_id] = (n[x.incident_id] || 0) + 1;
+  $('vlist').innerHTML = list.slice(0, vs.shown).map((x, i) => Vitem[view](x, i, list, n)).join('')
+    || '<li class="empty"><b>조건에 맞는 항목이 없습니다</b><p>원문이 값을 공개하지 않은 사고는 자료에 없습니다.</p></li>';
+  const left = list.length - vs.shown;
+  $('vnext').hidden = left <= 0; $('vnext').textContent = `${num(Math.min(PAGE, left))}${c.unit} 더 보기 (남은 ${num(left)}${c.unit})`;
+}
+function vredraw() {
+  const id = document.activeElement?.id;
+  vs.shown = PAGE; vdraw(); saveV();
+  if (id && document.activeElement?.id !== id) $(id)?.focus({preventScroll:true});
+}
+
+// ── 메뉴 전환 ──
+function show(v) {
+  view = v;
+  document.querySelectorAll('[data-v]').forEach(el => el.hidden = (el.dataset.v === 'inc') !== (v === 'inc'));
+  document.querySelectorAll('#nav a').forEach(a => a.dataset.go === v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  document.title = (v === 'inc' ? '' : VIEWS[v].name + ' · ') + '2026 보안사고 기록 검색';
+  if (v === 'inc') return;
+  $('vq').placeholder = VIEWS[v].ph; $('vq').setAttribute('aria-label', VIEWS[v].ph); $('vhint').innerHTML = VIEWS[v].hint;
+  $('vmanual').hidden = true;
+}
+let clicked = false;
+async function route() {
+  const h = cur(), m = VIEW.exec(h), old = history.state?.y >= 0 ? history.state : null, go = clicked; clicked = false;
+  show(m ? m[1] : 'inc');
+  if (m) {
+    decodeV(h); if (old) { vs.shown = old.shown; vs.open = new Set(old.open); }
+    else if (vs.i && view !== 'ioc') { await load4(view).catch(() => {}); if (cur() !== h) return; const a = (D[view === 'detect' ? 'points' : 'cve'] || []).filter(inInc); if (a.length < 4) a.forEach(x => vs.open.add(x.cve || x.id)); }
+    $('vq').value = vs.q; await vdraw(); if (cur() !== h) return;
+  } else {
+    decode(h); if (old?.open[0] && rowOf(old.open[0])) open = old.open[0];
+    start(old?.shown);
+    const t = $('top').getBoundingClientRect(); $('jump').hidden = t.top < innerHeight;
+  }
+  if (old) scrollTo(0, old.y); else if (go) scrollTo(0, 0);
+}
+// 다른 메뉴로 갈 때 보던 자리를 기억해 뒤로 가기에서 되살림
+addEventListener('click', e => {
+  const a = e.target.closest?.('a[href^="#"]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey || a.getAttribute('href').slice(1) === cur()) return;
+  try { history.replaceState({y:scrollY, shown:view === 'inc' ? shown : vs.shown, open:view === 'inc' ? [open] : [...vs.open]}, ''); } catch {}
+  clicked = true;
+}, true);
+addEventListener('hashchange', () => { if (cur() === mine) return; mine = null; if (rows.length) route(); });
+
+let vwait;
+$('vq').addEventListener('input', () => { clearTimeout(vwait); vwait = setTimeout(() => { vs.q = $('vq').value; vredraw(); }, 140); });
+$('vq').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { clearTimeout(vwait); vs.q = $('vq').value; vredraw(); $('vq').blur(); } });
+$('vqx').addEventListener('click', () => { vs.q = $('vq').value = ''; vredraw(); $('vq').focus(); });
+$('vseg').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { vs.f = +b.dataset.f; vredraw(); } });
+$('vsel').addEventListener('change', () => { vs.t = $('vsel').value; vredraw(); });
+$('vreset').addEventListener('click', () => { vs = freshV(); $('vq').value = ''; vredraw(); });
+$('vchips').addEventListener('click', e => { const k = e.target.closest('button')?.dataset.k; if (k) { vs[k] = ''; vredraw(); } });
+$('vnext').addEventListener('click', () => { vs.shown += PAGE; vdraw(); });
+$('vshare').addEventListener('click', e => copy(urlFor(encodeV()), '지금 조건이 담긴 링크를 복사했어요', e.currentTarget));
+$('vlist').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.id === 'vretry') return vdraw();
+  if ('val' in b.dataset) return copy(b.dataset.val, '무해화된 값을 복사했어요', b);
+  if ('one' in b.dataset) return copy(urlFor(view + '/' + b.dataset.one), '이 항목 링크를 복사했어요', b);
+  const id = b.closest('.it')?.dataset.id; if (!id) return;
+  flip(vs.open, id); vdraw(); $('vlist').querySelector(`[data-id="${id}"]>button`)?.focus({preventScroll:true});
+});
+
+function start(n) { $('q').value = st.q; shown = n || PAGE; draw(); fold(); }
 
 // ── 불러오기 ──
 async function load() {
@@ -478,13 +776,15 @@ async function load() {
   return JSON.parse(text);
 }
 async function boot() {
+  const m = VIEW.exec(cur()); show(m ? m[1] : 'inc'); if (m) load4(m[1]).catch(() => {});
   try {
     rows = (await load()).map(prep).sort((a,b) => b.day - a.day || a.i - b.i);
     const kr = rows.filter(r => r.kr).length;
     $('total').textContent = `${num(rows.length)}건 (국내 ${num(kr)}, 해외 ${num(rows.length - kr)})`;
-    decode(cur()); start();
+    route();
   } catch (e) {
     $('total').textContent = '기록을 불러오지 못했습니다';
+    $('vcount').textContent = '사고 기록을 불러오지 못했습니다. 새로고침해 주세요.';
     $('list').innerHTML = '<li class="empty"><b>기록을 불러오지 못했습니다</b><p>새로고침해도 같으면 GitHub 저장소의 목록에서 확인하세요.</p></li>';
   }
 }
