@@ -131,10 +131,10 @@ dt{color:var(--mute)}dd{margin:0}
 .side p{margin:0 0 6px;font-size:15px}
 a.tool{display:inline-flex;align-items:center;text-decoration:none}
 .grp a{text-decoration:underline}.grp small{font-size:14px;font-weight:450;color:var(--mute);white-space:nowrap}
-.io{padding:12px 0;border-bottom:1px solid var(--line);display:grid;gap:6px;font-size:15px}
+.io{padding:12px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr);gap:6px;font-size:15px}
 .iv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start}
 .iv code{font:15px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere;word-break:break-all;padding-top:10px}
-.io .tg{margin:0}.io p{margin:0}
+.io>*{grid-column:1}.io .tg{margin:0}.io p{margin:0}
 .io .src{color:var(--mute);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cs{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px;font-size:15px}
 .cs li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:start}
