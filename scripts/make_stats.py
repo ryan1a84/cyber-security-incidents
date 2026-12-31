@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2026 ryan1a84
-"""index.json 하나만 읽어 STATS.md·STATS_EN.md를 만들고, README·LIST의 건수와 기준일을 채운다.
+"""index.json을 읽어 STATS.md·STATS_EN.md를 만들고, README·LIST의 건수와 기준일을 채운다.
+영문 검색 페이지용 index_EN.json도 index.json, 영문 기록(_EN.md)의 표, LIST_EN.md를 합쳐 다시 만든다.
 
 실행: python3 -I scripts/make_stats.py [저장소 루트] [기준일 YYYY-MM-DD]
 - 저장소 루트를 주지 않으면 이 파일의 상위 폴더를 쓴다.
@@ -9,6 +10,8 @@
 - README·LIST에서는 <!--n:이름-->과 <!--/n--> 사이만 바꾼다. 채울 자리와 문구는 fills()에 있다.
 - 채울 자리가 없거나 겹치거나, 모르는 분류값이 있거나, LIST 행이 index.json과 다르면
   아무 파일도 쓰지 않고 무엇이 문제인지 알린 뒤 종료 코드 1로 끝난다.
+- 영문 기록이 없거나, 표의 칸을 읽을 수 없거나, 분류가 index.json과 다르거나, 영문 값에 한글이 남았거나,
+  모르는 나라 이름이 있을 때도 같다. 나라 이름은 아래 COUNTRIES에 한 줄 추가한다.
 표준 라이브러리만 쓴다. 집계 기준은 보고서 4·5장과 같다.
 """
 import datetime as dt
@@ -41,6 +44,37 @@ EN = {
     "큼": "Large", "작음": "Small",
     "북미": "North America", "아태·중동": "Asia-Pacific/Middle East", "유럽": "Europe", "캠페인": "Campaign",
 }
+
+# 영문 검색 페이지에 나오는 나라 이름. '미국·일본', '미국 등', '프랑스 등 10개국', '17개국', '대만(추정)'은 country_en()이 풀어 쓴다.
+COUNTRIES = dict(x.split("=") for x in """
+가나=Ghana|과테말라=Guatemala|그리스=Greece|나이지리아=Nigeria|남아프리카공화국=South Africa|남아공=South Africa|네덜란드=Netherlands|네팔=Nepal
+노르웨이=Norway|뉴질랜드=New Zealand|대만=Taiwan|덴마크=Denmark|도미니카공화국=Dominican Republic|독일=Germany|라오스=Laos|라트비아=Latvia
+러시아=Russia|레바논=Lebanon|루마니아=Romania|룩셈부르크=Luxembourg|리비아=Libya|리투아니아=Lithuania|리히텐슈타인=Liechtenstein|마카오=Macau
+말레이시아=Malaysia|멕시코=Mexico|모나코=Monaco|모로코=Morocco|몬테네그로=Montenegro|몰도바=Moldova|몰타=Malta|몽골=Mongolia|미국=United States
+미얀마=Myanmar|바레인=Bahrain|방글라데시=Bangladesh|베네수엘라=Venezuela|베트남=Vietnam|벨기에=Belgium|벨라루스=Belarus|볼리비아=Bolivia
+북마케도니아=North Macedonia|불가리아=Bulgaria|브라질=Brazil|사우디아라비아=Saudi Arabia|세네갈=Senegal|세르비아=Serbia|스리랑카=Sri Lanka
+스웨덴=Sweden|스위스=Switzerland|스페인=Spain|슬로바키아=Slovakia|슬로베니아=Slovenia|시리아=Syria|싱가포르=Singapore|아랍에미리트=United Arab Emirates
+아르메니아=Armenia|아르헨티나=Argentina|아이슬란드=Iceland|아일랜드=Ireland|아제르바이잔=Azerbaijan|알바니아=Albania|알제리=Algeria|에스토니아=Estonia
+에콰도르=Ecuador|에티오피아=Ethiopia|엘살바도르=El Salvador|영국=United Kingdom|오만=Oman|오스트리아=Austria|온두라스=Honduras|요르단=Jordan
+우간다=Uganda|우루과이=Uruguay|우즈베키스탄=Uzbekistan|우크라이나=Ukraine|이라크=Iraq|이란=Iran|이스라엘=Israel|이집트=Egypt|이탈리아=Italy|인도=India
+인도네시아=Indonesia|일본=Japan|자메이카=Jamaica|조지아=Georgia|중국=China|짐바브웨=Zimbabwe|체코=Czech Republic|칠레=Chile|카자흐스탄=Kazakhstan
+카타르=Qatar|캄보디아=Cambodia|캐나다=Canada|케냐=Kenya|코스타리카=Costa Rica|콜롬비아=Colombia|쿠웨이트=Kuwait|쿠바=Cuba|크로아티아=Croatia
+키르기스스탄=Kyrgyzstan|키프로스=Cyprus|탄자니아=Tanzania|태국=Thailand|튀니지=Tunisia|튀르키예=Türkiye|파나마=Panama|파라과이=Paraguay
+파키스탄=Pakistan|팔레스타인=Palestine|페루=Peru|포르투갈=Portugal|폴란드=Poland|푸에르토리코=Puerto Rico|프랑스=France|핀란드=Finland|필리핀=Philippines
+한국=South Korea|헝가리=Hungary|호주=Australia|홍콩=Hong Kong|EU=EU
+여러 나라=Multiple countries|글로벌=Global|국가 미상=Country unknown|미상=Country unknown|일본 외=Japan and others|EU(벨기에)=EU (Belgium)|벨기에(EU)=Belgium (EU)
+국제기구(스위스 제네바)=International organization (Geneva, Switzerland)|미상(원격 근무 기업 Doist)=Country unknown (remote-work company Doist)
+아시아(국가 미표기)=Asia (country not stated)
+""".strip().replace("\n", "|").split("|"))
+
+# index_EN.json에 넣는 영문 기록 표의 칸
+FIELDS_EN = {
+    "occurred": "Occurred", "type": "Type", "damage": "Damage", "cause": "Cause", "evidence": "Evidence",
+    "kind": "Category", "scale": "Impact Scale", "attack_cost": "Attack Cost",
+    "path": "Initial Access Path (attacker view)", "control": "Failed Control (practitioner view)",
+}
+MONTHS = "January February March April May June July August September October November December".split()
+HANGUL = re.compile("[\u3131-\u318e\uac00-\ud7a3]")
 
 
 def base(v):
@@ -123,7 +157,7 @@ def fills(items, lang):
         regions = f"{by[OV]} overseas incidents ({regions})"
         ov_game, overseas = str(by[OV_GAME]), str(by[OV])
     end = ".md" if ko else "_EN.md"
-    page = {"index.html": {"date": TODAY}} if ko else {}  # 검색 페이지 기준일
+    page = {"index.html" if ko else "index_EN.html": {"date": TODAY}}  # 검색 페이지 기준일
     return {
         **page,
         "README" + end: {"kinds": kinds, "date": TODAY, "cost": costs, "technique": techs},
@@ -175,6 +209,88 @@ def check_list(name, text, items, errors):
         errors.append(f"{name}: {f} 행이 없습니다.")
     for f in (rows - want):
         errors.append(f"{name}: {f} 행이 index.json에 없거나 겹칩니다.")
+
+
+def country_en(v):
+    """나라 이름을 영어로. 모르는 이름이면 None."""
+    v = v.strip()
+    if v in COUNTRIES:
+        return COUNTRIES[v]
+    if m := re.fullmatch(r"(.+?)\s*\(추정\)", v):
+        x = country_en(m[1])
+        return x and f"{x} (inferred)"
+    if m := re.fullmatch(r"(\d+)개국", v):
+        return f"{m[1]} countries"
+    if m := re.fullmatch(r"(.+) 등 (\d+)개국", v):
+        x = country_en(m[1])
+        return x and f"{m[2]} countries including {x}"
+    if m := re.fullmatch(r"(.+) 등(?: 여러 나라)?", v):
+        x = country_en(m[1])
+        return x and f"{x} and others"
+    if "·" in v:
+        xs = [country_en(x) for x in v.split("·")]
+        return ", ".join(xs) if all(xs) else None
+    return None
+
+
+def class_en(v):
+    """분류값을 영어로. '낮음(추정)' → 'Low (inferred)'"""
+    k, inferred = base(v)
+    return EN[k] + (" (inferred)" if inferred else "")
+
+
+def index_en(items, list_text, errors):
+    """영문 검색 페이지가 읽는 index_EN.json. index.json과 같은 순서와 칸이고, 글은 영문 기록과 LIST_EN.md에서 가져온다."""
+    names = {m[2]: m[1] for m in re.finditer(r"(?m)^\| [^|]+ \| ([^|]+?) \|.*?\[(INC-[^\]]+)\]\(", list_text)}
+    out = []
+    for r in items:
+        file = re.sub(r"_KR\.md$", "_EN.md", r["file"])
+        try:
+            with open(os.path.join(ROOT, file), encoding="utf-8") as f:
+                head = f.read().split("\n## ")[0]
+        except FileNotFoundError:
+            errors.append(f"{file}: 영문 기록이 없습니다.")
+            continue
+        cells = dict(re.findall(r"(?m)^\| ([^|]+?) \| (.*?) *\|\s*$", head))
+        lost = [c for c in FIELDS_EN.values() if c not in cells]
+        if lost:
+            errors.append(f"{file}: 표에서 {', '.join(lost)} 칸을 읽을 수 없습니다.")
+            continue
+        md = {k: "" if cells[c].strip() == "-" else cells[c].strip() for k, c in FIELDS_EN.items()}
+        e = {**r, "file": file, "name": names.get(r["id"], "")}
+        for k in ("occurred", "type", "damage", "cause"):
+            e[k] = md[k]
+        # 'Early 11', 'late 12'처럼 숫자로 적은 달은 이름으로
+        e["occurred"] = re.sub(r"(?i)^(early|mid|late)[ -](\d{1,2})$", lambda m: f"{m[1].capitalize()} {MONTHS[int(m[2]) - 1]}", e["occurred"])
+        e["evidence"] = re.sub(r"[\[\]]", "", re.sub(r"\[Overseas \((.+?)\)\]", r"\1", md["evidence"]))
+        for k in ("kind", "scale", "attack_cost", "path", "control"):
+            if not r.get(k):
+                continue
+            try:
+                e[k] = class_en(r[k])
+            except KeyError:
+                errors.append(f"index.json: {r['id']}의 {k} 값이 '{r[k]}'입니다.")
+                continue
+            if md[k].lower() != e[k].lower() and not (k == "scale" and not md[k]):
+                errors.append(f"{file}: {FIELDS_EN[k]} 칸이 '{md[k] or '-'}'인데 index.json으로는 '{e[k]}'입니다.")
+        if r.get("region"):
+            e["region"] = EN.get(r["region"], "")
+        if r.get("country"):
+            e["country"] = country_en(r["country"])
+            if not e["country"]:
+                errors.append(f"index.json: {r['id']}의 나라 '{r['country']}'의 영문 이름을 모릅니다. scripts/make_stats.py의 COUNTRIES에 추가하세요.")
+        # 확인되지 않은 주장이 섞인 건. 한국어 페이지의 '주장 포함'과 같은 기준
+        e["claim"] = "주장" in r["damage"] + r["cause"] + r["evidence"]
+        for k in ("name", "occurred", "type", "damage", "cause", "evidence"):
+            if k in ("name", "damage", "cause") and not e[k]:
+                errors.append(f"{file}: 영문 {k} 값이 비어 있습니다.")
+            left = e[k]
+            while left != (x := re.sub(r"\([^()]*\)", "", left)):  # 괄호 안의 원래 이름은 둔다
+                left = x
+            if HANGUL.search(left):
+                errors.append(f"{'LIST_EN.md' if k == 'name' else file}: 영문 {k} 값에 한글이 남았습니다: {e[k]}")
+        out.append(e)
+    return json.dumps(out, ensure_ascii=False, indent=2) + "\n"
 
 
 def main():
@@ -234,6 +350,8 @@ def main():
                 text = f.read()
             if doc.startswith("LIST"):
                 check_list(doc, text, items, errors)
+            if doc == "LIST_EN.md":
+                out["index_EN.json"] = index_en(items, text, errors)
             out[doc] = fill(doc, text, values, errors)
     if errors:
         fail(errors)

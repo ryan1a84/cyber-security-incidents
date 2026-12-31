@@ -8,6 +8,8 @@
 <meta property="og:description" content="국내·해외 보안사고 기록과 IOC, CVE, 탐지 포인트 검색">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:,">
+<link rel="alternate" hreflang="ko" href="https://ryan1a84.github.io/cyber-security-incidents/">
+<link rel="alternate" hreflang="en" href="https://ryan1a84.github.io/cyber-security-incidents/index_EN.html">
 <meta name="format-detection" content="telephone=no,date=no,address=no,email=no,url=no">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -28,7 +30,11 @@ a{color:inherit;text-underline-offset:3px}
 .wrap{max-width:1240px;margin-inline:auto;padding-inline:max(16px,3vw)}
 
 header{background:var(--head)}
-header .wrap{padding-block:20px 16px;display:grid;gap:14px}
+header .wrap{padding-block:10px 16px;display:grid;gap:14px}
+.lang{display:flex;justify-self:end;margin-bottom:-6px;border:1.5px solid var(--ink);border-radius:6px;overflow:hidden;font-size:14px;font-weight:600}
+.lang>*{display:flex;align-items:center;min-height:36px;padding:0 12px;text-decoration:none}
+.lang span{background:var(--key);color:var(--onkey)}
+.lang a:hover{text-decoration:underline}.lang a:focus-visible{outline-offset:-3px}
 h1{margin:0;font-size:clamp(25px,4.4vw,40px);line-height:1.1;font-weight:750;letter-spacing:-.02em}
 header p{margin:4px 0 0;font-size:15px}
 .nav{display:grid;grid-template-columns:1.25fr .8fr .8fr 1.35fr;border-bottom:2px solid var(--ink)}
@@ -156,7 +162,7 @@ footer dl{grid-template-columns:120px 1fr;margin-bottom:8px}
 @media(max-width:380px){.acts .tool{padding:0 9px}.mx .row{padding:4px;gap:5px;font-size:13px}}
 @media(min-width:900px){
 header .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:end;padding-block:30px 24px;column-gap:40px}
-.nav{grid-column:1/-1;grid-template-columns:repeat(4,max-content)}.nav a{padding:0 24px}
+.nav{grid-area:1/1/2/-1;grid-template-columns:repeat(4,max-content)}.lang{grid-area:1/2;align-self:center;margin:0;z-index:1}.nav a{padding:0 24px}
 header .find,header .scope{grid-column:2}.scope button{min-height:46px}
 header .wrap>div:not([class]){grid-column:1}
 main{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;padding-top:22px;align-items:start}
@@ -172,6 +178,7 @@ footer .wrap{grid-template-columns:5fr 7fr;gap:40px}
 </head>
 <body>
 <header><div class="wrap">
+  <div class="lang" role="group" aria-label="언어"><span aria-current="true">한국어</span><a id="lang" href="index_EN.html" lang="en" hreflang="en">English</a></div>
   <nav class="nav" id="nav" aria-label="메뉴"><a href="#s" data-go="inc">사고 검색</a><a href="#ioc" data-go="ioc">IOC</a><a href="#cve" data-go="cve">CVE</a><a href="#detect" data-go="detect">탐지 포인트</a></nav>
   <div>
     <h1>2026 보안사고 기록 검색</h1>
@@ -788,6 +795,9 @@ async function boot() {
     $('list').innerHTML = '<li class="empty"><b>기록을 불러오지 못했습니다</b><p>새로고침해도 같으면 GitHub 저장소의 목록에서 확인하세요.</p></li>';
   }
 }
+// ── 언어 전환: 보던 조건과 사고를 그대로 가져감 ──
+const other = $('lang').getAttribute('href'), carry = () => $('lang').href = other + location.hash;
+addEventListener('hashchange', carry); carry();
 boot();
 }
 </script>

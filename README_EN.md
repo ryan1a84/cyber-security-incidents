@@ -2,7 +2,7 @@
 
 # 2026 Security Incident Records (per incident)
 
-**[Open the search page](https://ryan1a84.github.io/cyber-security-incidents/)** (in Korean): find incidents by company name and filter by attack path, attack cost and month disclosed. The top menu also searches the IOCs, CVEs and detection points.
+**[Open the search page](https://ryan1a84.github.io/cyber-security-incidents/index_EN.html)**: find incidents by company name and filter by attack path, attack cost and month disclosed. The top menu also searches the IOCs, CVEs and detection points.
 
 These records split the incidents covered in the Chapter 2 table, Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident. The records are updated daily and the report every Sunday, so their counts can differ in between.
 
