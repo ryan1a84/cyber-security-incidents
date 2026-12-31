@@ -17,14 +17,15 @@
 | 최초 침투 경로 (공격자 관점) | 계정·키 사용 |
 | 무너진 통제 (실무 관점) | 계정·키·세션 |
 | ATT&CK 초기 침투 | T1078 Valid Accounts (추정 매핑) |
-| 근거 | [보도] |
-| 기록 기준일 | 2026-12-27 |
+| 근거 | [공식·보도] |
+| 기록 기준일 | 2026-12-31 |
 
 ## 1. 사건 개요
 
 - 12.4부터 12.9까지 국세청 웹사이트의 289 서식 도움 서비스에서 비인가 대량 조회가 있었고 12.17 공개됐습니다. [보도]
 - 납세번호(NIF)를 넣으면 연결된 이름이나 상호가 나오는 기능이 쓰였습니다. 신고서·계좌·비밀번호는 조회되지 않았다고 밝혔습니다. [보도]
 - 국세청은 해당 도움 서비스를 중단했습니다. [보도]
+- 12.26: 새 무단 접근이 발견됐습니다. 이번에도 유효한 인증서가 쓰였고 이름뿐 아니라 세무상 주소와 생년월일까지 보였습니다. 해당 서식을 막고 12.29 공지를 갱신했습니다. 인원은 미공개입니다. [공식]
 
 ## 2. 공격 기법
 
@@ -42,6 +43,7 @@
 
 - Andalucía Información, Oleada de ciberataques: de la DGT a la Universidad de Córdoba (2026.12.24): https://www.andaluciainformacion.es/espana/ciberataques-espana-dgt-hacienda-universidad-cordoba-ia/202612240921463574526.html
 - Zamora News, De Redsys a Renfe, Hacienda, Aena o SEUR: la oleada de ciberataques (2026.12.21): https://www.zamoranews.com/internacional/redsys-renfe-hacienda-aena-seur-oleada-ciberataques-que-pone-alerta-millones-espanoles/20261221102038427820.html
+- 스페인 국세청, 12.17 공지 갱신 (2026.12.29): https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/29/actualizacion-aviso-17-diciembre-sobre-electronica.html
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 5장·부록 C

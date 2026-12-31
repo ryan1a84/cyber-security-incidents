@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Distribution integrity |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-15 |
+| Record Date | 2026-12-31 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - Malicious files distributed for about 16 hours 40 minutes, from 11.15 16:45 to 11.16 09:25 [Official]
 - Administrator account DaouSupport created and RDP enabled; browser-saved accounts could be stolen [Official]
 - Ver.4.5.12 released, infection check function provided, password change advised [Official]
+- 12.30: MetaEncryptor published mail backups of one employee each from Hansak, KCC Information & Communication, iCommer, Doowon Precision and Shinwoo ENG. All five were found to use Daou Office mail, and one company confirmed the address belongs to a current employee. A link to the Daou Office incidents is unconfirmed. [Reported]
 
 ## 2. Attack Techniques
 
@@ -53,6 +54,7 @@
 - Boannews, Daou Office PC messenger update security incident (2026.11.17): https://www.boannews.com/news/articleView.html?idxno=147323
 - Boannews, Bithumb and Hanyang Securities hacks were Daou Office zero-day attacks (2026.11.04): https://www.boannews.com/news/articleView.html?idxno=147008
 - Dailysecu, Signs that 3 Korean companies named by MetaEncryptor use Daou Office (2026.12.15): https://www.dailysecu.com/news/articleView.html?idxno=210263
+- Boannews, Data from 5 claimed ransomware victims was Daou Office customers' staff mail (2026.12.30): https://www.boannews.com/news/articleView.html?idxno=148367
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2, 3.8, 4.5

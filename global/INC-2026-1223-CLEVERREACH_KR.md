@@ -18,13 +18,14 @@
 | 무너진 통제 (실무 관점) | 계정·키·세션 |
 | ATT&CK 초기 침투 | T1190 Exploit Public-Facing Application (추정 매핑) |
 | 근거 | [공식] |
-| 기록 기준일 | 2026-12-27 |
+| 기록 기준일 | 2026-12-31 |
 
 ## 1. 사건 개요
 
 - 독일 뉴스레터 발송 서비스 CleverReach에 12.22 새벽 외부인이 침입했습니다. 06:02 발견해 06:52 차단했습니다. [공식]
 - 이용 기업의 계정 이름·이메일·주소·전화번호·비밀번호 해시(bcrypt), DKIM 키, REST API용 OAuth 토큰이 유출됐고 일부는 수신자 이메일도 포함됩니다. 결제 정보는 제외됩니다. [공식]
 - OAuth 토큰을 모두 폐기했고, 고객사에 비밀번호·DKIM 키 교체와 연동 재설정을 요청했습니다. [공식]
+- 12.30: 오스트리아 브레겐츠시가 소식지 수신자 이메일이 유출됐을 수 있다고 알렸습니다. 일부 수신자에게 은행 정보를 노린 피싱이 있었습니다. 시는 비밀번호를 바꾸고 개인정보 당국에 신고했습니다. [보도]
 
 ## 2. 공격 기법
 
@@ -41,6 +42,8 @@
 ## 참고 자료
 
 - CleverReach, Wichtige Informationen zu einem Sicherheitsvorfall (안내) (2026.12.26): https://support.cleverreach.com/hc/de/articles/42002378710930
+- VOL.AT, 브레겐츠시 사이버 공격 피해 (2026.12.30): https://www.vol.at/stadt-bregenz-ist-opfer-eines-cyberangriffs/11709875
+- Der Standard, 브레겐츠시 사이버 공격 피해 (2026.12.30): https://www.derstandard.at/story/3000000356378/stadt-bregenz-opfer-eines-cyberangriffs
 
 ---
 원본: 2026년 국내 보안사고 분석과 재발 방지 대책 (1~12월) 5장·부록 C

@@ -1,6 +1,6 @@
 # [Incident Record] Hot Seasoner (핫시즈너) (Dongdaemun Yupdduk franchisor web server)
 
-> Summary: Member resident numbers, account numbers and passwords may have leaked; scale undisclosed. Malicious files uploaded through an IIS web server flaw.
+> Summary: Member resident numbers, account numbers and passwords may have leaked; scale undisclosed. Malicious files uploaded through the NemesIIS flaw (CVE-2026-142748).
 
 | Field | Value |
 |---|---|
@@ -11,14 +11,14 @@
 | Disclosed | 12.15 |
 | Type | Web service intrusion |
 | Damage | Member resident numbers, account numbers and passwords may have leaked; scale undisclosed |
-| Cause | Malicious files uploaded through an IIS web server flaw |
+| Cause | Malicious files uploaded through the NemesIIS flaw (CVE-2026-142748) |
 | Impact Scale | Medium |
 | Attack Cost | Low (inferred) |
 | Initial Access Path (attacker view) | Direct web/API attack |
 | Failed Control (practitioner view) | Patching (inferred) |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-30 |
+| Record Date | 2026-12-31 |
 
 ## 1. Incident Overview
 
@@ -29,8 +29,8 @@
 ## 2. Attack Techniques
 
 - The company believes an IIS web server flaw was used. Details are under investigation. [Reported] ([Naeoe Economic TV, possible Yupdduk data leak (2026.12.29)](https://www.nbntv.co.kr/news/articleView.html?idxno=4029895))
-- Attacks on NemesIIS (CVE-2026-142748), a .NET Framework flaw that hits IIS servers, spread in December. Whether it is the same flaw is undisclosed. [Inferred]
-- Where we looked: Naeoe Economic TV, Boannews.
+- The company attributed the intrusion to NemesIIS (CVE-2026-142748). The patch came out on 12.8 and the intrusion began on 12.10. Whether the patch was applied is undisclosed. [Reported] ([DailySecu, Yupdduk web server hacked (2026.12.31)](https://www.dailysecu.com/news/articleView.html?idxno=210624))
+- Where we looked: Naeoe Economic TV, Boannews, DailySecu.
 
 ## 3. Prevention Checkpoints
 
@@ -41,6 +41,7 @@
 
 - Naeoe Economic TV, possible Yupdduk data leak (2026.12.29): https://www.nbntv.co.kr/news/articleView.html?idxno=4029895
 - Boannews, file upload attack on Yupdduk web server (2026.12.29): https://www.boannews.com/news/articleView.html?idxno=148325
+- DailySecu, Yupdduk web server hacked (2026.12.31): https://www.dailysecu.com/news/articleView.html?idxno=210624
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

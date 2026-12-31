@@ -3,12 +3,21 @@ English: [LIST_EN.md](LIST_EN.md)
 # 2026년 보안사고 목록 (국내·해외 전체)
 
 - 공개일 기준, 최신순입니다. 기준일과 분류 기준은 [README](README.md)에 있습니다.
-- 건수: <!--n:kinds_total-->국내 441건, 국내 게임사 19건, 해외 게임사 30건, 해외 680건, 모두 1170건<!--/n-->. `구분`으로 나눠 볼 수 있습니다.
+- 건수: <!--n:kinds_total-->국내 448건, 국내 게임사 19건, 해외 게임사 31건, 해외 699건, 모두 1197건<!--/n-->. `구분`으로 나눠 볼 수 있습니다.
 - 해외 건의 지역·무너진 통제는 각 기록과 `index.json`(`region`, `control`)에 있습니다.
 - 라이선스: CC BY 4.0. 활용할 때는 [출처를 꼭 표기](README.md#라이선스와-출처-표기)해 주세요.
 
 | 공개일 | 대상 | 구분 | 공격 비용 | 최초 침투 경로 | 기록 | 심층 |
 |---|---|---|---|---|---|---|
+| 12.30 | 삼진제약 (홈페이지 웹서비스) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1230-SAMJINPHARM](Korea/INC-2026-1230-SAMJINPHARM_KR.md) |  |
+| 12.30 | TOKIUM (청구서 접수 SaaS, 일본) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1230-TOKIUM](global/INC-2026-1230-TOKIUM_KR.md) |  |
+| 12.30 | 웨인 카운티 제3순회법원 (미시간주, 미국) | 해외 | 미상 | 미공개 | [INC-2026-1230-WAYNE-COUNTY-COURT](global/INC-2026-1230-WAYNE-COUNTY-COURT_KR.md) |  |
+| 12.30 | 파라티코 코무네 (브레시아현, 이탈리아) | 해외 | 미상 | 미공개 | [INC-2026-1230-PARATICO](global/INC-2026-1230-PARATICO_KR.md) |  |
+| 12.30 | 작센안할트주 측량·지리정보청 (독일) | 해외 | 미상 | 미공개 | [INC-2026-1230-SACHSEN-ANHALT-GEODATA](global/INC-2026-1230-SACHSEN-ANHALT-GEODATA_KR.md) |  |
+| 12.30 | 프랑스 국민의회 (홈페이지·총선 사이트, 프랑스) | 해외 | 미상 | 미공개 | [INC-2026-1230-FRANCE-ASSEMBLEE](global/INC-2026-1230-FRANCE-ASSEMBLEE_KR.md) |  |
+| 12.29 | 한국미디어일보 (언론사 홈페이지) | 국내 | 미상 | 미공개 | [INC-2026-1229-KOREA-MEDIA-DAILY](Korea/INC-2026-1229-KOREA-MEDIA-DAILY_KR.md) |  |
+| 12.29 | 골마켓 (골프용품 거래·예약 플랫폼) | 국내 | 미상 | 미공개 | [INC-2026-1229-GOLMARKET](Korea/INC-2026-1229-GOLMARKET_KR.md) |  |
+| 12.29 | 렛유인에듀 (이공계 취업 교육 렛유인) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1229-LETUIN](Korea/INC-2026-1229-LETUIN_KR.md) |  |
 | 12.29 | 네오위즈 (게임 포털 피망) | 국내 게임 | 중간 | 계정·키 사용 | [INC-2026-1229-NEOWIZ-PMANG](Korea/INC-2026-1229-NEOWIZ-PMANG_KR.md) |  |
 | 12.29 | KG스틸 (비즈플라자·전자구매·안전보건시스템) | 국내 | 미상 | 미공개 | [INC-2026-1229-KG-STEEL](Korea/INC-2026-1229-KG-STEEL_KR.md) |  |
 | 12.29 | 에이피알 (메디큐브 등 6개 브랜드 고객상담) | 국내 | 중간 | 계정·키 사용 | [INC-2026-1229-APR](Korea/INC-2026-1229-APR_KR.md) |  |
@@ -17,13 +26,19 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.29 | 팬딩 (크리에이터 팬덤 플랫폼) | 국내 | 낮음(추정) | 웹·API 직접 공략 (추정) | [INC-2026-1229-FANDING](Korea/INC-2026-1229-FANDING_KR.md) |  |
 | 12.29 | 모아만의원 (모발이식, 글로벌 홈페이지) | 국내 | 낮음 | 계정·키 사용 | [INC-2026-1229-MOAMAN-CLINIC](Korea/INC-2026-1229-MOAMAN-CLINIC_KR.md) |  |
 | 12.29 | 아이디병원 (성형외과, 온라인 상담 게시판) | 국내 | 미상 | 미공개 | [INC-2026-1229-ID-HOSPITAL](Korea/INC-2026-1229-ID-HOSPITAL_KR.md) |  |
+| 12.29 | 효고현립 사람과자연의박물관 (세미나 신청 시스템, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1229-HYOGO-HITOHAKU](global/INC-2026-1229-HYOGO-HITOHAKU_KR.md) |  |
+| 12.29 | TalentX (채용 관리 SaaS MyTalent CRM, 소니·히타치 등 이용, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1229-TALENTX-MYTALENT](global/INC-2026-1229-TALENTX-MYTALENT_KR.md) |  |
+| 12.29 | 대만 디지털발전부 (개인정보 연계 플랫폼 MyData, 대만) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1229-TAIWAN-MYDATA](global/INC-2026-1229-TAIWAN-MYDATA_KR.md) |  |
 | 12.29 | 구글 (제미나이 4 클라우드 테스트 환경, 미국) | 해외 | 중간(추정) | 계정·키 사용 | [INC-2026-1229-GOOGLE-GEMINI-TEST-ENV](global/INC-2026-1229-GOOGLE-GEMINI-TEST-ENV_KR.md) |  |
 | 12.29 | 아르헨티나 국방부·육군 (메일 서버, 아르헨티나) | 해외 | 중간 | 계정·키 사용 | [INC-2026-1229-ARGENTINA-DEFENSE](global/INC-2026-1229-ARGENTINA-DEFENSE_KR.md) |  |
 | 12.29 | 쇼가쿠칸 (출판, 회원 서비스 쇼가쿠칸ID, 일본) | 해외 | 중간 | 계정·키 사용 | [INC-2026-1229-SHOGAKUKAN-ID](global/INC-2026-1229-SHOGAKUKAN-ID_KR.md) |  |
 | 12.29 | 소프맵 (전자제품 유통, 문의 시스템 PKSHA FAQ 경유, 일본) | 해외 | 중간 | 협력사·클라우드 경유 | [INC-2026-1229-SOFMAP-PKSHA](global/INC-2026-1229-SOFMAP-PKSHA_KR.md) |  |
 | 12.29 | 샤프 (공식 온라인몰 COCORO STORE, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1229-SHARP-COCORO-STORE](global/INC-2026-1229-SHARP-COCORO-STORE_KR.md) |  |
+| 12.28 | 아이엔지스토리 (스터디카페 무인 키오스크 픽코) | 국내 | 미상 | 미공개 | [INC-2026-1228-INGSTORY-PICKKO](Korea/INC-2026-1228-INGSTORY-PICKKO_KR.md) |  |
 | 12.28 | 한국교육학술정보원 (학술연구정보서비스 RISS) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1228-KERIS-RISS](Korea/INC-2026-1228-KERIS-RISS_KR.md) |  |
 | 12.28 | 글로우데이즈 (글로우픽 프로필 API, 별건) | 국내 | 낮음 | 웹·API 직접 공략 | [INC-2026-1228-GLOWPICK-API](Korea/INC-2026-1228-GLOWPICK-API_KR.md) |  |
+| 12.28 | 민카부 디 인포노이드 (금융사용 FX·선물 정보 서비스, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1228-MINKABU-SOLUTION](global/INC-2026-1228-MINKABU-SOLUTION_KR.md) |  |
+| 12.28 | 로드아일랜드주 사법부 (주 법원 전산, 미국) | 해외 | 미상 | 미공개 | [INC-2026-1228-RHODE-ISLAND-JUDICIARY](global/INC-2026-1228-RHODE-ISLAND-JUDICIARY_KR.md) |  |
 | 12.28 | CaravanCrawler AI 에이전트의 우즈베키스탄 정부·금융·통신 침투 (우즈베키스탄) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-1228-CARAVANCRAWLER-UZBEKISTAN](global/INC-2026-1228-CARAVANCRAWLER-UZBEKISTAN_KR.md) |  |
 | 12.28 | 시트릭스 (엔드포인트 관리 클라우드 CEM, 미국) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-1228-CITRIX-CEM-CLOUD](global/INC-2026-1228-CITRIX-CEM-CLOUD_KR.md) |  |
 | 12.28 | Ansible Galaxy (자동화 코드 공식 저장소, 레드햇, 미국) | 해외 | 높음 | 웹·API 직접 공략 | [INC-2026-1228-ANSIBLE-GALAXY](global/INC-2026-1228-ANSIBLE-GALAXY_KR.md) |  |
@@ -41,6 +56,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.28 | WILLERS (호출형 교통 mobi, 리후정·니시하라정 등 이용, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1228-WILLERS-MOBI](global/INC-2026-1228-WILLERS-MOBI_KR.md) |  |
 | 12.28 | 해양연구개발기구 JAMSTEC (연구선 3척·지구시뮬레이터 서버, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1228-JAMSTEC](global/INC-2026-1228-JAMSTEC_KR.md) |  |
 | 12.28 | 일본무역진흥기구 JETRO (해외 진출 기업 조사, 위탁사 서버, 일본) | 해외 | 중간(추정) | 협력사·클라우드 경유 | [INC-2026-1228-JETRO-SURVEY-VENDOR](global/INC-2026-1228-JETRO-SURVEY-VENDOR_KR.md) |  |
+| 12.27 | 에스앤이컴퍼니 (농축수산물 B2B 거래 비굿) | 국내 | 미상 | 미공개 | [INC-2026-1227-SNECOMPANY-BGOOD](Korea/INC-2026-1227-SNECOMPANY-BGOOD_KR.md) |  |
 | 12.27 | GC메디아이 (의료기관 쇼핑몰 미소몰닷컴) | 국내 | 미상 | 미공개 | [INC-2026-1227-GC-MEDIAI-MISOMALL](Korea/INC-2026-1227-GC-MEDIAI-MISOMALL_KR.md) |  |
 | 12.27 | 왈로니·브뤼셀 연방 정부 FWB (전산 담당 ETNIC, 벨기에) | 해외 | 미상 | 미공개 | [INC-2026-1227-BELGIUM-FWB](global/INC-2026-1227-BELGIUM-FWB_KR.md) |  |
 | 12.27 | 밴달리아시 (오하이오주, 미국) | 해외 | 미상 | 미공개 | [INC-2026-1227-VANDALIA-OH](global/INC-2026-1227-VANDALIA-OH_KR.md) |  |
@@ -55,6 +71,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.27 | 대한의사협회 (홈페이지 회원 정보) | 국내 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-1227-KMA](Korea/INC-2026-1227-KMA_KR.md) |  |
 | 12.27 | 하마가쿠엔 (입시학원 회원 사이트 마이페이지, 일본) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1227-HAMA-GAKUEN](global/INC-2026-1227-HAMA-GAKUEN_KR.md) |  |
 | 12.27 | 뉴질랜드 경찰 (외부 업체가 운영하는 정보 시스템, 뉴질랜드) | 해외 | 중간(추정) | 협력사·클라우드 경유 | [INC-2026-1227-NZ-POLICE](global/INC-2026-1227-NZ-POLICE_KR.md) |  |
+| 12.26 | 어드밴텍케이알 (산업용 컴퓨터, 대만 본사 CRM·온라인몰) | 국내 | 중간(추정) | 계정·키 사용 (추정) | [INC-2026-1226-ADVANTECH-KR](Korea/INC-2026-1226-ADVANTECH-KR_KR.md) |  |
 | 12.26 | 테루엘시 (시민 앱 Teruel Contigo, 스페인) | 해외 | 중간(추정) | 협력사·클라우드 경유 (추정) | [INC-2026-1226-TERUEL-APP](global/INC-2026-1226-TERUEL-APP_KR.md) |  |
 | 12.26 | 블루칩스 (선결제·기프트카드 플랫폼 기프트코인) | 국내 | 낮음(추정) | 계정·키 사용 | [INC-2026-1226-BLUECHIPS-GIFTCOIN](Korea/INC-2026-1226-BLUECHIPS-GIFTCOIN_KR.md) |  |
 | 12.26 | 지키다 (개인정보 보호 점검 SaaS) | 국내 | 미상 | 미공개 | [INC-2026-1226-ZIKIDA](Korea/INC-2026-1226-ZIKIDA_KR.md) |  |
@@ -87,10 +104,11 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.25 | 히메지시 (히메지 포인트 이용자 관리 시스템, 일본) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1225-HIMEJI-POINT](global/INC-2026-1225-HIMEJI-POINT_KR.md) |  |
 | 12.25 | 국토교통성 (고령자용 주택 정보제공 시스템, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1225-MLIT-SATSUKI-JUTAKU](global/INC-2026-1225-MLIT-SATSUKI-JUTAKU_KR.md) |  |
 | 12.25 | 아이치현 (디지털 인재 연수, 위탁사 div·ferret One 경유, 일본) | 해외 | 중간(추정) | 협력사·클라우드 경유 | [INC-2026-1225-AICHI-FERRET-ONE](global/INC-2026-1225-AICHI-FERRET-ONE_KR.md) |  |
-| 12.25 | 사이타마현 (요양 인력 사업, 위탁사 파소나라이프케어 경유, 일본) | 해외 | 중간(추정) | 협력사·클라우드 경유 | [INC-2026-1225-SAITAMA-PERAICHI](global/INC-2026-1225-SAITAMA-PERAICHI_KR.md) |  |
+| 12.25 | 사이타마현·나라현 (복지 인력 사업, 위탁사 파소나라이프케어 경유, 일본) | 해외 | 중간(추정) | 협력사·클라우드 경유 | [INC-2026-1225-SAITAMA-PERAICHI](global/INC-2026-1225-SAITAMA-PERAICHI_KR.md) |  |
 | 12.25 | 스프링거 네이처 (학술 출판, Nature·SpringerLink, 독일) | 해외 | 미상 | 미공개 | [INC-2026-1225-SPRINGER-NATURE](global/INC-2026-1225-SPRINGER-NATURE_KR.md) |  |
 | 12.25 | ITreview (IT 제품 리뷰 사이트, 아이티크라우드, 일본) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1225-ITREVIEW](global/INC-2026-1225-ITREVIEW_KR.md) |  |
 | 12.25 | 에디온 (가전 유통, 리모델링 견적 시스템, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1225-EDION-REFORM](global/INC-2026-1225-EDION-REFORM_KR.md) |  |
+| 12.24 | 베라 루빈 천문대 (연구 플랫폼, 미국 정부 지원) | 해외 | 미상 | 미공개 | [INC-2026-1224-RUBIN-OBSERVATORY](global/INC-2026-1224-RUBIN-OBSERVATORY_KR.md) |  |
 | 12.24 | 미스트랄 AI (AI 코딩·업무 도구 Vibe, 프랑스) | 해외 | 미상 | 미공개 | [INC-2026-1224-MISTRAL-VIBE](global/INC-2026-1224-MISTRAL-VIBE_KR.md) |  |
 | 12.24 | 디케이테크인 (스마트민원행정 시연용·스마트마을방송) | 국내 | 미상 | 미공개 | [INC-2026-1224-DKTECHIN-SMARTADMIN](Korea/INC-2026-1224-DKTECHIN-SMARTADMIN_KR.md) |  |
 | 12.24 | 플릿튠 (배송 경로·운송관리 TMS) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1224-FLEETUNE](Korea/INC-2026-1224-FLEETUNE_KR.md) |  |
@@ -125,10 +143,14 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.24 | 프랑스 내무부 (업무용 휴대전화 관리 시스템 HESPERIS, 프랑스) | 해외 | 미상 | 미공개 | [INC-2026-1224-FRANCE-INTERIOR-HESPERIS](global/INC-2026-1224-FRANCE-INTERIOR-HESPERIS_KR.md) |  |
 | 12.24 | 건질라 게임즈 (Off The Grid·GUNZ 블록체인, 독일) | 해외 게임사 | 미상 | 미공개 | [INC-2026-1224-GUNZILLA-GAMES](global/INC-2026-1224-GUNZILLA-GAMES_KR.md) |  |
 | 12.24 | 프라토시 홈페이지 (이탈리아) | 해외 | 낮음 | 웹·API 직접 공략 | [INC-2026-1224-PRATO-DDOS](global/INC-2026-1224-PRATO-DDOS_KR.md) |  |
+| 12.23 | 리솔 라이프서포트 (복리후생 회원 사이트, 도쿄 주오구 근로자복지공사 등 이용, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1223-RESOL-LIFE-SUPPORT](global/INC-2026-1223-RESOL-LIFE-SUPPORT_KR.md) |  |
+| 12.23 | 스핀셸 (온라인 상담 LiveCall, 에도가와구·교토신용금고 등 이용, 일본) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1223-SPINSHELL-LIVECALL](global/INC-2026-1223-SPINSHELL-LIVECALL_KR.md) |  |
+| 12.23 | 오스카헬스 (건강보험, 미국) | 해외 | 중간 | 계정·키 사용 | [INC-2026-1223-OSCAR-HEALTH](global/INC-2026-1223-OSCAR-HEALTH_KR.md) |  |
+| 12.23 | 블리자드 (스타크래프트2 아케이드, 미국) | 해외 게임사 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1223-BLIZZARD-SC2-ARCADE](global/INC-2026-1223-BLIZZARD-SC2-ARCADE_KR.md) |  |
 | 12.23 | 캠퍼스 프랑스 (France Alumni 플랫폼, 기술 업체 경유, 프랑스) | 해외 | 중간 | 협력사·클라우드 경유 | [INC-2026-1223-CAMPUS-FRANCE-ALUMNI](global/INC-2026-1223-CAMPUS-FRANCE-ALUMNI_KR.md) |  |
 | 12.23 | 이스트포인트 서울 2026 (해시드벤처스 운영, 행사 포털) | 국내 | 중간(추정) | 계정·키 사용 (추정) | [INC-2026-1223-EASTPOINT-SEOUL](Korea/INC-2026-1223-EASTPOINT-SEOUL_KR.md) |  |
 | 12.23 | 리테일테크 (유지보수 요청·B2BMall 관리 시스템) | 국내 | 미상 | 미공개 | [INC-2026-1223-RETAILTECH](Korea/INC-2026-1223-RETAILTECH_KR.md) |  |
-| 12.23 | 웹젠 (글로벌 뮤 온라인) | 국내 게임 | 미상 | 미공개 | [INC-2026-1223-WEBZEN-MU-ONLINE-GLOBAL](Korea/INC-2026-1223-WEBZEN-MU-ONLINE-GLOBAL_KR.md) |  |
+| 12.23 | 웹젠 (글로벌 뮤 온라인·썬 클래식) | 국내 게임 | 미상 | 미공개 | [INC-2026-1223-WEBZEN-MU-ONLINE-GLOBAL](Korea/INC-2026-1223-WEBZEN-MU-ONLINE-GLOBAL_KR.md) |  |
 | 12.23 | 글로우데이즈 (화장품 리뷰 앱 글로우픽) | 국내 | 미상 | 미공개 | [INC-2026-1223-GLOWPICK](Korea/INC-2026-1223-GLOWPICK_KR.md) |  |
 | 12.23 | 웅진 (지주사, 임직원 정보) | 국내 | 미상 | 미공개 | [INC-2026-1223-WOONGJIN-HOLDINGS](Korea/INC-2026-1223-WOONGJIN-HOLDINGS_KR.md) |  |
 | 12.23 | 티맥스티베로 (사내 업무 시스템 GTIMS) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1223-TMAXTIBERO-GTIMS](Korea/INC-2026-1223-TMAXTIBERO-GTIMS_KR.md) |  |
@@ -168,6 +190,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.22 | 한국로렉스 (스위스 본사 IT 시스템) | 국내 | 미상 | 미공개 | [INC-2026-1222-ROLEX-KOREA](Korea/INC-2026-1222-ROLEX-KOREA_KR.md) |  |
 | 12.22 | 나인뷰 (주식 교육 플랫폼 나주다·나주다 스쿨) | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1222-NINEVIEW-NAJUDA](Korea/INC-2026-1222-NINEVIEW-NAJUDA_KR.md) |  |
 | 12.22 | 메가존 (호스팅케이알 도메인 서비스) | 국내 | 미상 | 미공개 | [INC-2026-1222-MEGAZONE-HOSTINGKR](Korea/INC-2026-1222-MEGAZONE-HOSTINGKR_KR.md) |  |
+| 12.22 | 일본전문의기구 (전문의·전공의 등록 시스템, 위탁사 경유, 일본) | 해외 | 중간(추정) | 협력사·클라우드 경유 | [INC-2026-1222-JP-MEDICAL-SPECIALTY-BOARD](global/INC-2026-1222-JP-MEDICAL-SPECIALTY-BOARD_KR.md) |  |
 | 12.22 | Xacte (의사 진료비 청구 플랫폼, 퀘벡주, 캐나다) | 해외 | 미상 | 미공개 | [INC-2026-1222-XACTE](global/INC-2026-1222-XACTE_KR.md) |  |
 | 12.22 | REALITY (아바타 라이브 방송 앱, 일본) | 해외 | 미상 | 미공개 | [INC-2026-1222-REALITY-APP](global/INC-2026-1222-REALITY-APP_KR.md) |  |
 | 12.22 | Paribu (가상자산 거래소, 튀르키예) | 해외 | 미상 | 미공개 | [INC-2026-1222-PARIBU](global/INC-2026-1222-PARIBU_KR.md) |  |
@@ -178,6 +201,8 @@ English: [LIST_EN.md](LIST_EN.md)
 | 12.22 | 수세인트마리시 (온타리오주, 캐나다) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1222-SAULT-STE-MARIE](global/INC-2026-1222-SAULT-STE-MARIE_KR.md) |  |
 | 12.22 | 퀸즐랜드주 보건부 MAPLE (외부 인허가 플랫폼, 호주) | 해외 | 중간(추정) | 협력사·클라우드 경유 | [INC-2026-1222-QLD-HEALTH-MAPLE](global/INC-2026-1222-QLD-HEALTH-MAPLE_KR.md) |  |
 | 12.22 | 체코 여러 도시 (시 경찰·주차 관리 시스템 공급업체 경유, 체코) | 해외 | 낮음(추정) | 웹·API 직접 공략 (추정) | [INC-2026-1222-CZECH-MUNICIPAL-PARKING-VENDOR](global/INC-2026-1222-CZECH-MUNICIPAL-PARKING-VENDOR_KR.md) |  |
+| 12.21 | Xchanging Italy (금융사 공용 IT 업체, DXC 자회사, 이탈리아) | 해외 | 미상 | 미공개 | [INC-2026-1221-XCHANGING-ITALY](global/INC-2026-1221-XCHANGING-ITALY_KR.md) |  |
+| 12.21 | ezTaxReturn (온라인 세금 신고, 미국) | 해외 | 미상 | 미공개 | [INC-2026-1221-EZTAXRETURN](global/INC-2026-1221-EZTAXRETURN_KR.md) |  |
 | 12.21 | 바다호스주 의회 (지자체 공용 전산, 스페인) | 해외 | 미상 | 미공개 | [INC-2026-1221-DIPUTACION-BADAJOZ](global/INC-2026-1221-DIPUTACION-BADAJOZ_KR.md) |  |
 | 12.21 | 카스텔·플라차다로시 (방문 예약 시스템, 스페인) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1221-PLATJA-DARO](global/INC-2026-1221-PLATJA-DARO_KR.md) |  |
 | 12.21 | 벨레스말라가시 (시 홈페이지, 스페인) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1221-VELEZ-MALAGA](global/INC-2026-1221-VELEZ-MALAGA_KR.md) |  |
@@ -539,6 +564,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 11.27 | 전북은행 | 국내 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1127-JB-BANK](Korea/INC-2026-1127-JB-BANK_KR.md) |  |
 | 11.27 | 굿닥 | 국내 | 낮음 | 웹·API 직접 공략 | [INC-2026-1127-GOODOC](Korea/INC-2026-1127-GOODOC_KR.md) |  |
 | 11.27 | 우정사업본부 (인터넷우체국) | 국내 | 낮음 | 웹·API 직접 공략 | [INC-2026-1127-EPOST](Korea/INC-2026-1127-EPOST_KR.md) | [보기](deep/INC-2026-1127-EPOST_DEEP_KR.md) |
+| 11.27 | 민카부 디 인포노이드 (주식 정보 MINKABU·자산관리 앱, 일본) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1127-MINKABU-MEDIA](global/INC-2026-1127-MINKABU-MEDIA_KR.md) |  |
 | 11.27 | 미즈노 (공공체육시설 관리 시스템 BIZ MANAGER, 오사카부·도치기현 등, 일본) | 해외 | 중간 | 계정·키 사용 | [INC-2026-1127-MIZUNO-BIZ-MANAGER](global/INC-2026-1127-MIZUNO-BIZ-MANAGER_KR.md) |  |
 | 11.27 | 영국 노동연금부(DWP) (영국) | 해외 | 미상 | 미공개 | [INC-2026-1127-UK-DWP](global/INC-2026-1127-UK-DWP_KR.md) |  |
 | 11.27 | Octopus (교통카드·결제, 홍콩) | 해외 | 미상 | 미공개 | [INC-2026-1127-OCTOPUS](global/INC-2026-1127-OCTOPUS_KR.md) |  |
@@ -704,6 +730,7 @@ English: [LIST_EN.md](LIST_EN.md)
 | 11.03 | Zyxel GS1900 스위치 제로데이 (48개국) | 해외 | 높음 | 웹·API 직접 공략 | [INC-2026-1103-ZYXEL-GS1900-ZERODAY](global/INC-2026-1103-ZYXEL-GS1900-ZERODAY_KR.md) |  |
 | 11.03 | Opsshield cPGuard 업데이트 서버 (여러 나라) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1103-OPSSHIELD-CPGUARD](global/INC-2026-1103-OPSSHIELD-CPGUARD_KR.md) |  |
 | 11.03 | Norad 보조금 신청 포털 (노르웨이) | 해외 | 중간 | 계정·키 사용 | [INC-2026-1103-NORAD-GRANT-PORTAL](global/INC-2026-1103-NORAD-GRANT-PORTAL_KR.md) |  |
+| 11.02 | 프레스티지 인터내셔널 (긴급출동 대행, 업무 시스템 PN2, 일본) | 해외 | 낮음(추정) | 웹·API 직접 공략 | [INC-2026-1102-PRESTIGE-INTERNATIONAL](global/INC-2026-1102-PRESTIGE-INTERNATIONAL_KR.md) |  |
 | 11.02 | 세가 페이브 (ALL.Net·Aime, 일본) | 해외 게임사 | 미상 | 미공개 | [INC-2026-1102-SEGA-FAVE-ALLNET](global/INC-2026-1102-SEGA-FAVE-ALLNET_KR.md) |  |
 | 11.02 | 인성데이타 (대구 공공배달앱 대구로) | 국내 | 미상 | 웹·API 직접 공략 (추정) | [INC-2026-1102-DAEGURO](Korea/INC-2026-1102-DAEGURO_KR.md) |  |
 | 11.02 | WorkOS (미국) | 해외 | 낮음 | 계정·키 사용 | [INC-2026-1102-WORKOS](global/INC-2026-1102-WORKOS_KR.md) |  |

@@ -17,14 +17,15 @@
 | Initial Access Path (attacker view) | Use of accounts/keys |
 | Failed Control (practitioner view) | Accounts/keys/sessions |
 | ATT&CK Initial Access | T1078 Valid Accounts (inferred mapping) |
-| Evidence | [Reported] |
-| Record Date | 2026-12-27 |
+| Evidence | [Official/Reported] |
+| Record Date | 2026-12-31 |
 
 ## 1. Incident Overview
 
 - From Dec 4 to Dec 9 unauthorized mass queries ran on the tax agency's Form 289 help service; it was disclosed on Dec 17. [Reported]
 - The function returned the name or company tied to a tax ID (NIF). Returns, bank accounts and passwords were not accessible, the agency says. [Reported]
 - The agency shut the help service down. [Reported]
+- 12.26: New unauthorized access was found. Valid certificates were used again, and tax addresses and birth dates were visible as well as names. The forms were blocked and the notice updated on 12.29. The count is undisclosed. [Official]
 
 ## 2. Attack Techniques
 
@@ -42,6 +43,7 @@
 
 - Andalucía Información, Oleada de ciberataques: de la DGT a la Universidad de Córdoba (2026.12.24): https://www.andaluciainformacion.es/espana/ciberataques-espana-dgt-hacienda-universidad-cordoba-ia/202612240921463574526.html
 - Zamora News, De Redsys a Renfe, Hacienda, Aena o SEUR: la oleada de ciberataques (2026.12.21): https://www.zamoranews.com/internacional/redsys-renfe-hacienda-aena-seur-oleada-ciberataques-que-pone-alerta-millones-espanoles/20261221102038427820.html
+- Agencia Tributaria, Update to the December 17 notice (2026.12.29): https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/29/actualizacion-aviso-17-diciembre-sobre-electronica.html
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

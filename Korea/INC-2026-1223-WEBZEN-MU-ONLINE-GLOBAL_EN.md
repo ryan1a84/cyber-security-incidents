@@ -1,24 +1,24 @@
-# [Incident Record] Webzen (웹젠) (global MU Online)
+# [Incident Record] Webzen (웹젠) (global MU Online and SUN Classic)
 
-> Summary: Some players' account IDs and email addresses; scale undisclosed. Unauthorized external access; path undisclosed.
+> Summary: Some players' account IDs and email addresses; scale undisclosed. Unauthorized access to a friend-invite event web server; path undisclosed.
 
 | Field | Value |
 |---|---|
 | Incident ID | INC-2026-1223-WEBZEN-MU-ONLINE-GLOBAL |
-| Target | Webzen (웹젠) (global MU Online) |
+| Target | Webzen (웹젠) (global MU Online and SUN Classic) |
 | Category | Domestic Game |
 | Occurred | early 12 |
 | Disclosed | 12.23 |
 | Type | Unauthorized access |
 | Damage | Some players' account IDs and email addresses; scale undisclosed |
-| Cause | Unauthorized external access; path undisclosed |
+| Cause | Unauthorized access to a friend-invite event web server; path undisclosed |
 | Impact Scale | Medium |
 | Attack Cost | Unknown |
 | Initial Access Path (attacker view) | Undisclosed |
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-28 |
+| Record Date | 2026-12-31 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,8 @@
 - 12.23: The company disclosed signs of intrusion and advised password changes. [Reported]
 - 12.25: It confirmed that account IDs and emails leaked. It found no evidence that passwords, tokens or payment data were exposed. [Official]
 - Whether this is the same attack as MU Monarch (INC-2026-1218-WEBZEN-MU-MONARCH) is unconfirmed. [Reported]
+- 12.28: The company said the breached system was a web server for a friend-invite event, separate from the game servers. [Reported]
+- SUN Classic global was named in the same notice. On 12.30 Webzen said no leak was confirmed there. On 12.31 DailySecu ran a headline saying IDs and emails leaked, but the article did not open. [Reported]
 
 ## 2. Attack Techniques
 
@@ -41,6 +43,8 @@
 
 - Webzen, Important Notice of a Personal Data Breach (2026.12.25): https://muonline.webzen.com/en/news/notices/all/35888/important-notice-of-a-personal-data-breach
 - Daily Secu, Webzen global MU Online also hacked (2026.12.28): https://www.dailysecu.com/news/articleView.html?idxno=210538
+- The Elec, Webzen event web server breached (2026.12.28): https://www.thelec.kr/news/articleView.html?idxno=67430
+- Metro Seoul, Year-end hacks at Neowiz, Webzen and Smilegate (2026.12.30): https://www.metroseoul.co.kr/article/20261230500727
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

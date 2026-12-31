@@ -18,12 +18,13 @@
 | Failed Control (practitioner view) | Vendor/cloud access |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Official] |
-| Record Date | 2026-12-28 |
+| Record Date | 2026-12-31 |
 
 ## 1. Incident Overview
 
 - 12.25: The prefecture disclosed it and stopped the service. Duplicates mean fewer actual people. [Official]
 - No misuse is confirmed. The date of the breach was not given. [Official]
+- 12.28: Three public works offices of Nara Prefecture said login IDs, names, emails and affiliations of 252 staff leaked through the same vendor. [Official]
 
 ## 2. Attack Techniques
 
@@ -37,6 +38,7 @@
 ## References
 
 - Toyama Prefecture, announcement on the road maintenance cloud leak (2026.12.25): https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html
+- Nara Prefecture, Road maintenance cloud data leak (2026.12.28): https://www.pref.nara.lg.jp/n136/p133092.html
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

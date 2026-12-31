@@ -18,13 +18,14 @@
 | Failed Control (practitioner view) | Accounts/keys/sessions |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Official] |
-| Record Date | 2026-12-27 |
+| Record Date | 2026-12-31 |
 
 ## 1. Incident Overview
 
 - Outsiders broke into German newsletter service CleverReach in the early hours of Dec 22. It was detected at 06:02 and ended at 06:52. [Official]
 - Client usernames, emails, addresses, phones, bcrypt password hashes, DKIM keys and REST API OAuth tokens were affected, plus recipient emails in some cases. Payment data were not. [Official]
 - All OAuth tokens were deleted, and clients were told to change passwords, renew DKIM keys and reconnect integrations. [Official]
+- 12.30: The City of Bregenz, Austria, said emails of its newsletter subscribers may have leaked. Some recipients got phishing aimed at bank data. The city changed passwords and told the data protection authority. [Reported]
 
 ## 2. Attack Techniques
 
@@ -41,6 +42,8 @@
 ## References
 
 - CleverReach, important information about a security incident (notice) (2026.12.26): https://support.cleverreach.com/hc/de/articles/42002378710930
+- VOL.AT, City of Bregenz hit by cyberattack (2026.12.30): https://www.vol.at/stadt-bregenz-ist-opfer-eines-cyberangriffs/11709875
+- Der Standard, City of Bregenz hit by cyberattack (2026.12.30): https://www.derstandard.at/story/3000000356378/stadt-bregenz-opfer-eines-cyberangriffs
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

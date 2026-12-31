@@ -2,14 +2,14 @@
 
 # Check and Detection Data
 
-Incident records arranged so that security staff can use them directly for checks and detection. Record date 2026-12-30.
+Incident records arranged so that security staff can use them directly for checks and detection. Record date 2026-12-31.
 
 | File | Contents |
 |---|---|
-| [ioc_EN.csv](ioc_EN.csv) | 1,545 indicators of compromise, 78 incidents, 122 sources |
+| [ioc_EN.csv](ioc_EN.csv) | 1,546 indicators of compromise, 79 incidents, 123 sources |
 | [cve_EN.csv](cve_EN.csv), [CVE_EN.md](CVE_EN.md) | 60 CVEs, 49 related incidents |
 | [DETECTION_EN.md](DETECTION_EN.md) | 24 detection points by intrusion path |
-| [detection_map_EN.csv](detection_map_EN.csv) | 1,170 incidents linked to detection points |
+| [detection_map_EN.csv](detection_map_EN.csv) | 1,197 incidents linked to detection points |
 
 The Korean files (`ioc.csv`, `cve.csv`, `detection_map.csv`) have the same rows in the same order.
 
@@ -20,7 +20,7 @@ All lists follow [LIST_EN.md](../LIST_EN.md): **newest first by incident disclos
 ## Using ioc_EN.csv
 
 - Only values printed in the source are included. IPs, domains, URLs and emails are defanged with `[.]` and `hxxp`. To restore them: `sed 's/\[\.\]/./g; s/\[:\]/:/g; s/\[@\]/@/g; s/hxxp/http/g'`
-- `use`: `consider blocking` 784 rows, `investigate` 750 rows, `pattern` 11 rows. IPs older than 90 days and values with a false-positive risk are `investigate`. **Check your own logs before blocking, even for `consider blocking`.**
+- `use`: `consider blocking` 784 rows, `investigate` 751 rows, `pattern` 11 rows. IPs older than 90 days and values with a false-positive risk are `investigate`. **Check your own logs before blocking, even for `consider blocking`.**
 - `relation`: `direct` (seen in that incident), `same campaign`, `same group` (another attack by the same group), `inferred link`. The 15 `inferred link` rows (Douzone, T1) come from attacks on the same product at the same time, and the companies have not confirmed them.
 - `evidence`: `official` is the affected organization, an authority or the product vendor; `reported` is a security firm or the press.
 - `git-commit` values are 40-character commit IDs. Do not mix them with SHA-1 file hashes. `account` and `filename` values can match normal names.
@@ -33,6 +33,6 @@ All lists follow [LIST_EN.md](../LIST_EN.md): **newest first by incident disclos
 
 ## detection_map_EN.csv
 
-Linked automatically from the cause text of each record. With `basis` `key example` (112) or `cause text` (399) the items fit the cause; with `path only` (233) or `path undisclosed` (426) they are items common after entry.
+Linked automatically from the cause text of each record. With `basis` `key example` (112) or `cause text` (410) the items fit the cause; with `path only` (233) or `path undisclosed` (442) they are items common after entry.
 
 License: CC BY 4.0. See [how to credit](../README_EN.md#license-and-attribution).
