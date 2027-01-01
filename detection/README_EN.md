@@ -15,7 +15,7 @@ The Korean files (`ioc.csv`, `cve.csv`, `detection_map.csv`) have the same rows 
 
 ## Order
 
-All lists follow [LIST_EN.md](../LIST_EN.md): **newest first by incident disclosure date**, Korean and overseas incidents together. The date is in the `incident_date` column. When a row has several incidents, the most recent date is used and the IDs are listed newest first. For CVEs, confirmed incidents come first; if there are only inferred ones, their date is used. DETECTION_EN.md is grouped by intrusion path, and only its examples are sorted by date.
+Each file covers all years. All lists follow the [incident lists](../README_EN.md#list): **newest first by incident disclosure date**, Korean and overseas incidents together. The date is in the `incident_date` column. When a row has several incidents, the most recent date is used and the IDs are listed newest first. For CVEs, confirmed incidents come first; if there are only inferred ones, their date is used. DETECTION_EN.md is grouped by intrusion path, and only its examples are sorted by date.
 
 ## Using ioc_EN.csv
 

@@ -1,8 +1,8 @@
 한국어: [README.md](README.md)
 
-# 2026 Overseas Security Incident Records (per incident)
+# Overseas Security Incident Records (per incident, 2026 onward)
 
-These records store, one per incident, the overseas incidents used in the Chapter 5 comparison and Appendix C of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)". The <!--n:ov_game-->31<!--/n--> overseas game company records are also in this folder; they are listed with domestic incidents in the parent [LIST_EN.md](../LIST_EN.md).
+These records store, one per incident, the overseas incidents used in the Chapter 5 comparison and Appendix C of the yearly reports. The <!--n:ov_game-->31<!--/n--> overseas game company records are also in this folder; they are listed with domestic incidents in the [2027 list](../LIST_2027_EN.md) and the [2026 list](../LIST_2026_EN.md). Records are in folders by disclosure year. Counts are cumulative since 2026.
 
 - Counts: <!--n:regions-->729 overseas incidents (North America 241, Asia-Pacific/Middle East 251, Europe 170, Campaign 67)<!--/n-->
 - License: CC BY 4.0. Please credit the source whenever you use it. See the [parent README](../README_EN.md#license-and-attribution).
@@ -12,4 +12,4 @@ These records store, one per incident, the overseas incidents used in the Chapte
 
 ## List
 
-The <!--n:overseas-->729<!--/n--> overseas incidents are listed with domestic incidents in the parent [LIST_EN.md](../LIST_EN.md) (Category `Overseas`).
+The <!--n:overseas-->729<!--/n--> overseas incidents are listed with domestic incidents in the [2027 list](../LIST_2027_EN.md) and the [2026 list](../LIST_2026_EN.md) (Category `Overseas`).

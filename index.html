@@ -2,9 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<title>2026 보안사고 기록 검색</title>
-<meta name="description" content="2026년 국내·해외 보안사고와 IOC, CVE, 탐지 포인트를 찾아보는 검색 페이지">
-<meta property="og:title" content="2026 보안사고 기록 검색">
+<title>보안사고 기록 검색</title>
+<meta name="description" content="2026년부터 공개된 국내·해외 보안사고와 IOC, CVE, 탐지 포인트를 찾아보는 검색 페이지">
+<meta property="og:title" content="보안사고 기록 검색">
 <meta property="og:description" content="국내·해외 보안사고 기록과 IOC, CVE, 탐지 포인트 검색">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:,">
@@ -105,6 +105,11 @@ ol{list-style:none;margin:0;padding:0}
 .it{border-bottom:1px solid var(--line)}
 .it>button{display:grid;grid-template-columns:50px 1fr;column-gap:8px;width:100%;text-align:left;padding:12px 0}
 .it time{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.45}
+.it time small{display:block;font-size:13px;font-weight:450;color:var(--mute)}
+.yr{display:flex;gap:6px;margin-top:4px}
+.yr button{flex:1;min-height:44px;border:1px solid var(--line);border-radius:6px;font-size:15px;font-variant-numeric:tabular-nums}
+.yr small{font-size:13px;color:var(--mute)}
+.yr [aria-pressed=true]{background:var(--key);color:var(--onkey);border-color:var(--key)}.yr [aria-pressed=true] small{color:inherit}
 .it .n{font-weight:700;font-size:17px;line-height:1.35}
 .it .s{grid-column:2;font-size:15px;color:var(--mute);line-height:1.45;margin-top:2px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
 .it .s:has(mark){-webkit-line-clamp:3}
@@ -181,7 +186,7 @@ footer .wrap{grid-template-columns:5fr 7fr;gap:40px}
   <div class="lang" role="group" aria-label="언어"><span aria-current="true">한국어</span><a id="lang" href="index_EN.html" lang="en" hreflang="en">English</a></div>
   <nav class="nav" id="nav" aria-label="메뉴"><a href="#s" data-go="inc">사고 검색</a><a href="#ioc" data-go="ioc">IOC</a><a href="#cve" data-go="cve">CVE</a><a href="#detect" data-go="detect">탐지 포인트</a></nav>
   <div>
-    <h1>2026 보안사고 기록 검색</h1>
+    <h1>보안사고 기록 검색</h1>
     <!-- 기준일은 README와 같은 표시라 make_stats.py가 채울 수 있음 -->
     <p><span id="total">기록을 불러오는 중</span> · 기준일 <!--n:date-->2027-01-01<!--/n--></p>
   </div>
@@ -208,7 +213,9 @@ footer .wrap{grid-template-columns:5fr 7fr;gap:40px}
     <div class="fbody" id="fbody">
       <div class="mx" id="mx"></div>
       <p class="hint">칸을 누르면 그 조합만 보고, 줄·열 이름은 여러 개 고를 수 있습니다.</p>
-      <div class="bar" style="margin-top:12px"><h2>공개 월</h2><span class="key" aria-hidden="true"><span><i></i>국내</span><span><i class="ov"></i>해외</span></span></div>
+      <div class="bar" style="margin-top:12px"><h2>공개 연월</h2><span class="key" aria-hidden="true"><span><i></i>국내</span><span><i class="ov"></i>해외</span></span></div>
+      <div class="yr" id="yr" role="group" aria-label="공개 연도"></div>
+      <p class="hint" id="span"></p>
       <div class="mo" id="mo"></div>
     </div>
   </section>
@@ -261,7 +268,7 @@ footer .wrap{grid-template-columns:5fr 7fr;gap:40px}
 <footer><div class="wrap">
   <div>
     <h2>출처와 이용 조건</h2>
-    <p id="cite">출처: ryan1a84, 「2026년 보안사고 기록 (건별)」, https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0)</p>
+    <p id="cite">출처: ryan1a84, 「보안사고 기록 (건별)」, https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0)</p>
     <p><button type="button" class="tool" id="citeb">출처 문구 복사</button></p>
     <p><a href="https://github.com/ryan1a84/cyber-security-incidents">GitHub 저장소</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.ko">CC BY 4.0</a></p>
     <p>해외 사고는 규모가 큰 건 위주이고 전수 목록이 아닙니다. 여기에 없다고 유출이 없었다는 뜻은 아닙니다.</p>
@@ -295,8 +302,8 @@ const num = n => n.toLocaleString('ko-KR');
 const norm = s => String(s ?? '').normalize('NFC').toLowerCase().replace(/[\s\-_·.,()'"&]/g, '');
 const EST = /\s*\(추정\)\s*$/;
 
-let rows = [], shown = PAGE, open = '', view = 'inc';
-const fresh = () => ({q:'', r:'', g:false, x:false, p:new Set(), c:new Set(), m:new Set()});
+let rows = [], years = [], shown = PAGE, open = '', view = 'inc';
+const fresh = () => ({q:'', r:'', g:false, x:false, p:new Set(), c:new Set(), y:0, m:new Set()});   // y 공개 연도(0은 전체), m 공개 연월 202612
 let st = fresh();
 
 // ── 데이터 정리: index.json 한 줄 → 화면용 값 ──
@@ -304,7 +311,7 @@ function prep(r, i) {
   const [mm, dd] = r.pub.split('.').map(Number);
   const pi = PATHS.findIndex(p => p[0] === r.path.replace(EST, ''));
   const ci = COSTS.indexOf(r.attack_cost.replace(EST, ''));
-  return {...r, name:plain(r.name), damage:plain(r.damage), cause:plain(r.cause), i, mm, day: mm*100 + dd, date: String(mm).padStart(2,'0') + '.' + String(dd).padStart(2,'0'),
+  return {...r, name:plain(r.name), damage:plain(r.damage), cause:plain(r.cause), i, day: r.year*10000 + mm*100 + dd, date: String(mm).padStart(2,'0') + '.' + String(dd).padStart(2,'0'), ym: r.year*100 + mm,
     pi: pi < 0 ? 3 : pi, ci: ci < 0 ? 3 : ci, pe: EST.test(r.path), ce: EST.test(r.attack_cost),
     kr: r.kind.startsWith('국내'), game: r.kind.includes('게임'),
     claim: /주장/.test(r.damage + r.cause + r.evidence),
@@ -317,7 +324,7 @@ function prep(r, i) {
 const words = () => st.q.replace(/[ㄱ-ㅎㅏ-ㅣ]+$/, '').split(/\s+/).map(norm).filter(Boolean);
 function match(r, ws) {              // 2 이름, 1 내용, 0 없음
   if (!ws.length) return 2;
-  if (ws.every(w => r.nameKey.includes(w) || (w.startsWith('inc2026') && r.idKey.includes(w)))) return 2;
+  if (ws.every(w => r.nameKey.includes(w) || (/^inc20\d\d/.test(w) && r.idKey.includes(w)))) return 2;
   return ws.every(w => r.nameKey.includes(w) || r.bodyKey.includes(w)) ? 1 : 0;
 }
 function pass(r, skip = '') {
@@ -325,17 +332,19 @@ function pass(r, skip = '') {
     && (skip === 'g' || !st.g || r.game)
     && (skip === 'x' || !st.x || !(r.pe || r.ce))
     && (skip === 'pc' || ((!st.p.size || st.p.has(r.pi)) && (!st.c.size || st.c.has(r.ci))))
-    && (skip === 'm' || !st.m.size || st.m.has(r.mm));
+    && (skip === 'y' || !st.y || st.y === r.year)
+    && (skip === 'y' || skip === 'm' || !st.m.size || st.m.has(r.ym));
 }
 
-// ── 주소에 필터 담기: #s-kr-game-p0-c0-m12-q<글자 코드> 또는 #<사고 ID> ──
+// ── 주소에 필터 담기: #s-kr-game-p0-c0-y2026-m202612-q<글자 코드> 또는 #<사고 ID> ──
+// 연도가 없던 때(2026년)에 복사한 링크의 m12는 2026년 12월로 읽음
 const hex = s => [...new TextEncoder().encode(s)].map(b => b.toString(16).padStart(2,'0')).join('');
 const unhex = h => { try { return new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(h.match(/../g) || [], x => parseInt(x,16))); } catch { return ''; } };
 const sorted = s => [...s].sort((a,b) => a-b);
 function encode() {
   const t = ['s'];
   if (st.r) t.push(st.r); if (st.g) t.push('game'); if (st.x) t.push('firm');
-  sorted(st.p).forEach(v => t.push('p'+v)); sorted(st.c).forEach(v => t.push('c'+v)); sorted(st.m).forEach(v => t.push('m'+v));
+  sorted(st.p).forEach(v => t.push('p'+v)); sorted(st.c).forEach(v => t.push('c'+v)); if (st.y) t.push('y'+st.y); sorted(st.m).forEach(v => t.push('m'+v));
   if (st.q.trim()) t.push('q' + hex(st.q.trim()));
   return t.length > 1 ? t.join('-') : '';
 }
@@ -350,9 +359,15 @@ function decode(h) {
     else if (t === 'firm') st.x = true;
     else if (/^p[0-3]$/.test(t)) st.p.add(+t[1]);
     else if (/^c[0-3]$/.test(t)) st.c.add(+t[1]);
-    else if (/^m([1-9]|1[0-2])$/.test(t)) st.m.add(+t.slice(1));
+    else if (/^y20\d\d$/.test(t) && years.includes(+t.slice(1))) st.y = +t.slice(1);
+    else if (/^m([1-9]|1[0-2])$/.test(t)) st.m.add(202600 + +t.slice(1));
+    else if (/^m20\d\d(0[1-9]|1[0-2])$/.test(t)) st.m.add(+t.slice(1));
     else if (/^q([0-9a-f]{2})+$/.test(t)) st.q = unhex(t.slice(1));
   }
+  // 고른 달이 표에 보이도록 그 연도를 폄
+  const ys = new Set([...st.m].map(v => Math.floor(v/100)));
+  if (st.y) st.m = new Set([...st.m].filter(v => Math.floor(v/100) === st.y));
+  else if (years.length > 1 && ys.size === 1) st.y = [...ys][0];
 }
 const cur = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; } };
 let mine = null;
@@ -371,25 +386,27 @@ const hl = (s, raw) => {
     part.replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), m => '\u0001' + m + '\u0002')).join('');
   return out.replace(/\u0001/g, '<mark>').replace(/\u0002/g, '</mark>');
 };
+// 여러 해가 섞여 보일 때만 날짜 아래에 연도를 붙임
+const when = (y, md, mix) => md + (mix ? `<small>${y}</small>` : '');
 const pathTag = r => `<span class="pt p${r.pi}"><span class="sw${r.pe ? ' est' : ''}"></span>${r.pi === 3 ? '경로 미공개' : esc(PATHS[r.pi][0])}${r.pe ? ' (추정)' : ''}</span>`;
 const costTag = r => `<span class="k${r.ci === 0 ? ' lo' : r.ci === 3 ? ' un' : ''}${r.ce ? ' est' : ''}">비용 ${COSTS[r.ci]}${r.ce ? ' (추정)' : ''}</span>`;
 
 function item(r, raw) {
   const on = open === r.id;
   return `<li class="it${on ? ' open' : ''}" data-id="${esc(r.id)}"><button type="button" aria-expanded="${on}">
-<time datetime="2026-${r.date.replace('.','-')}">${r.date}</time><span class="n">${hl(r.name, raw)}</span>
+<time datetime="${r.year}-${r.date.replace('.','-')}">${when(r.year, r.date, years.length > 1 && !st.y)}</time><span class="n">${hl(r.name, raw)}</span>
 <span class="s">${hl(r.damage, raw)}</span>
 <span class="tg">${pathTag(r)}${costTag(r)}${r.claim ? '<span class="k say">주장 포함</span>' : ''}${r.game ? '<span>게임사</span>' : ''}</span></button>${on ? detail(r, raw) : ''}</li>`;
 }
 function detail(r, raw) {
-  const d = [['발생 / 공개', `${esc(r.occurred || '미기재')} / ${r.date}`], ['피해', hl(r.damage, raw)], ['원인', hl(r.cause, raw)],
+  const d = [['발생 / 공개', `${esc(r.occurred || '미기재')} / ${r.year}.${r.date}`], ['피해', hl(r.damage, raw)], ['원인', hl(r.cause, raw)],
     ['침투 경로', esc(r.path)], ['공격 비용', esc(r.attack_cost)], ['무너진 통제', esc(r.control)], ['유형', esc(r.type || '미기재')],
     ['피해 규모', esc(r.scale || '미기재')], ['구분', esc(r.kind + (r.country ? ' · ' + r.country : ''))], ['근거', esc(r.evidence)]];
   const f = REPO + r.file.split('/').map(encodeURIComponent).join('/');
   return `<div class="more"><dl>${d.map(([a,b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>
 ${r.claim ? '<p class="warn"><span class="k say">주장 포함</span> 위 내용에 확인되지 않은 주장이 섞여 있습니다. 기록의 근거 태그를 확인하세요.</p>' : ''}
 <div class="rel" data-rel="${esc(r.id)}">${rel(r.id)}</div>
-<div class="go"><a href="${esc(f)}">GitHub 기록 보기</a><a href="${esc(f.replace('_KR.md','_EN.md'))}">English</a>${r.deep ? `<a href="${esc(REPO + 'deep/' + r.id + '_DEEP_KR.md')}">심층 분석</a>` : ''}<button type="button" data-copy="link">이 건 링크 복사</button><button type="button" data-copy="cite">출처 문구 복사</button></div></div>`;
+<div class="go"><a href="${esc(f)}">GitHub 기록 보기</a><a href="${esc(f.replace('_KR.md','_EN.md'))}">English</a>${r.deep ? `<a href="${esc(REPO + 'deep/' + r.id.slice(4,8) + '/' + r.id + '_DEEP_KR.md')}">심층 분석</a>` : ''}<button type="button" data-copy="link">이 건 링크 복사</button><button type="button" data-copy="cite">출처 문구 복사</button></div></div>`;
 }
 
 function draw() {
@@ -419,10 +436,18 @@ function draw() {
   $('est').textContent = st.x ? '추정 제외 중' : `추정 ${num(by('x').filter(r => r.pe || r.ce).length)}건 제외`;
 
   // 월
-  const kr = Array(13).fill(0), ov = Array(13).fill(0); by('m').forEach(r => (r.kr ? kr : ov)[r.mm]++);
-  const mm = Math.max(1, ...kr, ...ov);    // 위아래 막대는 같은 눈금
-  $('mo').innerHTML = kr.slice(1).map((k,x) => { const m = x+1, o = ov[m], on = st.m.has(m), z = n => n ? '' : ' z';
-    return `<button type="button" id="m-${m}" data-m="${m}" aria-pressed="${on}" class="${st.m.size && !on ? 'off' : ''}" aria-label="${m}월 공개, 국내 ${k}건, 해외 ${o}건"><span class="${z(k)}">${k}</span><i class="up${z(k)}" style="height:${k/mm*100}%"></i><b>${m}</b><i class="dn${z(o)}" style="height:${o/mm*100}%"></i><span class="${z(o)}">${o}</span></button>`; }).join('');
+  // 연도를 고르면 그해 1~12월, 전체면 가장 최근 달까지 12개월
+  const Y = by('y'), last = rows.length ? Math.max(...rows.map(r => r.ym)) : 202612;
+  $('yr').hidden = years.length < 2;
+  $('yr').innerHTML = [0, ...years].map(y => `<button type="button" id="y-${y}" data-y="${y}" aria-pressed="${st.y === y}">${y || '전체'} <small>${num(Y.filter(r => !y || r.year === y).length)}</small></button>`).join('');
+  const end = st.y ? st.y*12 + 11 : Math.floor(last/100)*12 + last%100 - 1;
+  const cols = Array.from({length:12}, (_, x) => { const n = end - 11 + x; return Math.floor(n/12)*100 + n%12 + 1; });
+  const ymText = v => `${Math.floor(v/100)}년 ${v%100}월`;
+  $('span').hidden = years.length < 2 || !!st.y; $('span').textContent = `최근 12개월: ${ymText(cols[0])} ~ ${ymText(cols[11])}`;
+  const kr = {}, ov = {}; cols.forEach(v => kr[v] = ov[v] = 0); by('m').forEach(r => { if (r.ym in kr) (r.kr ? kr : ov)[r.ym]++; });
+  const mm = Math.max(1, ...Object.values(kr), ...Object.values(ov));    // 위아래 막대는 같은 눈금
+  $('mo').innerHTML = cols.map(v => { const m = v%100, k = kr[v], o = ov[v], on = st.m.has(v), z = n => n ? '' : ' z';
+    return `<button type="button" id="m-${v}" data-m="${v}" aria-pressed="${on}" class="${st.m.size && !on ? 'off' : ''}" aria-label="${ymText(v)} 공개, 국내 ${k}건, 해외 ${o}건"><span class="${z(k)}">${k}</span><i class="up${z(k)}" style="height:${k/mm*100}%"></i><b>${m}</b><i class="dn${z(o)}" style="height:${o/mm*100}%"></i><span class="${z(o)}">${o}</span></button>`; }).join('');
 
   // 결과
   const all = hit.filter(([r]) => pass(r)), A = all.filter(x => x[1] === 2).map(x => x[0]), B = all.filter(x => x[1] === 1).map(x => x[0]);
@@ -435,7 +460,8 @@ function draw() {
   sorted(st.p).forEach(v => chips.push(['p'+v, PATHS[v][0] === '미공개' ? '경로 미공개' : PATHS[v][0]]));
   sorted(st.c).forEach(v => chips.push(['c'+v, '비용 ' + COSTS[v]]));
   if (st.x) chips.push(['x','추정 제외']);
-  sorted(st.m).forEach(v => chips.push(['m'+v, v + '월']));
+  if (st.y) chips.push(['y', st.y + '년']);
+  sorted(st.m).forEach(v => chips.push(['m'+v, ymText(v)]));
   $('chips').innerHTML = chips.map(([k,t]) => `<button type="button" id="chip-${k}" data-k="${k}" aria-label="${t} 조건 빼기">${t} ×</button>`).join('');
   $('reset').hidden = !f; $('qx').hidden = !st.q;
 
@@ -502,12 +528,13 @@ $('mx').addEventListener('click', e => {
   redraw();
 });
 $('mo').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { flip(st.m, +b.dataset.m); redraw(); } });
+$('yr').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { st.y = +b.dataset.y; st.m.clear(); redraw(); } });
 $('est').addEventListener('click', () => { st.x = !st.x; redraw(); });
 $('fold').addEventListener('click', () => { want = !$('side').classList.contains('folded'); fold(); });
 $('reset').addEventListener('click', () => { st = fresh(); $('q').value = ''; want = null; redraw(); });
 $('chips').addEventListener('click', e => {
   const k = e.target.closest('button')?.dataset.k; if (!k) return;
-  if (k === 'r') st.r = ''; else if (k === 'g') st.g = false; else if (k === 'x') st.x = false; else st[k[0]].delete(+k.slice(1));
+  if (k === 'r') st.r = ''; else if (k === 'g') st.g = false; else if (k === 'x') st.x = false; else if (k === 'y') { st.y = 0; st.m.clear(); } else st[k[0]].delete(+k.slice(1));
   redraw();
 });
 $('next').addEventListener('click', () => { shown += PAGE; draw(); });
@@ -518,7 +545,7 @@ $('list').addEventListener('click', e => {
   const li = e.target.closest('.it'); if (!li) return;
   const r = rows.find(x => x.id === li.dataset.id), c = e.target.closest('[data-copy]');
   if (c) return copy(c.dataset.copy === 'link' ? urlFor(r.id)
-    : `출처: ryan1a84, 「2026년 보안사고 기록 (건별)」 ${r.id}, ${REPO + r.file} (CC BY 4.0)`, '', c);
+    : `출처: ryan1a84, 「보안사고 기록 (건별)」 ${r.id}, ${REPO + r.file} (CC BY 4.0)`, '', c);
   if (!e.target.closest('.it>button')) return;
   open = open === r.id ? '' : r.id;
   const raw = words().length ? st.q.trim().split(/\s+/) : [];
@@ -615,7 +642,7 @@ const refang = s => s.replace(/\[(.)\]/g, '$1').replace(/hxxp/gi, 'http').toLowe
 const rowOf = id => rows.find(r => r.id === id);
 const nameOf = id => rowOf(id)?.name || id;
 const incLink = id => rowOf(id) ? `<a href="#${esc(id)}">${esc(nameOf(id))}</a>` : esc(id);
-const day = d => d.slice(5).replace('-', '.');
+const day = d => d.replace(/-/g, '.');
 const out = (url, t) => /^https?:\/\//.test(url) ? `<a href="${esc(url)}" rel="noopener">${esc(t)}</a>` : esc(t);
 function hay(x) {                     // 찾을 글자 모음은 한 번만 만듦
   if (x.hay) return x.hay;
@@ -640,20 +667,20 @@ const Vitem = {
     const d = [['패치 버전', esc(x.fixed)], ['영향 버전', esc(x.affected)], ['인증', esc(x.auth)], ['악용 근거', esc(x.exploited_basis)],
       ['KEV 등재', esc(x.kev_added || '미등재')], ['랜섬웨어', esc(x.ransomware)], ['CVSS', esc(x.cvss || '미확인')], ['관련 사고', inc]];
     if (x.note) d.push(['참고', esc(x.note)]);
-    return fold4(x.cve, day(x.incident_date), x.product, `${x.cve} · ${x.vuln_type}`,
+    return fold4(x.cve, when(x.incident_date.slice(0,4), day(x.incident_date).slice(5), years.length > 1), x.product, `${x.cve} · ${x.vuln_type}`,
       `<span>${esc(x.cve)}</span>${x.ransomware === '확인' ? '<span class="k lo">랜섬웨어 악용</span>' : ''}${x.auth === '불필요' ? '<span class="k">인증 불필요</span>' : ''}${x.ids.length ? '' : '<span class="k est">사고 연결 추정</span>'}`,
       () => `<dl><dt>유형</dt><dd>${esc(x.vuln_type)}</dd>${d.map(([a,b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>
 <div class="go">${/^https?:/.test(x.vendor_url) ? out(x.vendor_url, '권고·분석 원문') : ''}${out(x.nvd_url, 'NVD')}<button type="button" data-one="${esc(x.cve)}">이 항목 링크 복사</button></div>`);
   },
   detect: (x, i, list) => (i && list[i-1].group === x.group ? '' : `<li class="grp">${esc(x.group)}</li>`)
-    + fold4(x.id, x.id, x.title, '', `<span>조건 ${x.conds.length}개${x.conds.some(c => c.kind === '제안') ? `, 이 중 제안 ${x.conds.filter(c => c.kind === '제안').length}개` : ''}</span>`,
+    + fold4(x.id, esc(x.id), x.title, '', `<span>조건 ${x.conds.length}개${x.conds.some(c => c.kind === '제안') ? `, 이 중 제안 ${x.conds.filter(c => c.kind === '제안').length}개` : ''}</span>`,
       () => `<ul class="cs">${x.conds.map(c => `<li><span class="k ${c.kind === '원문' ? 'lo' : 'est'}">${c.kind}</span><span>${esc(c.text)}${c.url ? ` ${out(c.url, c.src)}` : ''}</span></li>`).join('')}</ul>
-<dl><dt>로그</dt><dd>${esc(x.log)}</dd><dt>오탐 줄이기</dt><dd>${esc(x.fp)}</dd><dt>ATT&amp;CK</dt><dd>${esc(x.attack)}</dd><dt>사고 예</dt><dd>${x.ex.map(i => `${rowOf(i)?.date || ''} ${incLink(i)}`).join(', ')}</dd></dl>
+<dl><dt>로그</dt><dd>${esc(x.log)}</dd><dt>오탐 줄이기</dt><dd>${esc(x.fp)}</dd><dt>ATT&amp;CK</dt><dd>${esc(x.attack)}</dd><dt>사고 예</dt><dd>${x.ex.map(i => `${rowOf(i) ? rowOf(i).year + '.' + rowOf(i).date : ''} ${incLink(i)}`).join(', ')}</dd></dl>
 <div class="go"><button type="button" data-one="${esc(x.id)}">이 항목 링크 복사</button></div>`)
 };
 function fold4(id, left, title, sub, tags, body) {
   const on = vs.open.has(id);
-  return `<li class="it${on ? ' open' : ''}" data-id="${esc(id)}"><button type="button" aria-expanded="${on}"><time>${esc(left)}</time><span class="n">${esc(title)}</span>${sub ? `<span class="s">${esc(sub.split(' · ').slice(1).join(' · '))}</span>` : ''}<span class="tg">${tags}</span></button>${on ? `<div class="more">${body()}</div>` : ''}</li>`;
+  return `<li class="it${on ? ' open' : ''}" data-id="${esc(id)}"><button type="button" aria-expanded="${on}"><time>${left}</time><span class="n">${esc(title)}</span>${sub ? `<span class="s">${esc(sub.split(' · ').slice(1).join(' · '))}</span>` : ''}<span class="tg">${tags}</span></button>${on ? `<div class="more">${body()}</div>` : ''}</li>`;
 }
 
 function encodeV() {
@@ -722,7 +749,7 @@ function show(v) {
   view = v;
   document.querySelectorAll('[data-v]').forEach(el => el.hidden = (el.dataset.v === 'inc') !== (v === 'inc'));
   document.querySelectorAll('#nav a').forEach(a => a.dataset.go === v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  document.title = (v === 'inc' ? '' : VIEWS[v].name + ' · ') + '2026 보안사고 기록 검색';
+  document.title = (v === 'inc' ? '' : VIEWS[v].name + ' · ') + '보안사고 기록 검색';
   if (v === 'inc') return;
   $('vq').placeholder = VIEWS[v].ph; $('vq').setAttribute('aria-label', VIEWS[v].ph); $('vhint').innerHTML = VIEWS[v].hint;
   $('vmanual').hidden = true;
@@ -786,6 +813,7 @@ async function boot() {
   const m = VIEW.exec(cur()); show(m ? m[1] : 'inc'); if (m) load4(m[1]).catch(() => {});
   try {
     rows = (await load()).map(prep).sort((a,b) => b.day - a.day || a.i - b.i);
+    years = [...new Set(rows.map(r => r.year))].sort((a,b) => b - a);
     const kr = rows.filter(r => r.kr).length;
     $('total').textContent = `${num(rows.length)}건 (국내 ${num(kr)}, 해외 ${num(rows.length - kr)})`;
     route();

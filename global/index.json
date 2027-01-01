@@ -1,7 +1,7 @@
 [
  {
   "id": "INC-2026-1219-ZIPAIR-CHAT",
-  "file": "global/INC-2026-1219-ZIPAIR-CHAT_KR.md",
+  "file": "global/2026/INC-2026-1219-ZIPAIR-CHAT_KR.md",
   "pub": "12.19",
   "occurred": "2026.12 (접근 시점 미공개)",
   "name": "ZIPAIR (항공, 채팅 상담 시스템, 일본)",
@@ -24,7 +24,7 @@
  },
  {
   "id": "INC-2026-1214-WIZZ-AIR",
-  "file": "global/INC-2026-1214-WIZZ-AIR_KR.md",
+  "file": "global/2026/INC-2026-1214-WIZZ-AIR_KR.md",
   "pub": "12.14",
   "occurred": "12.10 탐지",
   "name": "Wizz Air (항공, 헝가리)",
@@ -47,7 +47,7 @@
  },
  {
   "id": "INC-2026-1214-US-STATES-UI-SYSTEMS",
-  "file": "global/INC-2026-1214-US-STATES-UI-SYSTEMS_KR.md",
+  "file": "global/2026/INC-2026-1214-US-STATES-UI-SYSTEMS_KR.md",
   "pub": "12.14",
   "occurred": "12.4~",
   "name": "미국 주 정부 실업수당·결제 시스템 연쇄 공격 (미국)",
@@ -70,7 +70,7 @@
  },
  {
   "id": "INC-2026-1212-LOT-POLISH-AIRLINES",
-  "file": "global/INC-2026-1212-LOT-POLISH-AIRLINES_KR.md",
+  "file": "global/2026/INC-2026-1212-LOT-POLISH-AIRLINES_KR.md",
   "pub": "12.12",
   "occurred": "",
   "name": "LOT 폴란드항공 (폴란드)",
@@ -93,7 +93,7 @@
  },
  {
   "id": "INC-2026-1211-US-STATE-DEPT-PAYMENT",
-  "file": "global/INC-2026-1211-US-STATE-DEPT-PAYMENT_KR.md",
+  "file": "global/2026/INC-2026-1211-US-STATE-DEPT-PAYMENT_KR.md",
   "pub": "12.11",
   "occurred": "",
   "name": "미국 국무부 (해외 근무자 지급 시스템, 미국)",
@@ -116,7 +116,7 @@
  },
  {
   "id": "INC-2026-1211-RADNET",
-  "file": "global/INC-2026-1211-RADNET_KR.md",
+  "file": "global/2026/INC-2026-1211-RADNET_KR.md",
   "pub": "12.11",
   "occurred": "",
   "name": "RadNet (미국)",
@@ -139,7 +139,7 @@
  },
  {
   "id": "INC-2026-1211-AVANT",
-  "file": "global/INC-2026-1211-AVANT_KR.md",
+  "file": "global/2026/INC-2026-1211-AVANT_KR.md",
   "pub": "12.11",
   "occurred": "4.8",
   "name": "Avant (온라인 대출, 미국)",
@@ -162,7 +162,7 @@
  },
  {
   "id": "INC-2026-1211-APEXX-AIRLINES",
-  "file": "global/INC-2026-1211-APEXX-AIRLINES_KR.md",
+  "file": "global/2026/INC-2026-1211-APEXX-AIRLINES_KR.md",
   "pub": "12.11",
   "occurred": "",
   "name": "APEXX Global 경유 항공사 (Ryanair·Jet2·Virgin Atlantic) (영국·아일랜드)",
@@ -185,7 +185,7 @@
  },
  {
   "id": "INC-2026-1210-DHL",
-  "file": "global/INC-2026-1210-DHL_KR.md",
+  "file": "global/2026/INC-2026-1210-DHL_KR.md",
   "pub": "12.10",
   "occurred": "",
   "name": "DHL Group (독일)",
@@ -208,7 +208,7 @@
  },
  {
   "id": "INC-2026-1210-DELOITTE-US-PAYROLL",
-  "file": "global/INC-2026-1210-DELOITTE-US-PAYROLL_KR.md",
+  "file": "global/2026/INC-2026-1210-DELOITTE-US-PAYROLL_KR.md",
   "pub": "12.10",
   "occurred": "9.21 확인",
   "name": "Deloitte US (급여 데이터, 미국)",
@@ -231,7 +231,7 @@
  },
  {
   "id": "INC-2026-1210-CHANGI-AIRPORT",
-  "file": "global/INC-2026-1210-CHANGI-AIRPORT_KR.md",
+  "file": "global/2026/INC-2026-1210-CHANGI-AIRPORT_KR.md",
   "pub": "12.10",
   "occurred": "12.6 탐지",
   "name": "창이공항 그룹 (Changi Airport Group, 싱가포르)",
@@ -254,7 +254,7 @@
  },
  {
   "id": "INC-2026-1209-HARGREAVES-LANSDOWN",
-  "file": "global/INC-2026-1209-HARGREAVES-LANSDOWN_KR.md",
+  "file": "global/2026/INC-2026-1209-HARGREAVES-LANSDOWN_KR.md",
   "pub": "12.09",
   "occurred": "",
   "name": "Hargreaves Lansdown (영국)",
@@ -277,7 +277,7 @@
  },
  {
   "id": "INC-2026-1208-NEMESIIS-CVE-2026-142748",
-  "file": "global/INC-2026-1208-NEMESIIS-CVE-2026-142748_KR.md",
+  "file": "global/2026/INC-2026-1208-NEMESIIS-CVE-2026-142748_KR.md",
   "pub": "12.08",
   "occurred": "12.8~",
   "name": "NemesIIS(.NET·IIS 원격 코드 실행) 대량 악용 (미국 등 여러 나라)",
@@ -300,7 +300,7 @@
  },
  {
   "id": "INC-2026-1208-MONTBELL",
-  "file": "global/INC-2026-1208-MONTBELL_KR.md",
+  "file": "global/2026/INC-2026-1208-MONTBELL_KR.md",
   "pub": "12.08",
   "occurred": "12.3",
   "name": "몽벨 (아웃도어 온라인몰, 일본)",
@@ -323,7 +323,7 @@
  },
  {
   "id": "INC-2026-1208-AUSTRALIA-POST",
-  "file": "global/INC-2026-1208-AUSTRALIA-POST_KR.md",
+  "file": "global/2026/INC-2026-1208-AUSTRALIA-POST_KR.md",
   "pub": "12.08",
   "occurred": "12.4",
   "name": "Australia Post (우정사업, 호주)",
@@ -346,7 +346,7 @@
  },
  {
   "id": "INC-2026-1208-AG-INSURANCE",
-  "file": "global/INC-2026-1208-AG-INSURANCE_KR.md",
+  "file": "global/2026/INC-2026-1208-AG-INSURANCE_KR.md",
   "pub": "12.08",
   "occurred": "",
   "name": "AG Insurance (벨기에)",
@@ -369,7 +369,7 @@
  },
  {
   "id": "INC-2026-1207-SEIBU-PRINCE-CLUB",
-  "file": "global/INC-2026-1207-SEIBU-PRINCE-CLUB_KR.md",
+  "file": "global/2026/INC-2026-1207-SEIBU-PRINCE-CLUB_KR.md",
   "pub": "12.07",
   "occurred": "11.19~12.1",
   "name": "세이부 HD·세이부 프린스호텔 (SEIBU PRINCE CLUB, 일본)",
@@ -392,7 +392,7 @@
  },
  {
   "id": "INC-2026-1207-NESTLE",
-  "file": "global/INC-2026-1207-NESTLE_KR.md",
+  "file": "global/2026/INC-2026-1207-NESTLE_KR.md",
   "pub": "12.07",
   "occurred": "",
   "name": "Nestlé (식품, 스위스)",
@@ -415,7 +415,7 @@
  },
  {
   "id": "INC-2026-1207-MUNICH-RE",
-  "file": "global/INC-2026-1207-MUNICH-RE_KR.md",
+  "file": "global/2026/INC-2026-1207-MUNICH-RE_KR.md",
   "pub": "12.07",
   "occurred": "",
   "name": "Munich Re (ERGO·MEAG) (독일)",
@@ -438,7 +438,7 @@
  },
  {
   "id": "INC-2026-1207-HASHICORP-CI",
-  "file": "global/INC-2026-1207-HASHICORP-CI_KR.md",
+  "file": "global/2026/INC-2026-1207-HASHICORP-CI_KR.md",
   "pub": "12.07",
   "occurred": "12.5",
   "name": "HashiCorp CI 봇 계정 (미국)",
@@ -461,7 +461,7 @@
  },
  {
   "id": "INC-2026-1206-LIBERTY-MUTUAL-PHOTO-VENDOR",
-  "file": "global/INC-2026-1206-LIBERTY-MUTUAL-PHOTO-VENDOR_KR.md",
+  "file": "global/2026/INC-2026-1206-LIBERTY-MUTUAL-PHOTO-VENDOR_KR.md",
   "pub": "12.06",
   "occurred": "",
   "name": "Liberty Mutual (주택보험 사진 제출 위탁사, 미국)",
@@ -484,7 +484,7 @@
  },
  {
   "id": "INC-2026-1204-WOOLWORTHS",
-  "file": "global/INC-2026-1204-WOOLWORTHS_KR.md",
+  "file": "global/2026/INC-2026-1204-WOOLWORTHS_KR.md",
   "pub": "12.04",
   "occurred": "",
   "name": "Woolworths (유통, 호주)",
@@ -507,7 +507,7 @@
  },
  {
   "id": "INC-2026-1204-UNHCR-IRHIS",
-  "file": "global/INC-2026-1204-UNHCR-IRHIS_KR.md",
+  "file": "global/2026/INC-2026-1204-UNHCR-IRHIS_KR.md",
   "pub": "12.04",
   "occurred": "",
   "name": "유엔난민기구 UNHCR (난민 보건정보시스템 iRHIS, 국제기구)",
@@ -530,7 +530,7 @@
  },
  {
   "id": "INC-2026-1204-NRG-ENERGY",
-  "file": "global/INC-2026-1204-NRG-ENERGY_KR.md",
+  "file": "global/2026/INC-2026-1204-NRG-ENERGY_KR.md",
   "pub": "12.04",
   "occurred": "",
   "name": "NRG Energy (전력·에너지, 미국)",
@@ -553,7 +553,7 @@
  },
  {
   "id": "INC-2026-1204-MONASH-IVF",
-  "file": "global/INC-2026-1204-MONASH-IVF_KR.md",
+  "file": "global/2026/INC-2026-1204-MONASH-IVF_KR.md",
   "pub": "12.04",
   "occurred": "12.1~12.2 확인",
   "name": "Monash IVF (난임 치료, 호주)",
@@ -576,7 +576,7 @@
  },
  {
   "id": "INC-2026-1204-MIXPANEL-MEDIA-UPLOAD",
-  "file": "global/INC-2026-1204-MIXPANEL-MEDIA-UPLOAD_KR.md",
+  "file": "global/2026/INC-2026-1204-MIXPANEL-MEDIA-UPLOAD_KR.md",
   "pub": "12.04",
   "occurred": "11.26",
   "name": "Mixpanel (제품 분석 SaaS, 미국)",
@@ -599,7 +599,7 @@
  },
  {
   "id": "INC-2026-1203-DOORDASH",
-  "file": "global/INC-2026-1203-DOORDASH_KR.md",
+  "file": "global/2026/INC-2026-1203-DOORDASH_KR.md",
   "pub": "12.03",
   "occurred": "10.22~11.25 탐색",
   "name": "DoorDash (배달 플랫폼, 미국)",
@@ -622,7 +622,7 @@
  },
  {
   "id": "INC-2026-1202-OSAIC-WEALTH",
-  "file": "global/INC-2026-1202-OSAIC-WEALTH_KR.md",
+  "file": "global/2026/INC-2026-1202-OSAIC-WEALTH_KR.md",
   "pub": "12.02",
   "occurred": "11.1~11.9",
   "name": "Osaic Wealth (증권·자산관리, 미국)",
@@ -645,7 +645,7 @@
  },
  {
   "id": "INC-2026-1202-FUKOKU-LIFE",
-  "file": "global/INC-2026-1202-FUKOKU-LIFE_KR.md",
+  "file": "global/2026/INC-2026-1202-FUKOKU-LIFE_KR.md",
   "pub": "12.02",
   "occurred": "12.1 탐지",
   "name": "후코쿠생명 (고객 마이페이지, 일본)",
@@ -668,7 +668,7 @@
  },
  {
   "id": "INC-2026-1202-FOXCONN-WHITEARMOR",
-  "file": "global/INC-2026-1202-FOXCONN-WHITEARMOR_KR.md",
+  "file": "global/2026/INC-2026-1202-FOXCONN-WHITEARMOR_KR.md",
   "pub": "12.02",
   "occurred": "",
   "name": "Foxconn (훙하이정밀, 대만)",
@@ -691,7 +691,7 @@
  },
  {
   "id": "INC-2026-1201-BAZAARVOICE",
-  "file": "global/INC-2026-1201-BAZAARVOICE_KR.md",
+  "file": "global/2026/INC-2026-1201-BAZAARVOICE_KR.md",
   "pub": "12.01",
   "occurred": "",
   "name": "Bazaarvoice 경유 리테일러 (HEMA·dm·Noel Leeming 등) (네덜란드·독일 등)",
@@ -714,7 +714,7 @@
  },
  {
   "id": "INC-2026-1129-JERA",
-  "file": "global/INC-2026-1129-JERA_KR.md",
+  "file": "global/2026/INC-2026-1129-JERA_KR.md",
   "pub": "11.29",
   "occurred": "",
   "name": "JERA (발전, 일본)",
@@ -737,7 +737,7 @@
  },
  {
   "id": "INC-2026-1127-UK-DWP",
-  "file": "global/INC-2026-1127-UK-DWP_KR.md",
+  "file": "global/2026/INC-2026-1127-UK-DWP_KR.md",
   "pub": "11.27",
   "occurred": "11.26",
   "name": "영국 노동연금부(DWP) (영국)",
@@ -760,7 +760,7 @@
  },
  {
   "id": "INC-2026-1127-OCTOPUS",
-  "file": "global/INC-2026-1127-OCTOPUS_KR.md",
+  "file": "global/2026/INC-2026-1127-OCTOPUS_KR.md",
   "pub": "11.27",
   "occurred": "11.27",
   "name": "Octopus (교통카드·결제, 홍콩)",
@@ -783,7 +783,7 @@
  },
  {
   "id": "INC-2026-1126-FLIGHT-CENTRE",
-  "file": "global/INC-2026-1126-FLIGHT-CENTRE_KR.md",
+  "file": "global/2026/INC-2026-1126-FLIGHT-CENTRE_KR.md",
   "pub": "11.26",
   "occurred": "",
   "name": "Flight Centre (여행, 호주)",
@@ -806,7 +806,7 @@
  },
  {
   "id": "INC-2026-1125-INOVIM-FLANDERS",
-  "file": "global/INC-2026-1125-INOVIM-FLANDERS_KR.md",
+  "file": "global/2026/INC-2026-1125-INOVIM-FLANDERS_KR.md",
   "pub": "11.25",
   "occurred": "11.7",
   "name": "Inovim 경유 플랑드르 지자체 80여 곳 이상 (벨기에)",
@@ -829,7 +829,7 @@
  },
  {
   "id": "INC-2026-1125-1PASSWORD",
-  "file": "global/INC-2026-1125-1PASSWORD_KR.md",
+  "file": "global/2026/INC-2026-1125-1PASSWORD_KR.md",
   "pub": "11.25",
   "occurred": "",
   "name": "1Password (미국)",
@@ -852,7 +852,7 @@
  },
  {
   "id": "INC-2026-1124-TODOIST",
-  "file": "global/INC-2026-1124-TODOIST_KR.md",
+  "file": "global/2026/INC-2026-1124-TODOIST_KR.md",
   "pub": "11.24",
   "occurred": "11.22",
   "name": "Todoist (할 일 관리 SaaS, Doist)",
@@ -875,7 +875,7 @@
  },
  {
   "id": "INC-2026-1124-RADWARE-CLOUD-WAF",
-  "file": "global/INC-2026-1124-RADWARE-CLOUD-WAF_KR.md",
+  "file": "global/2026/INC-2026-1124-RADWARE-CLOUD-WAF_KR.md",
   "pub": "11.24",
   "occurred": "11.19",
   "name": "Radware (Cloud WAF 관리 API, 이스라엘)",
@@ -898,7 +898,7 @@
  },
  {
   "id": "INC-2026-1124-RACKSPACE-SPOT",
-  "file": "global/INC-2026-1124-RACKSPACE-SPOT_KR.md",
+  "file": "global/2026/INC-2026-1124-RACKSPACE-SPOT_KR.md",
   "pub": "11.24",
   "occurred": "11.17",
   "name": "Rackspace Spot (쿠버네티스 플랫폼, 미국)",
@@ -921,7 +921,7 @@
  },
  {
   "id": "INC-2026-1124-JAXA-EO-DATA",
-  "file": "global/INC-2026-1124-JAXA-EO-DATA_KR.md",
+  "file": "global/2026/INC-2026-1124-JAXA-EO-DATA_KR.md",
   "pub": "11.24",
   "occurred": "11.18",
   "name": "JAXA (지구관측 데이터 공개 시스템, 일본)",
@@ -944,7 +944,7 @@
  },
  {
   "id": "INC-2026-1124-FINCEN",
-  "file": "global/INC-2026-1124-FINCEN_KR.md",
+  "file": "global/2026/INC-2026-1124-FINCEN_KR.md",
   "pub": "11.24",
   "occurred": "11.18",
   "name": "FinCEN(미 재무부) (미국)",
@@ -967,7 +967,7 @@
  },
  {
   "id": "INC-2026-1124-CHECKPOINT-GT13",
-  "file": "global/INC-2026-1124-CHECKPOINT-GT13_KR.md",
+  "file": "global/2026/INC-2026-1124-CHECKPOINT-GT13_KR.md",
   "pub": "11.24",
   "occurred": "10.17",
   "name": "Check Point 관리서버 장악 GT13 (17개국)",
@@ -990,7 +990,7 @@
  },
  {
   "id": "INC-2026-1124-BEST-EGG",
-  "file": "global/INC-2026-1124-BEST-EGG_KR.md",
+  "file": "global/2026/INC-2026-1124-BEST-EGG_KR.md",
   "pub": "11.24",
   "occurred": "10.25",
   "name": "Best Egg (미국)",
@@ -1013,7 +1013,7 @@
  },
  {
   "id": "INC-2026-1123-LALIGA-FAN-PLATFORM",
-  "file": "global/INC-2026-1123-LALIGA-FAN-PLATFORM_KR.md",
+  "file": "global/2026/INC-2026-1123-LALIGA-FAN-PLATFORM_KR.md",
   "pub": "11.23",
   "occurred": "11.14",
   "name": "라리가 (팬 서비스 플랫폼, 스페인)",
@@ -1036,7 +1036,7 @@
  },
  {
   "id": "INC-2026-1120-OCHSNER-HEALTH",
-  "file": "global/INC-2026-1120-OCHSNER-HEALTH_KR.md",
+  "file": "global/2026/INC-2026-1120-OCHSNER-HEALTH_KR.md",
   "pub": "11.20",
   "occurred": "9.18",
   "name": "Ochsner Health (미국)",
@@ -1059,7 +1059,7 @@
  },
  {
   "id": "INC-2026-1120-GLINET-GOODCLOUD",
-  "file": "global/INC-2026-1120-GLINET-GOODCLOUD_KR.md",
+  "file": "global/2026/INC-2026-1120-GLINET-GOODCLOUD_KR.md",
   "pub": "11.20",
   "occurred": "",
   "name": "GL.iNet GoodCloud 원격관리 (여러 나라)",
@@ -1082,7 +1082,7 @@
  },
  {
   "id": "INC-2026-1120-CLEVERBRIDGE",
-  "file": "global/INC-2026-1120-CLEVERBRIDGE_KR.md",
+  "file": "global/2026/INC-2026-1120-CLEVERBRIDGE_KR.md",
   "pub": "11.20",
   "occurred": "11.4",
   "name": "Cleverbridge (결제 플랫폼, 독일)",
@@ -1105,7 +1105,7 @@
  },
  {
   "id": "INC-2026-1120-BELL-CANADA",
-  "file": "global/INC-2026-1120-BELL-CANADA_KR.md",
+  "file": "global/2026/INC-2026-1120-BELL-CANADA_KR.md",
   "pub": "11.20",
   "occurred": "11.17",
   "name": "Bell Canada (캐나다)",
@@ -1128,7 +1128,7 @@
  },
  {
   "id": "INC-2026-1119-MONADNOCK-HOSPITAL",
-  "file": "global/INC-2026-1119-MONADNOCK-HOSPITAL_KR.md",
+  "file": "global/2026/INC-2026-1119-MONADNOCK-HOSPITAL_KR.md",
   "pub": "11.19",
   "occurred": "11.9",
   "name": "Monadnock Community Hospital (미국)",
@@ -1151,7 +1151,7 @@
  },
  {
   "id": "INC-2026-1119-JPM-VISA-MASTERCARD",
-  "file": "global/INC-2026-1119-JPM-VISA-MASTERCARD_KR.md",
+  "file": "global/2026/INC-2026-1119-JPM-VISA-MASTERCARD_KR.md",
   "pub": "11.19",
   "occurred": "",
   "name": "JPMorgan·Visa·Mastercard (미국)",
@@ -1174,7 +1174,7 @@
  },
  {
   "id": "INC-2026-1119-EC-HR",
-  "file": "global/INC-2026-1119-EC-HR_KR.md",
+  "file": "global/2026/INC-2026-1119-EC-HR_KR.md",
   "pub": "11.19",
   "occurred": "10.22",
   "name": "유럽연합 집행위원회 HR 시스템 (EU(벨기에))",
@@ -1197,7 +1197,7 @@
  },
  {
   "id": "INC-2026-1118-TFL",
-  "file": "global/INC-2026-1118-TFL_KR.md",
+  "file": "global/2026/INC-2026-1118-TFL_KR.md",
   "pub": "11.18",
   "occurred": "11.16",
   "name": "런던교통공사(TfL) (영국)",
@@ -1220,7 +1220,7 @@
  },
  {
   "id": "INC-2026-1118-SBC-MEDICAL",
-  "file": "global/INC-2026-1118-SBC-MEDICAL_KR.md",
+  "file": "global/2026/INC-2026-1118-SBC-MEDICAL_KR.md",
   "pub": "11.18",
   "occurred": "",
   "name": "SBC Medical Group (미용 의료, 일본)",
@@ -1243,7 +1243,7 @@
  },
  {
   "id": "INC-2026-1118-OSAKI-ELECTRIC",
-  "file": "global/INC-2026-1118-OSAKI-ELECTRIC_KR.md",
+  "file": "global/2026/INC-2026-1118-OSAKI-ELECTRIC_KR.md",
   "pub": "11.18",
   "occurred": "11.15",
   "name": "오사키전기공업 (스마트미터 제조, 일본)",
@@ -1266,7 +1266,7 @@
  },
  {
   "id": "INC-2026-1118-MYCOLORADO-APP",
-  "file": "global/INC-2026-1118-MYCOLORADO-APP_KR.md",
+  "file": "global/2026/INC-2026-1118-MYCOLORADO-APP_KR.md",
   "pub": "11.18",
   "occurred": "",
   "name": "콜로라도주 myColorado 앱 (미국)",
@@ -1289,7 +1289,7 @@
  },
  {
   "id": "INC-2026-1117-WELLINGTON-IT",
-  "file": "global/INC-2026-1117-WELLINGTON-IT_KR.md",
+  "file": "global/2026/INC-2026-1117-WELLINGTON-IT_KR.md",
   "pub": "11.17",
   "occurred": "10.2",
   "name": "Wellington IT 경유 아일랜드 신협 약 40곳 (아일랜드)",
@@ -1312,7 +1312,7 @@
  },
  {
   "id": "INC-2026-1117-RAKUTEN-SEC",
-  "file": "global/INC-2026-1117-RAKUTEN-SEC_KR.md",
+  "file": "global/2026/INC-2026-1117-RAKUTEN-SEC_KR.md",
   "pub": "11.17",
   "occurred": "10.27",
   "name": "라쿠텐증권 (증권, 일본)",
@@ -1335,7 +1335,7 @@
  },
  {
   "id": "INC-2026-1117-EQUINOR",
-  "file": "global/INC-2026-1117-EQUINOR_KR.md",
+  "file": "global/2026/INC-2026-1117-EQUINOR_KR.md",
   "pub": "11.17",
   "occurred": "11.17",
   "name": "Equinor (노르웨이)",
@@ -1358,7 +1358,7 @@
  },
  {
   "id": "INC-2026-1117-ACCESS-DENTAL",
-  "file": "global/INC-2026-1117-ACCESS-DENTAL_KR.md",
+  "file": "global/2026/INC-2026-1117-ACCESS-DENTAL_KR.md",
   "pub": "11.17",
   "occurred": "",
   "name": "Access Dental Management (치과 경영지원, 미국)",
@@ -1381,7 +1381,7 @@
  },
  {
   "id": "INC-2026-1116-RIKEN-FUGAKU",
-  "file": "global/INC-2026-1116-RIKEN-FUGAKU_KR.md",
+  "file": "global/2026/INC-2026-1116-RIKEN-FUGAKU_KR.md",
   "pub": "11.16",
   "occurred": "11.12",
   "name": "이화학연구소 (슈퍼컴퓨터 후가쿠 운용계, 일본)",
@@ -1404,7 +1404,7 @@
  },
  {
   "id": "INC-2026-1116-PLAID-KARTE",
-  "file": "global/INC-2026-1116-PLAID-KARTE_KR.md",
+  "file": "global/2026/INC-2026-1116-PLAID-KARTE_KR.md",
   "pub": "11.16",
   "occurred": "11.13",
   "name": "플레이드 KARTE (마케팅 SaaS, 일본)",
@@ -1427,7 +1427,7 @@
  },
  {
   "id": "INC-2026-1116-MITSUMORE",
-  "file": "global/INC-2026-1116-MITSUMORE_KR.md",
+  "file": "global/2026/INC-2026-1116-MITSUMORE_KR.md",
   "pub": "11.16",
   "occurred": "",
   "name": "미쓰모아 (견적 매칭 플랫폼, 일본)",
@@ -1450,7 +1450,7 @@
  },
  {
   "id": "INC-2026-1116-INFOBLOX",
-  "file": "global/INC-2026-1116-INFOBLOX_KR.md",
+  "file": "global/2026/INC-2026-1116-INFOBLOX_KR.md",
   "pub": "11.16",
   "occurred": "",
   "name": "Infoblox (네트워크 보안, 미국)",
@@ -1473,7 +1473,7 @@
  },
  {
   "id": "INC-2026-1113-YAMADA-DENKI-REFORM",
-  "file": "global/INC-2026-1113-YAMADA-DENKI-REFORM_KR.md",
+  "file": "global/2026/INC-2026-1113-YAMADA-DENKI-REFORM_KR.md",
   "pub": "11.13",
   "occurred": "",
   "name": "야마다전기 (리폼 관리 시스템, 일본)",
@@ -1496,7 +1496,7 @@
  },
  {
   "id": "INC-2026-1113-MONEX-SEC-ONBOARDING",
-  "file": "global/INC-2026-1113-MONEX-SEC-ONBOARDING_KR.md",
+  "file": "global/2026/INC-2026-1113-MONEX-SEC-ONBOARDING_KR.md",
   "pub": "11.13",
   "occurred": "10.18",
   "name": "마넥스증권 (계좌 개설 시스템 위탁사, 일본)",
@@ -1519,7 +1519,7 @@
  },
  {
   "id": "INC-2026-1113-KEISEI-SKYLINER",
-  "file": "global/INC-2026-1113-KEISEI-SKYLINER_KR.md",
+  "file": "global/2026/INC-2026-1113-KEISEI-SKYLINER_KR.md",
   "pub": "11.13",
   "occurred": "11.11",
   "name": "게이세이전철 (스카이라이너 좌석 예약 시스템, 일본)",
@@ -1542,7 +1542,7 @@
  },
  {
   "id": "INC-2026-1113-ARTEX-FBI",
-  "file": "global/INC-2026-1113-ARTEX-FBI_KR.md",
+  "file": "global/2026/INC-2026-1113-ARTEX-FBI_KR.md",
   "pub": "11.13",
   "occurred": "",
   "name": "ARTEX AI 침투 캠페인 (여러 나라)",
@@ -1565,7 +1565,7 @@
  },
  {
   "id": "INC-2026-1112-QUANTUM-SYSTEMS",
-  "file": "global/INC-2026-1112-QUANTUM-SYSTEMS_KR.md",
+  "file": "global/2026/INC-2026-1112-QUANTUM-SYSTEMS_KR.md",
   "pub": "11.12",
   "occurred": "",
   "name": "Quantum Systems (독일 군용 드론) (독일)",
@@ -1588,7 +1588,7 @@
  },
  {
   "id": "INC-2026-1112-PREMISE-HEALTH",
-  "file": "global/INC-2026-1112-PREMISE-HEALTH_KR.md",
+  "file": "global/2026/INC-2026-1112-PREMISE-HEALTH_KR.md",
   "pub": "11.12",
   "occurred": "3.26",
   "name": "Premise Health (미국)",
@@ -1611,7 +1611,7 @@
  },
  {
   "id": "INC-2026-1112-NABLE-NCENTRAL",
-  "file": "global/INC-2026-1112-NABLE-NCENTRAL_KR.md",
+  "file": "global/2026/INC-2026-1112-NABLE-NCENTRAL_KR.md",
   "pub": "11.12",
   "occurred": "11.12",
   "name": "N-able N-central 4EverAble2Shell (여러 나라)",
@@ -1634,7 +1634,7 @@
  },
  {
   "id": "INC-2026-1112-EXPEDIA",
-  "file": "global/INC-2026-1112-EXPEDIA_KR.md",
+  "file": "global/2026/INC-2026-1112-EXPEDIA_KR.md",
   "pub": "11.12",
   "occurred": "",
   "name": "Expedia (미국)",
@@ -1657,7 +1657,7 @@
  },
  {
   "id": "INC-2026-1112-APIFY",
-  "file": "global/INC-2026-1112-APIFY_KR.md",
+  "file": "global/2026/INC-2026-1112-APIFY_KR.md",
   "pub": "11.12",
   "occurred": "11.9",
   "name": "Apify (웹 스크래핑 플랫폼, 체코)",
@@ -1680,7 +1680,7 @@
  },
  {
   "id": "INC-2026-1111-SCREENCONNECT-MSP",
-  "file": "global/INC-2026-1111-SCREENCONNECT-MSP_KR.md",
+  "file": "global/2026/INC-2026-1111-SCREENCONNECT-MSP_KR.md",
   "pub": "11.11",
   "occurred": "11.11",
   "name": "ConnectWise ScreenConnect 경유 MSP (여러 나라)",
@@ -1703,7 +1703,7 @@
  },
  {
   "id": "INC-2026-1111-MAERSK",
-  "file": "global/INC-2026-1111-MAERSK_KR.md",
+  "file": "global/2026/INC-2026-1111-MAERSK_KR.md",
   "pub": "11.11",
   "occurred": "",
   "name": "Maersk (인수 기업 레거시 시스템) (덴마크)",
@@ -1726,7 +1726,7 @@
  },
  {
   "id": "INC-2026-1111-DENTSU-DIGITAL-TONARIWA",
-  "file": "global/INC-2026-1111-DENTSU-DIGITAL-TONARIWA_KR.md",
+  "file": "global/2026/INC-2026-1111-DENTSU-DIGITAL-TONARIWA_KR.md",
   "pub": "11.11",
   "occurred": "",
   "name": "덴쓰 디지털 TONARIWA (마케팅 플랫폼, 일본)",
@@ -1749,7 +1749,7 @@
  },
  {
   "id": "INC-2026-1110-JCCI-NET-EXAM",
-  "file": "global/INC-2026-1110-JCCI-NET-EXAM_KR.md",
+  "file": "global/2026/INC-2026-1110-JCCI-NET-EXAM_KR.md",
   "pub": "11.10",
   "occurred": "11.1",
   "name": "일본상공회의소 (인터넷 시험 관리 시스템, 일본)",
@@ -1772,7 +1772,7 @@
  },
  {
   "id": "INC-2026-1109-YORK-UNIV",
-  "file": "global/INC-2026-1109-YORK-UNIV_KR.md",
+  "file": "global/2026/INC-2026-1109-YORK-UNIV_KR.md",
   "pub": "11.09",
   "occurred": "",
   "name": "York University (캐나다)",
@@ -1795,7 +1795,7 @@
  },
  {
   "id": "INC-2026-1109-VANDERBILT-UNIV",
-  "file": "global/INC-2026-1109-VANDERBILT-UNIV_KR.md",
+  "file": "global/2026/INC-2026-1109-VANDERBILT-UNIV_KR.md",
   "pub": "11.09",
   "occurred": "11.9",
   "name": "Vanderbilt University (미국)",
@@ -1818,7 +1818,7 @@
  },
  {
   "id": "INC-2026-1109-SHAREFUL",
-  "file": "global/INC-2026-1109-SHAREFUL_KR.md",
+  "file": "global/2026/INC-2026-1109-SHAREFUL_KR.md",
   "pub": "11.09",
   "occurred": "11.4",
   "name": "셰어풀 (단기 근무 매칭, 일본)",
@@ -1841,7 +1841,7 @@
  },
  {
   "id": "INC-2026-1109-QUBOLE-AWS-ROLE",
-  "file": "global/INC-2026-1109-QUBOLE-AWS-ROLE_KR.md",
+  "file": "global/2026/INC-2026-1109-QUBOLE-AWS-ROLE_KR.md",
   "pub": "11.09",
   "occurred": "10.14",
   "name": "Qubole 신뢰 AWS 역할 악용 (여러 고객사, 미국)",
@@ -1864,7 +1864,7 @@
  },
  {
   "id": "INC-2026-1109-NITORI",
-  "file": "global/INC-2026-1109-NITORI_KR.md",
+  "file": "global/2026/INC-2026-1109-NITORI_KR.md",
   "pub": "11.09",
   "occurred": "11.6",
   "name": "니토리 (가구·생활용품, 일본)",
@@ -1887,7 +1887,7 @@
  },
  {
   "id": "INC-2026-1109-FRONTLINE-EDUCATION",
-  "file": "global/INC-2026-1109-FRONTLINE-EDUCATION_KR.md",
+  "file": "global/2026/INC-2026-1109-FRONTLINE-EDUCATION_KR.md",
   "pub": "11.09",
   "occurred": "",
   "name": "Frontline Education (학교 행정 SW, 미국)",
@@ -1910,7 +1910,7 @@
  },
  {
   "id": "INC-2026-1109-BEGET-WIPER",
-  "file": "global/INC-2026-1109-BEGET-WIPER_KR.md",
+  "file": "global/2026/INC-2026-1109-BEGET-WIPER_KR.md",
   "pub": "11.09",
   "occurred": "11.1",
   "name": "Beget (호스팅, 러시아)",
@@ -1933,7 +1933,7 @@
  },
  {
   "id": "INC-2026-1106-AMPLIFON-AMERICAS",
-  "file": "global/INC-2026-1106-AMPLIFON-AMERICAS_KR.md",
+  "file": "global/2026/INC-2026-1106-AMPLIFON-AMERICAS_KR.md",
   "pub": "11.06",
   "occurred": "1.18",
   "name": "Amplifon Americas (미국)",
@@ -1956,7 +1956,7 @@
  },
  {
   "id": "INC-2026-1105-OPENSSH-SSHOLE",
-  "file": "global/INC-2026-1105-OPENSSH-SSHOLE_KR.md",
+  "file": "global/2026/INC-2026-1105-OPENSSH-SSHOLE_KR.md",
   "pub": "11.05",
   "occurred": "11.5",
   "name": "OpenSSH SSHole (여러 나라)",
@@ -1979,7 +1979,7 @@
  },
  {
   "id": "INC-2026-1105-DIGICERT",
-  "file": "global/INC-2026-1105-DIGICERT_KR.md",
+  "file": "global/2026/INC-2026-1105-DIGICERT_KR.md",
   "pub": "11.05",
   "occurred": "6.27",
   "name": "DigiCert (미국)",
@@ -2002,7 +2002,7 @@
  },
  {
   "id": "INC-2026-1104-REVSPRING",
-  "file": "global/INC-2026-1104-REVSPRING_KR.md",
+  "file": "global/2026/INC-2026-1104-REVSPRING_KR.md",
   "pub": "11.04",
   "occurred": "5.15",
   "name": "RevSpring (미국)",
@@ -2025,7 +2025,7 @@
  },
  {
   "id": "INC-2026-1104-CM-ARKEA",
-  "file": "global/INC-2026-1104-CM-ARKEA_KR.md",
+  "file": "global/2026/INC-2026-1104-CM-ARKEA_KR.md",
   "pub": "11.04",
   "occurred": "",
   "name": "Crédit Mutuel Arkéa (프랑스)",
@@ -2048,7 +2048,7 @@
  },
  {
   "id": "INC-2026-1112-BOSSAI-CAMPAIGN",
-  "file": "global/INC-2026-1112-BOSSAI-CAMPAIGN_KR.md",
+  "file": "global/2026/INC-2026-1112-BOSSAI-CAMPAIGN_KR.md",
   "pub": "11.04",
   "occurred": "",
   "name": "BossAI AI 에이전트 공격 (대만·멕시코·태국 등 11개국)",
@@ -2071,7 +2071,7 @@
  },
  {
   "id": "INC-2026-1103-ZYXEL-GS1900-ZERODAY",
-  "file": "global/INC-2026-1103-ZYXEL-GS1900-ZERODAY_KR.md",
+  "file": "global/2026/INC-2026-1103-ZYXEL-GS1900-ZERODAY_KR.md",
   "pub": "11.03",
   "occurred": "8.17",
   "name": "Zyxel GS1900 스위치 제로데이 (48개국)",
@@ -2094,7 +2094,7 @@
  },
  {
   "id": "INC-2026-1103-OPSSHIELD-CPGUARD",
-  "file": "global/INC-2026-1103-OPSSHIELD-CPGUARD_KR.md",
+  "file": "global/2026/INC-2026-1103-OPSSHIELD-CPGUARD_KR.md",
   "pub": "11.03",
   "occurred": "11.1",
   "name": "Opsshield cPGuard 업데이트 서버 (여러 나라)",
@@ -2117,7 +2117,7 @@
  },
  {
   "id": "INC-2026-1103-NORAD-GRANT-PORTAL",
-  "file": "global/INC-2026-1103-NORAD-GRANT-PORTAL_KR.md",
+  "file": "global/2026/INC-2026-1103-NORAD-GRANT-PORTAL_KR.md",
   "pub": "11.03",
   "occurred": "",
   "name": "Norad 보조금 신청 포털 (노르웨이)",
@@ -2140,7 +2140,7 @@
  },
  {
   "id": "INC-2026-1102-WORKOS",
-  "file": "global/INC-2026-1102-WORKOS_KR.md",
+  "file": "global/2026/INC-2026-1102-WORKOS_KR.md",
   "pub": "11.02",
   "occurred": "10.25",
   "name": "WorkOS (미국)",
@@ -2163,7 +2163,7 @@
  },
  {
   "id": "INC-2026-1102-UKRAINE-AIR-ALERT-APP",
-  "file": "global/INC-2026-1102-UKRAINE-AIR-ALERT-APP_KR.md",
+  "file": "global/2026/INC-2026-1102-UKRAINE-AIR-ALERT-APP_KR.md",
   "pub": "11.02",
   "occurred": "11.1",
   "name": "우크라이나 공습경보 앱 (우크라이나)",
@@ -2186,7 +2186,7 @@
  },
  {
   "id": "INC-2026-1102-NOJIMA",
-  "file": "global/INC-2026-1102-NOJIMA_KR.md",
+  "file": "global/2026/INC-2026-1102-NOJIMA_KR.md",
   "pub": "11.02",
   "occurred": "",
   "name": "노지마 (가전 유통, 일본)",
@@ -2209,7 +2209,7 @@
  },
  {
   "id": "INC-2026-1102-MERCADO-BITCOIN",
-  "file": "global/INC-2026-1102-MERCADO-BITCOIN_KR.md",
+  "file": "global/2026/INC-2026-1102-MERCADO-BITCOIN_KR.md",
   "pub": "11.02",
   "occurred": "11.1",
   "name": "Mercado Bitcoin (가상자산 거래소, 브라질)",
@@ -2232,7 +2232,7 @@
  },
  {
   "id": "INC-2026-1030-RYOHIN-KEIKAKU",
-  "file": "global/INC-2026-1030-RYOHIN-KEIKAKU_KR.md",
+  "file": "global/2026/INC-2026-1030-RYOHIN-KEIKAKU_KR.md",
   "pub": "10.30",
   "occurred": "10.29",
   "name": "료힌케이카쿠 (무인양품, 일본)",
@@ -2255,7 +2255,7 @@
  },
  {
   "id": "INC-2026-1029-REVOLVE",
-  "file": "global/INC-2026-1029-REVOLVE_KR.md",
+  "file": "global/2026/INC-2026-1029-REVOLVE_KR.md",
   "pub": "10.29",
   "occurred": "",
   "name": "Revolve (패션 이커머스, 미국)",
@@ -2278,7 +2278,7 @@
  },
  {
   "id": "INC-2026-1029-POLYMARKET-DEBUGBEAR",
-  "file": "global/INC-2026-1029-POLYMARKET-DEBUGBEAR_KR.md",
+  "file": "global/2026/INC-2026-1029-POLYMARKET-DEBUGBEAR_KR.md",
   "pub": "10.29",
   "occurred": "10.29",
   "name": "Polymarket (예측시장, 외부 스크립트 DebugBear 경유, 미국)",
@@ -2301,7 +2301,7 @@
  },
  {
   "id": "INC-2026-1029-FLDOE-FINAID",
-  "file": "global/INC-2026-1029-FLDOE-FINAID_KR.md",
+  "file": "global/2026/INC-2026-1029-FLDOE-FINAID_KR.md",
   "pub": "10.29",
   "occurred": "",
   "name": "플로리다주 교육부(학자금 포털) (미국)",
@@ -2324,7 +2324,7 @@
  },
  {
   "id": "INC-2026-1029-BINANCE",
-  "file": "global/INC-2026-1029-BINANCE_KR.md",
+  "file": "global/2026/INC-2026-1029-BINANCE_KR.md",
   "pub": "10.29",
   "occurred": "10.29",
   "name": "바이낸스 (가상자산 거래소, 글로벌)",
@@ -2347,7 +2347,7 @@
  },
  {
   "id": "INC-2026-1029-ARARA",
-  "file": "global/INC-2026-1029-ARARA_KR.md",
+  "file": "global/2026/INC-2026-1029-ARARA_KR.md",
   "pub": "10.29",
   "occurred": "10.28",
   "name": "아라라 (메일 발송 SaaS, 일본)",
@@ -2370,7 +2370,7 @@
  },
  {
   "id": "INC-2026-1029-AMADEUS-ASIA-AIRLINES",
-  "file": "global/INC-2026-1029-AMADEUS-ASIA-AIRLINES_KR.md",
+  "file": "global/2026/INC-2026-1029-AMADEUS-ASIA-AIRLINES_KR.md",
   "pub": "10.29",
   "occurred": "2023.8.10",
   "name": "Amadeus 경유 항공사 (일본·홍콩·싱가포르·말레이시아)",
@@ -2393,7 +2393,7 @@
  },
  {
   "id": "INC-2026-1027-SONY-NETWORK-COMM",
-  "file": "global/INC-2026-1027-SONY-NETWORK-COMM_KR.md",
+  "file": "global/2026/INC-2026-1027-SONY-NETWORK-COMM_KR.md",
   "pub": "10.27",
   "occurred": "",
   "name": "소니 네트워크 커뮤니케이션즈 (So-net·plala, 일본)",
@@ -2416,7 +2416,7 @@
  },
  {
   "id": "INC-2026-1026-UNM-HEALTH",
-  "file": "global/INC-2026-1026-UNM-HEALTH_KR.md",
+  "file": "global/2026/INC-2026-1026-UNM-HEALTH_KR.md",
   "pub": "10.26",
   "occurred": "10.26",
   "name": "UNM Health (미국)",
@@ -2439,7 +2439,7 @@
  },
  {
   "id": "INC-2026-1023-UCPH",
-  "file": "global/INC-2026-1023-UCPH_KR.md",
+  "file": "global/2026/INC-2026-1023-UCPH_KR.md",
   "pub": "10.23",
   "occurred": "10.20",
   "name": "코펜하겐대학교 (덴마크)",
@@ -2462,7 +2462,7 @@
  },
  {
   "id": "INC-2026-1023-ENGIE",
-  "file": "global/INC-2026-1023-ENGIE_KR.md",
+  "file": "global/2026/INC-2026-1023-ENGIE_KR.md",
   "pub": "10.23",
   "occurred": "",
   "name": "ENGIE (프랑스)",
@@ -2485,7 +2485,7 @@
  },
  {
   "id": "INC-2026-1022-RAILWAY",
-  "file": "global/INC-2026-1022-RAILWAY_KR.md",
+  "file": "global/2026/INC-2026-1022-RAILWAY_KR.md",
   "pub": "10.22",
   "occurred": "",
   "name": "Railway (클라우드 배포 플랫폼, 미국)",
@@ -2508,7 +2508,7 @@
  },
  {
   "id": "INC-2026-1022-QUEST-DIAGNOSTICS",
-  "file": "global/INC-2026-1022-QUEST-DIAGNOSTICS_KR.md",
+  "file": "global/2026/INC-2026-1022-QUEST-DIAGNOSTICS_KR.md",
   "pub": "10.22",
   "occurred": "10.21",
   "name": "Quest Diagnostics (임상검사, 미국)",
@@ -2531,7 +2531,7 @@
  },
  {
   "id": "INC-2026-1021-SBI",
-  "file": "global/INC-2026-1021-SBI_KR.md",
+  "file": "global/2026/INC-2026-1021-SBI_KR.md",
   "pub": "10.21",
   "occurred": "",
   "name": "SBI 인도국가은행 (은행, 인도)",
@@ -2554,7 +2554,7 @@
  },
  {
   "id": "INC-2026-1021-LITELLM-SUPPLY-CHAIN",
-  "file": "global/INC-2026-1021-LITELLM-SUPPLY-CHAIN_KR.md",
+  "file": "global/2026/INC-2026-1021-LITELLM-SUPPLY-CHAIN_KR.md",
   "pub": "10.21",
   "occurred": "10.21",
   "name": "LiteLLM 공급망 PyPI·Docker (여러 나라)",
@@ -2577,7 +2577,7 @@
  },
  {
   "id": "INC-2026-1020-ZEABUR",
-  "file": "global/INC-2026-1020-ZEABUR_KR.md",
+  "file": "global/2026/INC-2026-1020-ZEABUR_KR.md",
   "pub": "10.20",
   "occurred": "10.14",
   "name": "Zeabur (개발자 호스팅 플랫폼, 대만 추정)",
@@ -2600,7 +2600,7 @@
  },
  {
   "id": "INC-2026-1020-GMO-ONAMAE-DESKTOP-CLOUD",
-  "file": "global/INC-2026-1020-GMO-ONAMAE-DESKTOP-CLOUD_KR.md",
+  "file": "global/2026/INC-2026-1020-GMO-ONAMAE-DESKTOP-CLOUD_KR.md",
   "pub": "10.20",
   "occurred": "",
   "name": "GMO인터넷 (오나마에닷컴 데스크톱 클라우드, 일본)",
@@ -2623,7 +2623,7 @@
  },
  {
   "id": "INC-2026-1020-COPC",
-  "file": "global/INC-2026-1020-COPC_KR.md",
+  "file": "global/2026/INC-2026-1020-COPC_KR.md",
   "pub": "10.20",
   "occurred": "8.25",
   "name": "Central Ohio Primary Care (미국)",
@@ -2646,7 +2646,7 @@
  },
  {
   "id": "INC-2026-1019-YMIRLINK",
-  "file": "global/INC-2026-1019-YMIRLINK_KR.md",
+  "file": "global/2026/INC-2026-1019-YMIRLINK_KR.md",
   "pub": "10.19",
   "occurred": "10.16",
   "name": "유미르링크 (메일 발송 SaaS, 일본)",
@@ -2669,7 +2669,7 @@
  },
  {
   "id": "INC-2026-1019-TEAMUPDRAFT-UPDRAFTCENTRAL",
-  "file": "global/INC-2026-1019-TEAMUPDRAFT-UPDRAFTCENTRAL_KR.md",
+  "file": "global/2026/INC-2026-1019-TEAMUPDRAFT-UPDRAFTCENTRAL_KR.md",
   "pub": "10.19",
   "occurred": "10.17",
   "name": "TeamUpdraft 고객 DB → UpdraftCentral 키로 워드프레스 사이트 백도어 (여러 나라)",
@@ -2692,7 +2692,7 @@
  },
  {
   "id": "INC-2026-1019-NIKKEI-DEV-SYSTEM",
-  "file": "global/INC-2026-1019-NIKKEI-DEV-SYSTEM_KR.md",
+  "file": "global/2026/INC-2026-1019-NIKKEI-DEV-SYSTEM_KR.md",
   "pub": "10.19",
   "occurred": "10.7",
   "name": "닛케이 (개발 시스템, 일본)",
@@ -2715,7 +2715,7 @@
  },
  {
   "id": "INC-2026-1019-FIRSTVDS",
-  "file": "global/INC-2026-1019-FIRSTVDS_KR.md",
+  "file": "global/2026/INC-2026-1019-FIRSTVDS_KR.md",
   "pub": "10.19",
   "occurred": "",
   "name": "FirstVDS (호스팅, 러시아)",
@@ -2738,7 +2738,7 @@
  },
  {
   "id": "INC-2026-1019-CAIRN-AI-AGENT",
-  "file": "global/INC-2026-1019-CAIRN-AI-AGENT_KR.md",
+  "file": "global/2026/INC-2026-1019-CAIRN-AI-AGENT_KR.md",
   "pub": "10.19",
   "occurred": "",
   "name": "Cairn AI 에이전트 웹 공격 (미국·캐나다·호주·일본)",
@@ -2761,7 +2761,7 @@
  },
  {
   "id": "INC-2026-1017-PLEX2SHELL",
-  "file": "global/INC-2026-1017-PLEX2SHELL_KR.md",
+  "file": "global/2026/INC-2026-1017-PLEX2SHELL_KR.md",
   "pub": "10.17",
   "occurred": "10.17",
   "name": "Plex2Shell (여러 나라)",
@@ -2784,7 +2784,7 @@
  },
  {
   "id": "INC-2026-1017-NAPOLEON-PERDIS",
-  "file": "global/INC-2026-1017-NAPOLEON-PERDIS_KR.md",
+  "file": "global/2026/INC-2026-1017-NAPOLEON-PERDIS_KR.md",
   "pub": "10.17",
   "occurred": "2025.11",
   "name": "나폴레옹 퍼디스 (위탁 업체 Retail Express, 호주)",
@@ -2807,7 +2807,7 @@
  },
  {
   "id": "INC-2026-1017-CONNECTWISE-CLOUD-BACKUP",
-  "file": "global/INC-2026-1017-CONNECTWISE-CLOUD-BACKUP_KR.md",
+  "file": "global/2026/INC-2026-1017-CONNECTWISE-CLOUD-BACKUP_KR.md",
   "pub": "10.17",
   "occurred": "10.13",
   "name": "ConnectWise Cloud Backup → M365 테넌트 (여러 나라)",
@@ -2830,7 +2830,7 @@
  },
  {
   "id": "INC-2026-1016-FANCL-ATTENIR",
-  "file": "global/INC-2026-1016-FANCL-ATTENIR_KR.md",
+  "file": "global/2026/INC-2026-1016-FANCL-ATTENIR_KR.md",
   "pub": "10.16",
   "occurred": "",
   "name": "팬클·아테니아 (화장품 온라인몰, 일본)",
@@ -2853,7 +2853,7 @@
  },
  {
   "id": "INC-2026-1016-CA-DOE-ETS",
-  "file": "global/INC-2026-1016-CA-DOE-ETS_KR.md",
+  "file": "global/2026/INC-2026-1016-CA-DOE-ETS_KR.md",
   "pub": "10.16",
   "occurred": "5.22",
   "name": "캘리포니아주 교육부 (위탁 시험기관 ETS, 미국)",
@@ -2876,7 +2876,7 @@
  },
  {
   "id": "INC-2026-1016-91APP",
-  "file": "global/INC-2026-1016-91APP_KR.md",
+  "file": "global/2026/INC-2026-1016-91APP_KR.md",
   "pub": "10.16",
   "occurred": "10.3",
   "name": "91APP (커머스 SaaS, 대만)",
@@ -2899,7 +2899,7 @@
  },
  {
   "id": "INC-2026-1015-SOURCENEXT",
-  "file": "global/INC-2026-1015-SOURCENEXT_KR.md",
+  "file": "global/2026/INC-2026-1015-SOURCENEXT_KR.md",
   "pub": "10.15",
   "occurred": "10.9",
   "name": "소스넥스트 (소프트웨어 판매, 일본)",
@@ -2922,7 +2922,7 @@
  },
  {
   "id": "INC-2026-1015-BURGER-KING-JAPAN",
-  "file": "global/INC-2026-1015-BURGER-KING-JAPAN_KR.md",
+  "file": "global/2026/INC-2026-1015-BURGER-KING-JAPAN_KR.md",
   "pub": "10.15",
   "occurred": "10.2",
   "name": "BK재팬 (버거킹 재팬, 일본)",
@@ -2945,7 +2945,7 @@
  },
  {
   "id": "INC-2026-1015-ARMORY-CASTLE-VCENTER",
-  "file": "global/INC-2026-1015-ARMORY-CASTLE-VCENTER_KR.md",
+  "file": "global/2026/INC-2026-1015-ARMORY-CASTLE-VCENTER_KR.md",
   "pub": "10.15",
   "occurred": "9월 초",
   "name": "BeyondTrust → vCenter 제로데이 체인 Armory Castle (여러 나라)",
@@ -2968,7 +2968,7 @@
  },
  {
   "id": "INC-2026-1013-IVANTI-ICS-ZERODAY",
-  "file": "global/INC-2026-1013-IVANTI-ICS-ZERODAY_KR.md",
+  "file": "global/2026/INC-2026-1013-IVANTI-ICS-ZERODAY_KR.md",
   "pub": "10.13",
   "occurred": "10.1",
   "name": "Ivanti Connect Secure 제로데이 (여러 나라)",
@@ -2991,7 +2991,7 @@
  },
  {
   "id": "INC-2026-1012-EU-FRIDGE-CONTROLLERS",
-  "file": "global/INC-2026-1012-EU-FRIDGE-CONTROLLERS_KR.md",
+  "file": "global/2026/INC-2026-1012-EU-FRIDGE-CONTROLLERS_KR.md",
   "pub": "10.12",
   "occurred": "10.11",
   "name": "유럽 마트·혈액원 냉장설비 조작 (프랑스 등 10개국)",
@@ -3014,7 +3014,7 @@
  },
  {
   "id": "INC-2026-1012-AHOLD-DELHAIZE",
-  "file": "global/INC-2026-1012-AHOLD-DELHAIZE_KR.md",
+  "file": "global/2026/INC-2026-1012-AHOLD-DELHAIZE_KR.md",
   "pub": "10.12",
   "occurred": "",
   "name": "Ahold Delhaize (네덜란드)",
@@ -3037,7 +3037,7 @@
  },
  {
   "id": "INC-2026-1009-SKYTICKET",
-  "file": "global/INC-2026-1009-SKYTICKET_KR.md",
+  "file": "global/2026/INC-2026-1009-SKYTICKET_KR.md",
   "pub": "10.09",
   "occurred": "10.2",
   "name": "어드벤처 (항공권 예약 스카이티켓, 일본)",
@@ -3060,7 +3060,7 @@
  },
  {
   "id": "INC-2026-1009-RICARDO-SMG",
-  "file": "global/INC-2026-1009-RICARDO-SMG_KR.md",
+  "file": "global/2026/INC-2026-1009-RICARDO-SMG_KR.md",
   "pub": "10.09",
   "occurred": "10.7",
   "name": "Ricardo (SMG 온라인 마켓, 스위스)",
@@ -3083,7 +3083,7 @@
  },
  {
   "id": "INC-2026-1009-FIREWORKS-AI",
-  "file": "global/INC-2026-1009-FIREWORKS-AI_KR.md",
+  "file": "global/2026/INC-2026-1009-FIREWORKS-AI_KR.md",
   "pub": "10.09",
   "occurred": "8.3",
   "name": "Fireworks AI 경유 (Uber·Notion·Cursor 등) (미국)",
@@ -3106,7 +3106,7 @@
  },
  {
   "id": "INC-2026-1009-BOOKOFF",
-  "file": "global/INC-2026-1009-BOOKOFF_KR.md",
+  "file": "global/2026/INC-2026-1009-BOOKOFF_KR.md",
   "pub": "10.09",
   "occurred": "",
   "name": "북오프 그룹 홀딩스 (중고 유통, 일본)",
@@ -3129,7 +3129,7 @@
  },
  {
   "id": "INC-2026-1008-PK-SOFTECH-PUBLICA",
-  "file": "global/INC-2026-1008-PK-SOFTECH-PUBLICA_KR.md",
+  "file": "global/2026/INC-2026-1008-PK-SOFTECH-PUBLICA_KR.md",
   "pub": "10.08",
   "occurred": "9월 말",
   "name": "PK Softech 경유 스위스 연기금(Publica 등) (스위스)",
@@ -3152,7 +3152,7 @@
  },
  {
   "id": "INC-2026-1008-NEWSPICKS-USERBASE",
-  "file": "global/INC-2026-1008-NEWSPICKS-USERBASE_KR.md",
+  "file": "global/2026/INC-2026-1008-NEWSPICKS-USERBASE_KR.md",
   "pub": "10.08",
   "occurred": "",
   "name": "유저베이스 (NewsPicks, 일본)",
@@ -3175,7 +3175,7 @@
  },
  {
   "id": "INC-2026-1008-LAWSON",
-  "file": "global/INC-2026-1008-LAWSON_KR.md",
+  "file": "global/2026/INC-2026-1008-LAWSON_KR.md",
   "pub": "10.08",
   "occurred": "",
   "name": "로손 (편의점, 일본)",
@@ -3198,7 +3198,7 @@
  },
  {
   "id": "INC-2026-1008-DOUBLE-COUNTER",
-  "file": "global/INC-2026-1008-DOUBLE-COUNTER_KR.md",
+  "file": "global/2026/INC-2026-1008-DOUBLE-COUNTER_KR.md",
   "pub": "10.08",
   "occurred": "10.4",
   "name": "Double Counter (디스코드 인증 봇, 프랑스)",
@@ -3221,7 +3221,7 @@
  },
  {
   "id": "INC-2026-1008-DAIICHI-KOSHO-NCG",
-  "file": "global/INC-2026-1008-DAIICHI-KOSHO-NCG_KR.md",
+  "file": "global/2026/INC-2026-1008-DAIICHI-KOSHO-NCG_KR.md",
   "pub": "10.08",
   "occurred": "10.5",
   "name": "다이이치코쇼 (위탁사 닛폰컬럼비아, 일본)",
@@ -3244,7 +3244,7 @@
  },
  {
   "id": "INC-2026-1007-IDC-FRONTIER",
-  "file": "global/INC-2026-1007-IDC-FRONTIER_KR.md",
+  "file": "global/2026/INC-2026-1007-IDC-FRONTIER_KR.md",
   "pub": "10.07",
   "occurred": "10.7",
   "name": "IDC프론티어 (클라우드, 일본)",
@@ -3267,7 +3267,7 @@
  },
  {
   "id": "INC-2026-1006-ASOS",
-  "file": "global/INC-2026-1006-ASOS_KR.md",
+  "file": "global/2026/INC-2026-1006-ASOS_KR.md",
   "pub": "10.06",
   "occurred": "",
   "name": "ASOS (영국)",
@@ -3290,7 +3290,7 @@
  },
  {
   "id": "INC-2026-1005-YAKINIKU-KING",
-  "file": "global/INC-2026-1005-YAKINIKU-KING_KR.md",
+  "file": "global/2026/INC-2026-1005-YAKINIKU-KING_KR.md",
   "pub": "10.05",
   "occurred": "10.2",
   "name": "모노가타리코퍼레이션 (야키니쿠킹 앱, 일본)",
@@ -3313,7 +3313,7 @@
  },
  {
   "id": "INC-2026-1005-UIC-MEDICINE",
-  "file": "global/INC-2026-1005-UIC-MEDICINE_KR.md",
+  "file": "global/2026/INC-2026-1005-UIC-MEDICINE_KR.md",
   "pub": "10.05",
   "occurred": "",
   "name": "일리노이대 시카고 의과대학 (미국)",
@@ -3336,7 +3336,7 @@
  },
  {
   "id": "INC-2026-1005-SOUTHERN-COMPANY",
-  "file": "global/INC-2026-1005-SOUTHERN-COMPANY_KR.md",
+  "file": "global/2026/INC-2026-1005-SOUTHERN-COMPANY_KR.md",
   "pub": "10.05",
   "occurred": "",
   "name": "Southern Company (전력, 미국)",
@@ -3359,7 +3359,7 @@
  },
  {
   "id": "INC-2026-1005-OSAKA-METRO-UNIV",
-  "file": "global/INC-2026-1005-OSAKA-METRO-UNIV_KR.md",
+  "file": "global/2026/INC-2026-1005-OSAKA-METRO-UNIV_KR.md",
   "pub": "10.05",
   "occurred": "",
   "name": "오사카공립대학 (일본)",
@@ -3382,7 +3382,7 @@
  },
  {
   "id": "INC-2026-1005-DENMARK-CPR",
-  "file": "global/INC-2026-1005-DENMARK-CPR_KR.md",
+  "file": "global/2026/INC-2026-1005-DENMARK-CPR_KR.md",
   "pub": "10.05",
   "occurred": "9월",
   "name": "덴마크 중앙주민등록부(CPR) (덴마크)",
@@ -3405,7 +3405,7 @@
  },
  {
   "id": "INC-2026-1005-DAIWA-SCALA",
-  "file": "global/INC-2026-1005-DAIWA-SCALA_KR.md",
+  "file": "global/2026/INC-2026-1005-DAIWA-SCALA_KR.md",
   "pub": "10.05",
   "occurred": "10.2",
   "name": "다이와증권 (위탁사 스칼라커뮤니케이션즈, 일본)",
@@ -3428,7 +3428,7 @@
  },
  {
   "id": "INC-2026-1004-NIKKEI-MAIL-ACCOUNTS",
-  "file": "global/INC-2026-1004-NIKKEI-MAIL-ACCOUNTS_KR.md",
+  "file": "global/2026/INC-2026-1004-NIKKEI-MAIL-ACCOUNTS_KR.md",
   "pub": "10.04",
   "occurred": "",
   "name": "닛케이 (직원 구글·MS 메일 계정, 일본)",
@@ -3451,7 +3451,7 @@
  },
  {
   "id": "INC-2026-1002-WARLOCK-SHAREPOINT",
-  "file": "global/INC-2026-1002-WARLOCK-SHAREPOINT_KR.md",
+  "file": "global/2026/INC-2026-1002-WARLOCK-SHAREPOINT_KR.md",
   "pub": "10.01",
   "occurred": "7.22",
   "name": "Warlock 랜섬웨어 SharePoint 악용 (포르투갈어·스페인어권 여러 나라)",
@@ -3474,7 +3474,7 @@
  },
  {
   "id": "INC-2026-0925-TIMES-CAR",
-  "file": "global/INC-2026-0925-TIMES-CAR_KR.md",
+  "file": "global/2026/INC-2026-0925-TIMES-CAR_KR.md",
   "pub": "09.25",
   "occurred": "",
   "name": "타임즈카 (일본)",
@@ -3497,7 +3497,7 @@
  },
  {
   "id": "INC-2026-0924-BITGET",
-  "file": "global/INC-2026-0924-BITGET_KR.md",
+  "file": "global/2026/INC-2026-0924-BITGET_KR.md",
   "pub": "09.24",
   "occurred": "9.24",
   "name": "Bitget 암호화폐 거래소 (아시아)",
@@ -3520,7 +3520,7 @@
  },
  {
   "id": "INC-2026-0919-LMU-MUNICH",
-  "file": "global/INC-2026-0919-LMU-MUNICH_KR.md",
+  "file": "global/2026/INC-2026-0919-LMU-MUNICH_KR.md",
   "pub": "09.19",
   "occurred": "",
   "name": "뮌헨대학교(LMU) 학생 등록 시스템 (독일)",
@@ -3543,7 +3543,7 @@
  },
  {
   "id": "INC-2026-0918-WATERPLUM-FAKE-INTERVIEW",
-  "file": "global/INC-2026-0918-WATERPLUM-FAKE-INTERVIEW_KR.md",
+  "file": "global/2026/INC-2026-0918-WATERPLUM-FAKE-INTERVIEW_KR.md",
   "pub": "09.18",
   "occurred": "2025.12",
   "name": "WaterPlum 가짜 채용 면접 캠페인 (100여 개국)",
@@ -3566,7 +3566,7 @@
  },
  {
   "id": "INC-2026-0918-DOD-DMDC",
-  "file": "global/INC-2026-0918-DOD-DMDC_KR.md",
+  "file": "global/2026/INC-2026-0918-DOD-DMDC_KR.md",
   "pub": "09.18",
   "occurred": "2025.10",
   "name": "미 국방인력데이터센터(DMDC) (미국)",
@@ -3589,7 +3589,7 @@
  },
  {
   "id": "INC-2026-0917-BIGCOMMERCE-RIBON",
-  "file": "global/INC-2026-0917-BIGCOMMERCE-RIBON_KR.md",
+  "file": "global/2026/INC-2026-0917-BIGCOMMERCE-RIBON_KR.md",
   "pub": "09.17",
   "occurred": "9.13",
   "name": "BigCommerce 입점몰 (Ribon 앱 경유, 미국)",
@@ -3612,7 +3612,7 @@
  },
  {
   "id": "INC-2026-0916-GYAZO",
-  "file": "global/INC-2026-0916-GYAZO_KR.md",
+  "file": "global/2026/INC-2026-0916-GYAZO_KR.md",
   "pub": "09.16",
   "occurred": "9.11",
   "name": "Gyazo (일본)",
@@ -3635,7 +3635,7 @@
  },
  {
   "id": "INC-2026-0915-VCENTER-SYSLOG-RANSOMWARE",
-  "file": "global/INC-2026-0915-VCENTER-SYSLOG-RANSOMWARE_KR.md",
+  "file": "global/2026/INC-2026-0915-VCENTER-SYSLOG-RANSOMWARE_KR.md",
   "pub": "09.15",
   "occurred": "",
   "name": "VMware vCenter Syslog RCE 랜섬웨어 악용 (47개국)",
@@ -3658,7 +3658,7 @@
  },
  {
   "id": "INC-2026-0915-CENTERPOINT",
-  "file": "global/INC-2026-0915-CENTERPOINT_KR.md",
+  "file": "global/2026/INC-2026-0915-CENTERPOINT_KR.md",
   "pub": "09.15",
   "occurred": "",
   "name": "CenterPoint Energy (미국)",
@@ -3681,7 +3681,7 @@
  },
  {
   "id": "INC-2026-0912-REVOLUT",
-  "file": "global/INC-2026-0912-REVOLUT_KR.md",
+  "file": "global/2026/INC-2026-0912-REVOLUT_KR.md",
   "pub": "09.12",
   "occurred": "",
   "name": "Revolut (영국)",
@@ -3704,7 +3704,7 @@
  },
  {
   "id": "INC-2026-0911-JP-DIGITAL-AGENCY",
-  "file": "global/INC-2026-0911-JP-DIGITAL-AGENCY_KR.md",
+  "file": "global/2026/INC-2026-0911-JP-DIGITAL-AGENCY_KR.md",
   "pub": "09.11",
   "occurred": "6.25",
   "name": "디지털청 정부 솔루션 서비스(GSS) (일본)",
@@ -3727,7 +3727,7 @@
  },
  {
   "id": "INC-2026-0909-BREVO-TREZOR",
-  "file": "global/INC-2026-0909-BREVO-TREZOR_KR.md",
+  "file": "global/2026/INC-2026-0909-BREVO-TREZOR_KR.md",
   "pub": "09.09",
   "occurred": "9.9",
   "name": "Brevo(메일 발송 SaaS) 경유 Trezor 등 (프랑스)",
@@ -3750,7 +3750,7 @@
  },
  {
   "id": "INC-2026-0908-VERADIGM",
-  "file": "global/INC-2026-0908-VERADIGM_KR.md",
+  "file": "global/2026/INC-2026-0908-VERADIGM_KR.md",
   "pub": "09.08",
   "occurred": "",
   "name": "Veradigm (협력사 경유, 미국)",
@@ -3773,7 +3773,7 @@
  },
  {
   "id": "INC-2026-0908-GREENBERG-TRAURIG",
-  "file": "global/INC-2026-0908-GREENBERG-TRAURIG_KR.md",
+  "file": "global/2026/INC-2026-0908-GREENBERG-TRAURIG_KR.md",
   "pub": "09.08",
   "occurred": "",
   "name": "Greenberg Traurig 로펌 (미국)",
@@ -3796,7 +3796,7 @@
  },
  {
   "id": "INC-2026-0908-FLHSMV-DAVID",
-  "file": "global/INC-2026-0908-FLHSMV-DAVID_KR.md",
+  "file": "global/2026/INC-2026-0908-FLHSMV-DAVID_KR.md",
   "pub": "09.08",
   "occurred": "9.3",
   "name": "플로리다주 도로교통국 DAVID (미국)",
@@ -3819,7 +3819,7 @@
  },
  {
   "id": "INC-2026-0907-SPRINGFIELD-SCHOOLS",
-  "file": "global/INC-2026-0907-SPRINGFIELD-SCHOOLS_KR.md",
+  "file": "global/2026/INC-2026-0907-SPRINGFIELD-SCHOOLS_KR.md",
   "pub": "09.07",
   "occurred": "",
   "name": "스프링필드 공립학교 (매사추세츠, 미국)",
@@ -3842,7 +3842,7 @@
  },
  {
   "id": "INC-2026-0907-EVERETT-CITY",
-  "file": "global/INC-2026-0907-EVERETT-CITY_KR.md",
+  "file": "global/2026/INC-2026-0907-EVERETT-CITY_KR.md",
   "pub": "09.07",
   "occurred": "9.6",
   "name": "에버렛시청 (매사추세츠, 미국)",
@@ -3865,7 +3865,7 @@
  },
  {
   "id": "INC-2026-0905-MATHSPACE",
-  "file": "global/INC-2026-0905-MATHSPACE_KR.md",
+  "file": "global/2026/INC-2026-0905-MATHSPACE_KR.md",
   "pub": "09.05",
   "occurred": "8.10",
   "name": "Mathspace (호주)",
@@ -3888,7 +3888,7 @@
  },
  {
   "id": "INC-2026-0903-QUINN-EMANUEL",
-  "file": "global/INC-2026-0903-QUINN-EMANUEL_KR.md",
+  "file": "global/2026/INC-2026-0903-QUINN-EMANUEL_KR.md",
   "pub": "09.03",
   "occurred": "8.14",
   "name": "Quinn Emanuel 로펌 (미국)",
@@ -3911,7 +3911,7 @@
  },
  {
   "id": "INC-2026-0901-NOVOCURE",
-  "file": "global/INC-2026-0901-NOVOCURE_KR.md",
+  "file": "global/2026/INC-2026-0901-NOVOCURE_KR.md",
   "pub": "09.01",
   "occurred": "",
   "name": "Novocure (미국)",
@@ -3934,7 +3934,7 @@
  },
  {
   "id": "INC-2026-0901-IDSCAN",
-  "file": "global/INC-2026-0901-IDSCAN_KR.md",
+  "file": "global/2026/INC-2026-0901-IDSCAN_KR.md",
   "pub": "09.01",
   "occurred": "",
   "name": "IDScan.net (미국)",
@@ -3957,7 +3957,7 @@
  },
  {
   "id": "INC-2026-0828-MCKESSON",
-  "file": "global/INC-2026-0828-MCKESSON_KR.md",
+  "file": "global/2026/INC-2026-0828-MCKESSON_KR.md",
   "pub": "08.28",
   "occurred": "8.21~8.25",
   "name": "맥케슨 (의약품 유통·헬스케어 IT, 미국)",
@@ -3980,7 +3980,7 @@
  },
  {
   "id": "INC-2026-0905-JETBRAINS-CADENCE",
-  "file": "global/INC-2026-0905-JETBRAINS-CADENCE_KR.md",
+  "file": "global/2026/INC-2026-0905-JETBRAINS-CADENCE_KR.md",
   "pub": "08.28",
   "occurred": "8.8",
   "name": "JetBrains Cadence (체코)",
@@ -4003,7 +4003,7 @@
  },
  {
   "id": "INC-2026-0827-MAG-AIRPORTS",
-  "file": "global/INC-2026-0827-MAG-AIRPORTS_KR.md",
+  "file": "global/2026/INC-2026-0827-MAG-AIRPORTS_KR.md",
   "pub": "08.27",
   "occurred": "",
   "name": "맨체스터 공항 그룹 MAG (맨체스터·스탠스테드·이스트미들랜즈, 영국)",
@@ -4026,7 +4026,7 @@
  },
  {
   "id": "INC-2026-0827-ATF",
-  "file": "global/INC-2026-0827-ATF_KR.md",
+  "file": "global/2026/INC-2026-0827-ATF_KR.md",
   "pub": "08.27",
   "occurred": "",
   "name": "미국 주류·담배·화기단속국 ATF (미국)",
@@ -4049,7 +4049,7 @@
  },
  {
   "id": "INC-2026-0826-BOSTON-SCIENTIFIC",
-  "file": "global/INC-2026-0826-BOSTON-SCIENTIFIC_KR.md",
+  "file": "global/2026/INC-2026-0826-BOSTON-SCIENTIFIC_KR.md",
   "pub": "08.26",
   "occurred": "8.25",
   "name": "보스턴 사이언티픽 (의료기기, 미국)",
@@ -4072,7 +4072,7 @@
  },
  {
   "id": "INC-2026-0825-LACMA",
-  "file": "global/INC-2026-0825-LACMA_KR.md",
+  "file": "global/2026/INC-2026-0825-LACMA_KR.md",
   "pub": "08.25",
   "occurred": "2025.7.11",
   "name": "로스앤젤레스 카운티 미술관 LACMA (미국)",
@@ -4095,7 +4095,7 @@
  },
  {
   "id": "INC-2026-0824-NUTEX-HEALTH",
-  "file": "global/INC-2026-0824-NUTEX-HEALTH_KR.md",
+  "file": "global/2026/INC-2026-0824-NUTEX-HEALTH_KR.md",
   "pub": "08.24",
   "occurred": "",
   "name": "Nutex Health (병원 운영사, 미국)",
@@ -4118,7 +4118,7 @@
  },
  {
   "id": "INC-2026-0821-SICKKIDS",
-  "file": "global/INC-2026-0821-SICKKIDS_KR.md",
+  "file": "global/2026/INC-2026-0821-SICKKIDS_KR.md",
   "pub": "08.21",
   "occurred": "",
   "name": "토론토 아동병원 SickKids (캐나다)",
@@ -4141,7 +4141,7 @@
  },
  {
   "id": "INC-2026-0821-APOLLO",
-  "file": "global/INC-2026-0821-APOLLO_KR.md",
+  "file": "global/2026/INC-2026-0821-APOLLO_KR.md",
   "pub": "08.21",
   "occurred": "7.6~7.10",
   "name": "아폴로 글로벌 매니지먼트 (사모펀드, 미국)",
@@ -4164,7 +4164,7 @@
  },
  {
   "id": "INC-2026-0820-ALATION",
-  "file": "global/INC-2026-0820-ALATION_KR.md",
+  "file": "global/2026/INC-2026-0820-ALATION_KR.md",
   "pub": "08.20",
   "occurred": "8.18",
   "name": "Alation (데이터 카탈로그·AI 데이터 SaaS, 미국)",
@@ -4187,7 +4187,7 @@
  },
  {
   "id": "INC-2026-0817-UTSA",
-  "file": "global/INC-2026-0817-UTSA_KR.md",
+  "file": "global/2026/INC-2026-0817-UTSA_KR.md",
   "pub": "08.17",
   "occurred": "8.15~8.16",
   "name": "텍사스대 샌안토니오 UTSA (미국)",
@@ -4210,7 +4210,7 @@
  },
  {
   "id": "INC-2026-0817-SAKURA-INTERNET",
-  "file": "global/INC-2026-0817-SAKURA-INTERNET_KR.md",
+  "file": "global/2026/INC-2026-0817-SAKURA-INTERNET_KR.md",
   "pub": "08.17",
   "occurred": "8.9 이전",
   "name": "사쿠라인터넷 (클라우드·호스팅, 일본)",
@@ -4233,7 +4233,7 @@
  },
  {
   "id": "INC-2026-0821-ZIMBRA-SNMP",
-  "file": "global/INC-2026-0821-ZIMBRA-SNMP_KR.md",
+  "file": "global/2026/INC-2026-0821-ZIMBRA-SNMP_KR.md",
   "pub": "08.17",
   "occurred": "",
   "name": "Zimbra 메일 서버 SNMP 취약점 CVE-2026-73570 대량 악용 (여러 나라)",
@@ -4256,7 +4256,7 @@
  },
  {
   "id": "INC-2026-0816-SAFEPAL",
-  "file": "global/INC-2026-0816-SAFEPAL_KR.md",
+  "file": "global/2026/INC-2026-0816-SAFEPAL_KR.md",
   "pub": "08.16",
   "occurred": "2025.3.2~2026.4.11",
   "name": "SafePal (가상자산 하드웨어 지갑, 국가 미상)",
@@ -4279,7 +4279,7 @@
  },
  {
   "id": "INC-2026-0816-BITS-OF-GOLD",
-  "file": "global/INC-2026-0816-BITS-OF-GOLD_KR.md",
+  "file": "global/2026/INC-2026-0816-BITS-OF-GOLD_KR.md",
   "pub": "08.16",
   "occurred": "",
   "name": "Bits of Gold (가상자산 중개, 이스라엘)",
@@ -4302,7 +4302,7 @@
  },
  {
   "id": "INC-2026-0816-AK-OOE",
-  "file": "global/INC-2026-0816-AK-OOE_KR.md",
+  "file": "global/2026/INC-2026-0816-AK-OOE_KR.md",
   "pub": "08.16",
   "occurred": "8.10",
   "name": "오버외스터라이히주 노동회의소 AK OÖ (오스트리아)",
@@ -4325,7 +4325,7 @@
  },
  {
   "id": "INC-2026-0814-HEIGHTS-FINANCE",
-  "file": "global/INC-2026-0814-HEIGHTS-FINANCE_KR.md",
+  "file": "global/2026/INC-2026-0814-HEIGHTS-FINANCE_KR.md",
   "pub": "08.14",
   "occurred": "2026.5",
   "name": "Heights Finance (소비자 대출, 미국)",
@@ -4348,7 +4348,7 @@
  },
  {
   "id": "INC-2026-0814-FRANCE-DGFIP",
-  "file": "global/INC-2026-0814-FRANCE-DGFIP_KR.md",
+  "file": "global/2026/INC-2026-0814-FRANCE-DGFIP_KR.md",
   "pub": "08.14",
   "occurred": "",
   "name": "프랑스 재정경제부 공공재정총국 DGFiP (프랑스)",
@@ -4371,7 +4371,7 @@
  },
  {
   "id": "INC-2026-0813-TREZOR-SHIPMONK",
-  "file": "global/INC-2026-0813-TREZOR-SHIPMONK_KR.md",
+  "file": "global/2026/INC-2026-0813-TREZOR-SHIPMONK_KR.md",
   "pub": "08.13",
   "occurred": "",
   "name": "Trezor (하드웨어 지갑, 물류사 ShipMonk 경유, 체코)",
@@ -4394,7 +4394,7 @@
  },
  {
   "id": "INC-2026-0813-LATVIA-CSDD",
-  "file": "global/INC-2026-0813-LATVIA-CSDD_KR.md",
+  "file": "global/2026/INC-2026-0813-LATVIA-CSDD_KR.md",
   "pub": "08.13",
   "occurred": "8.8~8.9",
   "name": "라트비아 도로교통안전국 CSDD (라트비아)",
@@ -4417,7 +4417,7 @@
  },
  {
   "id": "INC-2026-0812-TAIWAN-GOV-AI",
-  "file": "global/INC-2026-0812-TAIWAN-GOV-AI_KR.md",
+  "file": "global/2026/INC-2026-0812-TAIWAN-GOV-AI_KR.md",
   "pub": "08.12",
   "occurred": "7월",
   "name": "대만 정부기관 (AI 에이전트 활용 공격, 대만)",
@@ -4440,7 +4440,7 @@
  },
  {
   "id": "INC-2026-0812-CITY-FORUM",
-  "file": "global/INC-2026-0812-CITY-FORUM_KR.md",
+  "file": "global/2026/INC-2026-0812-CITY-FORUM_KR.md",
   "pub": "08.12",
   "occurred": "2025.3~",
   "name": "'City-Forum' Salesforce·ServiceNow 게스트 포털 데이터 탈취 캠페인 (여러 나라)",
@@ -4463,7 +4463,7 @@
  },
  {
   "id": "INC-2026-0811-WESCO",
-  "file": "global/INC-2026-0811-WESCO_KR.md",
+  "file": "global/2026/INC-2026-0811-WESCO_KR.md",
   "pub": "08.11",
   "occurred": "",
   "name": "Wesco (산업 유통, 미국)",
@@ -4486,7 +4486,7 @@
  },
  {
   "id": "INC-2026-0810-REXT",
-  "file": "global/INC-2026-0810-REXT_KR.md",
+  "file": "global/2026/INC-2026-0810-REXT_KR.md",
   "pub": "08.10",
   "occurred": "8.9",
   "name": "REXT (WonderGOO·신세이도·JEANS MATE 운영 소매, 일본)",
@@ -4509,7 +4509,7 @@
  },
  {
   "id": "INC-2026-0810-MYDR",
-  "file": "global/INC-2026-0810-MYDR_KR.md",
+  "file": "global/2026/INC-2026-0810-MYDR_KR.md",
   "pub": "08.10",
   "occurred": "8.6 이전",
   "name": "MyDr (전자의무기록 플랫폼, 폴란드)",
@@ -4532,7 +4532,7 @@
  },
  {
   "id": "INC-2026-0808-POLAND-CHP-APN",
-  "file": "global/INC-2026-0808-POLAND-CHP-APN_KR.md",
+  "file": "global/2026/INC-2026-0808-POLAND-CHP-APN_KR.md",
   "pub": "08.08",
   "occurred": "2025.12.29",
   "name": "폴란드 소규모 열병합발전소 (사설 APN 경유 OT 공격, 폴란드)",
@@ -4555,7 +4555,7 @@
  },
  {
   "id": "INC-2026-0807-LEVI-STRAUSS",
-  "file": "global/INC-2026-0807-LEVI-STRAUSS_KR.md",
+  "file": "global/2026/INC-2026-0807-LEVI-STRAUSS_KR.md",
   "pub": "08.07",
   "occurred": "",
   "name": "리바이스 Levi Strauss & Co. (의류, 미국)",
@@ -4578,7 +4578,7 @@
  },
  {
   "id": "INC-2026-0807-FIDELITY-SERVICES",
-  "file": "global/INC-2026-0807-FIDELITY-SERVICES_KR.md",
+  "file": "global/2026/INC-2026-0807-FIDELITY-SERVICES_KR.md",
   "pub": "08.07",
   "occurred": "",
   "name": "Fidelity Services Group (민간 보안업체, 남아프리카공화국)",
@@ -4601,7 +4601,7 @@
  },
  {
   "id": "INC-2026-0808-TRUECONF-HEADMARE",
-  "file": "global/INC-2026-0808-TRUECONF-HEADMARE_KR.md",
+  "file": "global/2026/INC-2026-0808-TRUECONF-HEADMARE_KR.md",
   "pub": "08.07",
   "occurred": "2026.7",
   "name": "TrueConf 서버 취약점 악용 백도어 설치 파일 유포 (Head Mare, 러시아)",
@@ -4624,7 +4624,7 @@
  },
  {
   "id": "INC-2026-0806-SWISS-BIT-SHAREPOINT",
-  "file": "global/INC-2026-0806-SWISS-BIT-SHAREPOINT_KR.md",
+  "file": "global/2026/INC-2026-0806-SWISS-BIT-SHAREPOINT_KR.md",
   "pub": "08.06",
   "occurred": "7.28",
   "name": "스위스 연방 정보통신청 BIT (SharePoint 서버, 스위스)",
@@ -4647,7 +4647,7 @@
  },
  {
   "id": "INC-2026-0806-HEDGEFUND-VISHING",
-  "file": "global/INC-2026-0806-HEDGEFUND-VISHING_KR.md",
+  "file": "global/2026/INC-2026-0806-HEDGEFUND-VISHING_KR.md",
   "pub": "08.06",
   "occurred": "",
   "name": "UNC6671 헬프데스크 보이스피싱 캠페인 (Point72 등 월가 헤지펀드, 미국)",
@@ -4670,7 +4670,7 @@
  },
  {
   "id": "INC-2026-0806-FRAMEWORK-METABASE",
-  "file": "global/INC-2026-0806-FRAMEWORK-METABASE_KR.md",
+  "file": "global/2026/INC-2026-0806-FRAMEWORK-METABASE_KR.md",
   "pub": "08.06",
   "occurred": "",
   "name": "Framework (노트북 제조사, Metabase 경유, 미국)",
@@ -4693,7 +4693,7 @@
  },
  {
   "id": "INC-2026-0806-CEC-DATACENTER",
-  "file": "global/INC-2026-0806-CEC-DATACENTER_KR.md",
+  "file": "global/2026/INC-2026-0806-CEC-DATACENTER_KR.md",
   "pub": "08.06",
   "occurred": "8.5",
   "name": "CEC 시이시 (IT 서비스·데이터센터, 일본)",
@@ -4716,7 +4716,7 @@
  },
  {
   "id": "INC-2026-0805-NC-PORTS",
-  "file": "global/INC-2026-0805-NC-PORTS_KR.md",
+  "file": "global/2026/INC-2026-0805-NC-PORTS_KR.md",
   "pub": "08.05",
   "occurred": "8.4",
   "name": "노스캐롤라이나 항만청 (미국)",
@@ -4739,7 +4739,7 @@
  },
  {
   "id": "INC-2026-0805-CEVA-LOGISTICS",
-  "file": "global/INC-2026-0805-CEVA-LOGISTICS_KR.md",
+  "file": "global/2026/INC-2026-0805-CEVA-LOGISTICS_KR.md",
   "pub": "08.05",
   "occurred": "7.29~8.1",
   "name": "CEVA Logistics 경유 유럽 유통사 (bol·De Bijenkorf·Valve 등, 네덜란드 등)",
@@ -4762,7 +4762,7 @@
  },
  {
   "id": "INC-2026-0804-GA-WATER-UTILITIES",
-  "file": "global/INC-2026-0804-GA-WATER-UTILITIES_KR.md",
+  "file": "global/2026/INC-2026-0804-GA-WATER-UTILITIES_KR.md",
   "pub": "08.04",
   "occurred": "2026.7 말",
   "name": "조지아주 수도사업자 Columbus Water Works·Clayton County Water Authority (미국)",
@@ -4785,7 +4785,7 @@
  },
  {
   "id": "INC-2026-0804-BEACON-CRM",
-  "file": "global/INC-2026-0804-BEACON-CRM_KR.md",
+  "file": "global/2026/INC-2026-0804-BEACON-CRM_KR.md",
   "pub": "08.04",
   "occurred": "7.27",
   "name": "Beacon CRM 경유 영국 자선단체 (영국)",
@@ -4808,7 +4808,7 @@
  },
  {
   "id": "INC-2026-0803-UK-PNLD",
-  "file": "global/INC-2026-0803-UK-PNLD_KR.md",
+  "file": "global/2026/INC-2026-0803-UK-PNLD_KR.md",
   "pub": "08.03",
   "occurred": "7.26",
   "name": "경찰 법률 데이터베이스 PNLD (영국)",
@@ -4831,7 +4831,7 @@
  },
  {
   "id": "INC-2026-0802-HU-STATE-TREASURY",
-  "file": "global/INC-2026-0802-HU-STATE-TREASURY_KR.md",
+  "file": "global/2026/INC-2026-0802-HU-STATE-TREASURY_KR.md",
   "pub": "08.02",
   "occurred": "",
   "name": "헝가리 국고청 Magyar Államkincstár (농업·농촌개발 지급기관, 헝가리)",
@@ -4854,7 +4854,7 @@
  },
  {
   "id": "INC-2026-0801-ESTORE-SHOPSERVE",
-  "file": "global/INC-2026-0801-ESTORE-SHOPSERVE_KR.md",
+  "file": "global/2026/INC-2026-0801-ESTORE-SHOPSERVE_KR.md",
   "pub": "08.01",
   "occurred": "8.1",
   "name": "Eストアー (쇼핑몰 구축 SaaS 숍서브, 일본)",
@@ -4877,7 +4877,7 @@
  },
  {
   "id": "INC-2026-0730-COURT-SERVICES-VICTORIA",
-  "file": "global/INC-2026-0730-COURT-SERVICES-VICTORIA_KR.md",
+  "file": "global/2026/INC-2026-0730-COURT-SERVICES-VICTORIA_KR.md",
   "pub": "07.30",
   "occurred": "",
   "name": "빅토리아주 법원행정처 (Court Services Victoria, 호주)",
@@ -4900,7 +4900,7 @@
  },
  {
   "id": "INC-2026-0729-UK-DFE",
-  "file": "global/INC-2026-0729-UK-DFE_KR.md",
+  "file": "global/2026/INC-2026-0729-UK-DFE_KR.md",
   "pub": "07.29",
   "occurred": "",
   "name": "영국 교육부 (DfE, 영국)",
@@ -4923,7 +4923,7 @@
  },
  {
   "id": "INC-2026-0729-ROMANIA-PRISONS-ANP",
-  "file": "global/INC-2026-0729-ROMANIA-PRISONS-ANP_KR.md",
+  "file": "global/2026/INC-2026-0729-ROMANIA-PRISONS-ANP_KR.md",
   "pub": "07.29",
   "occurred": "",
   "name": "루마니아 교정청 (ANP, 루마니아)",
@@ -4946,7 +4946,7 @@
  },
  {
   "id": "INC-2026-0729-ANALOG-DEVICES",
-  "file": "global/INC-2026-0729-ANALOG-DEVICES_KR.md",
+  "file": "global/2026/INC-2026-0729-ANALOG-DEVICES_KR.md",
   "pub": "07.29",
   "occurred": "6.23",
   "name": "아날로그 디바이스 (Analog Devices, 미국)",
@@ -4969,7 +4969,7 @@
  },
  {
   "id": "INC-2026-0728-ROMANIA-ANCPI",
-  "file": "global/INC-2026-0728-ROMANIA-ANCPI_KR.md",
+  "file": "global/2026/INC-2026-0728-ROMANIA-ANCPI_KR.md",
   "pub": "07.28",
   "occurred": "7.14",
   "name": "루마니아 지적·부동산등기청 (ANCPI, 루마니아)",
@@ -4992,7 +4992,7 @@
  },
  {
   "id": "INC-2026-0727-MINNESOTA-WATER-OT",
-  "file": "global/INC-2026-0727-MINNESOTA-WATER-OT_KR.md",
+  "file": "global/2026/INC-2026-0727-MINNESOTA-WATER-OT_KR.md",
   "pub": "07.27",
   "occurred": "7.26",
   "name": "미네소타주 상수도 30여 곳 (미국)",
@@ -5015,7 +5015,7 @@
  },
  {
   "id": "INC-2026-0727-BANK-OF-BARODA",
-  "file": "global/INC-2026-0727-BANK-OF-BARODA_KR.md",
+  "file": "global/2026/INC-2026-0727-BANK-OF-BARODA_KR.md",
   "pub": "07.27",
   "occurred": "",
   "name": "뱅크 오브 바로다 (Bank of Baroda, 인도)",
@@ -5038,7 +5038,7 @@
  },
  {
   "id": "INC-2026-0727-ANMED",
-  "file": "global/INC-2026-0727-ANMED_KR.md",
+  "file": "global/2026/INC-2026-0727-ANMED_KR.md",
   "pub": "07.27",
   "occurred": "7.26",
   "name": "앤메드 (AnMed, 미국)",
@@ -5061,7 +5061,7 @@
  },
  {
   "id": "INC-2026-0724-THIALF",
-  "file": "global/INC-2026-0724-THIALF_KR.md",
+  "file": "global/2026/INC-2026-0724-THIALF_KR.md",
   "pub": "07.24",
   "occurred": "",
   "name": "티알프 빙상경기장 (Thialf, 네덜란드)",
@@ -5084,7 +5084,7 @@
  },
  {
   "id": "INC-2026-0724-ONTRAC",
-  "file": "global/INC-2026-0724-ONTRAC_KR.md",
+  "file": "global/2026/INC-2026-0724-ONTRAC_KR.md",
   "pub": "07.24",
   "occurred": "3.20",
   "name": "온트랙 (OnTrac·LaserShip, 미국)",
@@ -5107,7 +5107,7 @@
  },
  {
   "id": "INC-2026-0723-UNLIMITED-TECHNOLOGY-SYSTEMS",
-  "file": "global/INC-2026-0723-UNLIMITED-TECHNOLOGY-SYSTEMS_KR.md",
+  "file": "global/2026/INC-2026-0723-UNLIMITED-TECHNOLOGY-SYSTEMS_KR.md",
   "pub": "07.23",
   "occurred": "2025.10.5",
   "name": "언리미티드 테크놀로지 시스템즈 (UTS, 미국)",
@@ -5130,7 +5130,7 @@
  },
  {
   "id": "INC-2026-0723-DOWNIES-COLLECTABLES",
-  "file": "global/INC-2026-0723-DOWNIES-COLLECTABLES_KR.md",
+  "file": "global/2026/INC-2026-0723-DOWNIES-COLLECTABLES_KR.md",
   "pub": "07.23",
   "occurred": "7.6",
   "name": "다우니스 컬렉터블스 (Downies, 호주)",
@@ -5153,7 +5153,7 @@
  },
  {
   "id": "INC-2026-0722-UPBOUND-ACIMA",
-  "file": "global/INC-2026-0722-UPBOUND-ACIMA_KR.md",
+  "file": "global/2026/INC-2026-0722-UPBOUND-ACIMA_KR.md",
   "pub": "07.22",
   "occurred": "",
   "name": "업바운드 그룹 (Upbound·Acima, 미국)",
@@ -5176,7 +5176,7 @@
  },
  {
   "id": "INC-2026-0722-UNIVERSITY-CITY-MO",
-  "file": "global/INC-2026-0722-UNIVERSITY-CITY-MO_KR.md",
+  "file": "global/2026/INC-2026-0722-UNIVERSITY-CITY-MO_KR.md",
   "pub": "07.22",
   "occurred": "",
   "name": "유니버시티시티 (미주리주, 미국)",
@@ -5199,7 +5199,7 @@
  },
  {
   "id": "INC-2026-0722-ORIGIN-ENERGY",
-  "file": "global/INC-2026-0722-ORIGIN-ENERGY_KR.md",
+  "file": "global/2026/INC-2026-0722-ORIGIN-ENERGY_KR.md",
   "pub": "07.22",
   "occurred": "",
   "name": "오리진 에너지 (Origin Energy, 호주)",
@@ -5222,7 +5222,7 @@
  },
  {
   "id": "INC-2026-0722-CLOP-PTC-WINDCHILL",
-  "file": "global/INC-2026-0722-CLOP-PTC-WINDCHILL_KR.md",
+  "file": "global/2026/INC-2026-0722-CLOP-PTC-WINDCHILL_KR.md",
   "pub": "07.22",
   "occurred": "",
   "name": "PTC Windchill·FlexPLM 사용 기업 (Cl0p 추정, 여러 나라)",
@@ -5245,7 +5245,7 @@
  },
  {
   "id": "INC-2026-0722-CHICK-FIL-A",
-  "file": "global/INC-2026-0722-CHICK-FIL-A_KR.md",
+  "file": "global/2026/INC-2026-0722-CHICK-FIL-A_KR.md",
   "pub": "07.22",
   "occurred": "6.17",
   "name": "칙필레 (Chick-fil-A, 미국)",
@@ -5268,7 +5268,7 @@
  },
  {
   "id": "INC-2026-0722-BRINKS-HOME",
-  "file": "global/INC-2026-0722-BRINKS-HOME_KR.md",
+  "file": "global/2026/INC-2026-0722-BRINKS-HOME_KR.md",
   "pub": "07.22",
   "occurred": "7.20",
   "name": "브링크스 홈 (Brinks Home, 미국)",
@@ -5291,7 +5291,7 @@
  },
  {
   "id": "INC-2026-0721-STADLER-RAIL",
-  "file": "global/INC-2026-0721-STADLER-RAIL_KR.md",
+  "file": "global/2026/INC-2026-0721-STADLER-RAIL_KR.md",
   "pub": "07.21",
   "occurred": "",
   "name": "슈타들러 레일 (Stadler Rail, 스위스)",
@@ -5314,7 +5314,7 @@
  },
  {
   "id": "INC-2026-0720-CRANEWARE",
-  "file": "global/INC-2026-0720-CRANEWARE_KR.md",
+  "file": "global/2026/INC-2026-0720-CRANEWARE_KR.md",
   "pub": "07.20",
   "occurred": "",
   "name": "크레인웨어 (Craneware, 영국)",
@@ -5337,7 +5337,7 @@
  },
  {
   "id": "INC-2026-0717-EY",
-  "file": "global/INC-2026-0717-EY_KR.md",
+  "file": "global/2026/INC-2026-0717-EY_KR.md",
   "pub": "07.17",
   "occurred": "3.28",
   "name": "EY (언스트앤영, 미국)",
@@ -5360,7 +5360,7 @@
  },
  {
   "id": "INC-2026-0717-ABBOTT",
-  "file": "global/INC-2026-0717-ABBOTT_KR.md",
+  "file": "global/2026/INC-2026-0717-ABBOTT_KR.md",
   "pub": "07.17",
   "occurred": "",
   "name": "애보트 (Abbott, 미국)",
@@ -5383,7 +5383,7 @@
  },
  {
   "id": "INC-2026-0716-PARTNERED-HEALTH",
-  "file": "global/INC-2026-0716-PARTNERED-HEALTH_KR.md",
+  "file": "global/2026/INC-2026-0716-PARTNERED-HEALTH_KR.md",
   "pub": "07.16",
   "occurred": "6.23",
   "name": "파트너드 헬스 (Partnered Health, 호주)",
@@ -5406,7 +5406,7 @@
  },
  {
   "id": "INC-2026-0716-HUGGING-FACE",
-  "file": "global/INC-2026-0716-HUGGING-FACE_KR.md",
+  "file": "global/2026/INC-2026-0716-HUGGING-FACE_KR.md",
   "pub": "07.16",
   "occurred": "7.9",
   "name": "허깅페이스 (Hugging Face, 미국)",
@@ -5429,7 +5429,7 @@
  },
  {
   "id": "INC-2026-0716-FAIRLIFE",
-  "file": "global/INC-2026-0716-FAIRLIFE_KR.md",
+  "file": "global/2026/INC-2026-0716-FAIRLIFE_KR.md",
   "pub": "07.16",
   "occurred": "",
   "name": "페어라이프 (코카콜라 자회사, 미국)",
@@ -5452,7 +5452,7 @@
  },
  {
   "id": "INC-2026-0715-LOYALIST-COLLEGE",
-  "file": "global/INC-2026-0715-LOYALIST-COLLEGE_KR.md",
+  "file": "global/2026/INC-2026-0715-LOYALIST-COLLEGE_KR.md",
   "pub": "07.15",
   "occurred": "7.9",
   "name": "로열리스트 칼리지 (Loyalist College, 캐나다)",
@@ -5475,7 +5475,7 @@
  },
  {
   "id": "INC-2026-0715-GREENE-COUNTY-GA",
-  "file": "global/INC-2026-0715-GREENE-COUNTY-GA_KR.md",
+  "file": "global/2026/INC-2026-0715-GREENE-COUNTY-GA_KR.md",
   "pub": "07.15",
   "occurred": "7.9",
   "name": "그린 카운티 (조지아주, 미국)",
@@ -5498,7 +5498,7 @@
  },
  {
   "id": "INC-2026-0715-ASYNCAPI-NPM",
-  "file": "global/INC-2026-0715-ASYNCAPI-NPM_KR.md",
+  "file": "global/2026/INC-2026-0715-ASYNCAPI-NPM_KR.md",
   "pub": "07.15",
   "occurred": "7.14",
   "name": "AsyncAPI npm 패키지 (오픈소스, 여러 나라)",
@@ -5521,7 +5521,7 @@
  },
  {
   "id": "INC-2026-0714-LIFELINE-AUSTRALIA",
-  "file": "global/INC-2026-0714-LIFELINE-AUSTRALIA_KR.md",
+  "file": "global/2026/INC-2026-0714-LIFELINE-AUSTRALIA_KR.md",
   "pub": "07.14",
   "occurred": "",
   "name": "라이프라인 오스트레일리아 (Lifeline, 호주)",
@@ -5544,7 +5544,7 @@
  },
  {
   "id": "INC-2026-0713-NIHON-KOTSU",
-  "file": "global/INC-2026-0713-NIHON-KOTSU_KR.md",
+  "file": "global/2026/INC-2026-0713-NIHON-KOTSU_KR.md",
   "pub": "07.13",
   "occurred": "7.11",
   "name": "일본교통 (Nihon Kotsu, 일본)",
@@ -5567,7 +5567,7 @@
  },
  {
   "id": "INC-2026-0713-NICHIREI",
-  "file": "global/INC-2026-0713-NICHIREI_KR.md",
+  "file": "global/2026/INC-2026-0713-NICHIREI_KR.md",
   "pub": "07.13",
   "occurred": "",
   "name": "니치레이 로지스틱스 그룹 (일본)",
@@ -5590,7 +5590,7 @@
  },
  {
   "id": "INC-2026-0713-LIDL",
-  "file": "global/INC-2026-0713-LIDL_KR.md",
+  "file": "global/2026/INC-2026-0713-LIDL_KR.md",
   "pub": "07.13",
   "occurred": "",
   "name": "리들 (Lidl, 독일)",
@@ -5613,7 +5613,7 @@
  },
  {
   "id": "INC-2026-0711-JSCRAMBLER-NPM",
-  "file": "global/INC-2026-0711-JSCRAMBLER-NPM_KR.md",
+  "file": "global/2026/INC-2026-0711-JSCRAMBLER-NPM_KR.md",
   "pub": "07.11",
   "occurred": "7.11",
   "name": "Jscrambler npm 패키지 (보안 업체 배포 패키지, 여러 나라)",
@@ -5636,7 +5636,7 @@
  },
  {
   "id": "INC-2026-0710-ROYAL-FOODS",
-  "file": "global/INC-2026-0710-ROYAL-FOODS_KR.md",
+  "file": "global/2026/INC-2026-0710-ROYAL-FOODS_KR.md",
   "pub": "07.10",
   "occurred": "",
   "name": "로열 푸즈 (Royal Foods, 호주)",
@@ -5659,7 +5659,7 @@
  },
  {
   "id": "INC-2026-0709-NETWORK-JAPAN",
-  "file": "global/INC-2026-0709-NETWORK-JAPAN_KR.md",
+  "file": "global/2026/INC-2026-0709-NETWORK-JAPAN_KR.md",
   "pub": "07.09",
   "occurred": "7.2",
   "name": "네트워크재팬 (株式会社ネットワークジャパン, 일본)",
@@ -5682,7 +5682,7 @@
  },
  {
   "id": "INC-2026-0708-ASSURANCEAMERICA",
-  "file": "global/INC-2026-0708-ASSURANCEAMERICA_KR.md",
+  "file": "global/2026/INC-2026-0708-ASSURANCEAMERICA_KR.md",
   "pub": "07.08",
   "occurred": "3.17",
   "name": "AssuranceAmerica (미국)",
@@ -5705,7 +5705,7 @@
  },
  {
   "id": "INC-2026-0708-ACCENTURE",
-  "file": "global/INC-2026-0708-ACCENTURE_KR.md",
+  "file": "global/2026/INC-2026-0708-ACCENTURE_KR.md",
   "pub": "07.08",
   "occurred": "",
   "name": "액센추어 (Accenture, 미국)",
@@ -5728,7 +5728,7 @@
  },
  {
   "id": "INC-2026-0707-WASABI-DEV-ENV",
-  "file": "global/INC-2026-0707-WASABI-DEV-ENV_KR.md",
+  "file": "global/2026/INC-2026-0707-WASABI-DEV-ENV_KR.md",
   "pub": "07.07",
   "occurred": "7.4",
   "name": "와사비 (株式会社ワサビ, 일본)",
@@ -5751,7 +5751,7 @@
  },
  {
   "id": "INC-2026-0703-SINGAPORE-LAND-AUTHORITY",
-  "file": "global/INC-2026-0703-SINGAPORE-LAND-AUTHORITY_KR.md",
+  "file": "global/2026/INC-2026-0703-SINGAPORE-LAND-AUTHORITY_KR.md",
   "pub": "07.03",
   "occurred": "",
   "name": "싱가포르 토지청 (SLA, 싱가포르)",
@@ -5774,7 +5774,7 @@
  },
  {
   "id": "INC-2026-0702-MEITETSU-KYOSHO",
-  "file": "global/INC-2026-0702-MEITETSU-KYOSHO_KR.md",
+  "file": "global/2026/INC-2026-0702-MEITETSU-KYOSHO_KR.md",
   "pub": "07.02",
   "occurred": "6.23",
   "name": "메이테쓰쿄쇼 (名鉄協商, 일본)",
@@ -5797,7 +5797,7 @@
  },
  {
   "id": "INC-2026-0701-MCBS",
-  "file": "global/INC-2026-0701-MCBS_KR.md",
+  "file": "global/2026/INC-2026-0701-MCBS_KR.md",
   "pub": "07.01",
   "occurred": "2025.9.22",
   "name": "MCBS (의료 청구 위탁사, 미국)",
@@ -5820,7 +5820,7 @@
  },
  {
   "id": "INC-2026-0701-DHS-HSIN",
-  "file": "global/INC-2026-0701-DHS-HSIN_KR.md",
+  "file": "global/2026/INC-2026-0701-DHS-HSIN_KR.md",
   "pub": "07.01",
   "occurred": "",
   "name": "미 국토안보부 정보공유망 (DHS HSIN, 미국)",
@@ -5843,7 +5843,7 @@
  },
  {
   "id": "INC-2026-0630-NISSAN-NA-PEOPLESOFT",
-  "file": "global/INC-2026-0630-NISSAN-NA-PEOPLESOFT_KR.md",
+  "file": "global/2026/INC-2026-0630-NISSAN-NA-PEOPLESOFT_KR.md",
   "pub": "06.30",
   "occurred": "5.27",
   "name": "닛산 북미법인 (PeopleSoft 급여 시스템, 미국)",
@@ -5866,7 +5866,7 @@
  },
  {
   "id": "INC-2026-0630-MUSASHINO-UNIV",
-  "file": "global/INC-2026-0630-MUSASHINO-UNIV_KR.md",
+  "file": "global/2026/INC-2026-0630-MUSASHINO-UNIV_KR.md",
   "pub": "06.30",
   "occurred": "6.15",
   "name": "무사시노대학 (학교법인 서버, 일본)",
@@ -5889,7 +5889,7 @@
  },
  {
   "id": "INC-2026-0626-TRENITALIA",
-  "file": "global/INC-2026-0626-TRENITALIA_KR.md",
+  "file": "global/2026/INC-2026-0626-TRENITALIA_KR.md",
   "pub": "06.26",
   "occurred": "2025.10",
   "name": "트레니탈리아 (Trenitalia, 이탈리아)",
@@ -5912,7 +5912,7 @@
  },
  {
   "id": "INC-2026-0624-NIDEC-CHAUN-CHOUNG",
-  "file": "global/INC-2026-0624-NIDEC-CHAUN-CHOUNG_KR.md",
+  "file": "global/2026/INC-2026-0624-NIDEC-CHAUN-CHOUNG_KR.md",
   "pub": "06.24",
   "occurred": "6.22",
   "name": "니덱 차운충 테크놀로지 (니덱 대만 자회사, 대만)",
@@ -5935,7 +5935,7 @@
  },
  {
   "id": "INC-2026-0623-TATA-ELECTRONICS",
-  "file": "global/INC-2026-0623-TATA-ELECTRONICS_KR.md",
+  "file": "global/2026/INC-2026-0623-TATA-ELECTRONICS_KR.md",
   "pub": "06.23",
   "occurred": "",
   "name": "타타 일렉트로닉스 (인도)",
@@ -5958,7 +5958,7 @@
  },
  {
   "id": "INC-2026-0623-KDDI-ISP-MAIL",
-  "file": "global/INC-2026-0623-KDDI-ISP-MAIL_KR.md",
+  "file": "global/2026/INC-2026-0623-KDDI-ISP-MAIL_KR.md",
   "pub": "06.23",
   "occurred": "6.17",
   "name": "KDDI ISP 사업자용 메일 시스템 (@nifty·BIGLOBE·J:COM 등, 일본)",
@@ -5981,7 +5981,7 @@
  },
  {
   "id": "INC-2026-0623-BAJAJ-AUTO",
-  "file": "global/INC-2026-0623-BAJAJ-AUTO_KR.md",
+  "file": "global/2026/INC-2026-0623-BAJAJ-AUTO_KR.md",
   "pub": "06.23",
   "occurred": "",
   "name": "바자즈 오토 (인도)",
@@ -6004,7 +6004,7 @@
  },
  {
   "id": "INC-2026-0622-LONDON-HYDRO",
-  "file": "global/INC-2026-0622-LONDON-HYDRO_KR.md",
+  "file": "global/2026/INC-2026-0622-LONDON-HYDRO_KR.md",
   "pub": "06.22",
   "occurred": "",
   "name": "런던 하이드로 (London Hydro, 캐나다)",
@@ -6027,7 +6027,7 @@
  },
  {
   "id": "INC-2026-0619-BELGIUM-VSSE",
-  "file": "global/INC-2026-0619-BELGIUM-VSSE_KR.md",
+  "file": "global/2026/INC-2026-0619-BELGIUM-VSSE_KR.md",
   "pub": "06.19",
   "occurred": "2025.5",
   "name": "벨기에 국가안보국 VSSE (벨기에)",
@@ -6050,7 +6050,7 @@
  },
  {
   "id": "INC-2026-0618-TEXAS-TPWD",
-  "file": "global/INC-2026-0618-TEXAS-TPWD_KR.md",
+  "file": "global/2026/INC-2026-0618-TEXAS-TPWD_KR.md",
   "pub": "06.18",
   "occurred": "5.13",
   "name": "텍사스주 공원·야생동물국 TPWD (미국)",
@@ -6073,7 +6073,7 @@
  },
  {
   "id": "INC-2026-0618-SHAPEDPLUGIN-WP",
-  "file": "global/INC-2026-0618-SHAPEDPLUGIN-WP_KR.md",
+  "file": "global/2026/INC-2026-0618-SHAPEDPLUGIN-WP_KR.md",
   "pub": "06.18",
   "occurred": "5.21",
   "name": "ShapedPlugin 워드프레스 Pro 플러그인 업데이트 변조 (여러 나라)",
@@ -6096,7 +6096,7 @@
  },
  {
   "id": "INC-2026-0618-EASTMAN-KODAK",
-  "file": "global/INC-2026-0618-EASTMAN-KODAK_KR.md",
+  "file": "global/2026/INC-2026-0618-EASTMAN-KODAK_KR.md",
   "pub": "06.18",
   "occurred": "",
   "name": "이스트먼 코닥 (Eastman Kodak, 미국)",
@@ -6119,7 +6119,7 @@
  },
  {
   "id": "INC-2026-0617-NSW-RFS",
-  "file": "global/INC-2026-0617-NSW-RFS_KR.md",
+  "file": "global/2026/INC-2026-0617-NSW-RFS_KR.md",
   "pub": "06.17",
   "occurred": "",
   "name": "뉴사우스웨일스주 산불청 NSW RFS (호주)",
@@ -6142,7 +6142,7 @@
  },
  {
   "id": "INC-2026-0617-KLUE-SALESFORCE",
-  "file": "global/INC-2026-0617-KLUE-SALESFORCE_KR.md",
+  "file": "global/2026/INC-2026-0617-KLUE-SALESFORCE_KR.md",
   "pub": "06.17",
   "occurred": "",
   "name": "Klue 경유 Salesforce 데이터 탈취 (LastPass·BeyondTrust 등, 캐나다·미국)",
@@ -6165,7 +6165,7 @@
  },
  {
   "id": "INC-2026-0616-JETBRAINS-MARKETPLACE-AI-PLUGINS",
-  "file": "global/INC-2026-0616-JETBRAINS-MARKETPLACE-AI-PLUGINS_KR.md",
+  "file": "global/2026/INC-2026-0616-JETBRAINS-MARKETPLACE-AI-PLUGINS_KR.md",
   "pub": "06.16",
   "occurred": "",
   "name": "JetBrains 마켓플레이스 악성 AI 플러그인 15종 (여러 나라)",
@@ -6188,7 +6188,7 @@
  },
  {
   "id": "INC-2026-0615-UNC6508-REDCAP",
-  "file": "global/INC-2026-0615-UNC6508-REDCAP_KR.md",
+  "file": "global/2026/INC-2026-0615-UNC6508-REDCAP_KR.md",
   "pub": "06.15",
   "occurred": "2023.9",
   "name": "중국 연계 UNC6508의 REDCap 연구 서버 침해 (미국·캐나다)",
@@ -6211,7 +6211,7 @@
  },
  {
   "id": "INC-2026-0615-IRHYTHM",
-  "file": "global/INC-2026-0615-IRHYTHM_KR.md",
+  "file": "global/2026/INC-2026-0615-IRHYTHM_KR.md",
   "pub": "06.15",
   "occurred": "6.3",
   "name": "iRhythm Technologies (미국)",
@@ -6234,7 +6234,7 @@
  },
  {
   "id": "INC-2026-0614-IRAN-BANKS",
-  "file": "global/INC-2026-0614-IRAN-BANKS_KR.md",
+  "file": "global/2026/INC-2026-0614-IRAN-BANKS_KR.md",
   "pub": "06.14",
   "occurred": "",
   "name": "이란 4개 은행 (멜리·테자라트·사데라트·수출개발은행, 이란)",
@@ -6257,7 +6257,7 @@
  },
  {
   "id": "INC-2026-0613-FORTIBLEED",
-  "file": "global/INC-2026-0613-FORTIBLEED_KR.md",
+  "file": "global/2026/INC-2026-0613-FORTIBLEED_KR.md",
   "pub": "06.13",
   "occurred": "",
   "name": "FortiBleed FortiGate 계정 탈취 (194개국)",
@@ -6280,7 +6280,7 @@
  },
  {
   "id": "INC-2026-0611-NOVO-NORDISK",
-  "file": "global/INC-2026-0611-NOVO-NORDISK_KR.md",
+  "file": "global/2026/INC-2026-0611-NOVO-NORDISK_KR.md",
   "pub": "06.11",
   "occurred": "",
   "name": "노보 노디스크 (덴마크)",
@@ -6303,7 +6303,7 @@
  },
  {
   "id": "INC-2026-0610-UNIV-NOTTINGHAM",
-  "file": "global/INC-2026-0610-UNIV-NOTTINGHAM_KR.md",
+  "file": "global/2026/INC-2026-0610-UNIV-NOTTINGHAM_KR.md",
   "pub": "06.10",
   "occurred": "",
   "name": "노팅엄대학교 (영국)",
@@ -6326,7 +6326,7 @@
  },
  {
   "id": "INC-2026-0610-ORACLE-PEOPLESOFT",
-  "file": "global/INC-2026-0610-ORACLE-PEOPLESOFT_KR.md",
+  "file": "global/2026/INC-2026-0610-ORACLE-PEOPLESOFT_KR.md",
   "pub": "06.10",
   "occurred": "5.27",
   "name": "Oracle PeopleSoft 제로데이(CVE-2026-35273) 대량 악용 (미국 등)",
@@ -6349,7 +6349,7 @@
  },
  {
   "id": "INC-2026-0610-MACKAY-SUGAR",
-  "file": "global/INC-2026-0610-MACKAY-SUGAR_KR.md",
+  "file": "global/2026/INC-2026-0610-MACKAY-SUGAR_KR.md",
   "pub": "06.10",
   "occurred": "",
   "name": "맥케이 슈가 (Mackay Sugar, 호주)",
@@ -6372,7 +6372,7 @@
  },
  {
   "id": "INC-2026-0610-KYUSHU-UNIV",
-  "file": "global/INC-2026-0610-KYUSHU-UNIV_KR.md",
+  "file": "global/2026/INC-2026-0610-KYUSHU-UNIV_KR.md",
   "pub": "06.10",
   "occurred": "5.25",
   "name": "규슈대학교 (연구실 단말, 일본)",
@@ -6395,7 +6395,7 @@
  },
  {
   "id": "INC-2026-0609-SERVICENOW-API",
-  "file": "global/INC-2026-0609-SERVICENOW-API_KR.md",
+  "file": "global/2026/INC-2026-0609-SERVICENOW-API_KR.md",
   "pub": "06.09",
   "occurred": "",
   "name": "ServiceNow 고객 인스턴스 (무인증 API, 미국)",
@@ -6418,7 +6418,7 @@
  },
  {
   "id": "INC-2026-0608-SOFI-HONG-KONG",
-  "file": "global/INC-2026-0608-SOFI-HONG-KONG_KR.md",
+  "file": "global/2026/INC-2026-0608-SOFI-HONG-KONG_KR.md",
   "pub": "06.08",
   "occurred": "4.30",
   "name": "SoFi 홍콩 증권 자회사 (홍콩)",
@@ -6441,7 +6441,7 @@
  },
  {
   "id": "INC-2026-0608-FRANCE-TCHAP",
-  "file": "global/INC-2026-0608-FRANCE-TCHAP_KR.md",
+  "file": "global/2026/INC-2026-0608-FRANCE-TCHAP_KR.md",
   "pub": "06.08",
   "occurred": "6.7",
   "name": "정부 메신저 Tchap (프랑스)",
@@ -6464,7 +6464,7 @@
  },
  {
   "id": "INC-2026-0605-MICROSOFT-GITHUB-MIASMA",
-  "file": "global/INC-2026-0605-MICROSOFT-GITHUB-MIASMA_KR.md",
+  "file": "global/2026/INC-2026-0605-MICROSOFT-GITHUB-MIASMA_KR.md",
   "pub": "06.05",
   "occurred": "",
   "name": "마이크로소프트 GitHub 저장소 73곳 (Miasma 웜, 미국)",
@@ -6487,7 +6487,7 @@
  },
  {
   "id": "INC-2026-0605-DENTAQUEST",
-  "file": "global/INC-2026-0605-DENTAQUEST_KR.md",
+  "file": "global/2026/INC-2026-0605-DENTAQUEST_KR.md",
   "pub": "06.05",
   "occurred": "5.17",
   "name": "DentaQuest (미국)",
@@ -6510,7 +6510,7 @@
  },
  {
   "id": "INC-2026-0604-OXFORD-CAREERCONNECT",
-  "file": "global/INC-2026-0604-OXFORD-CAREERCONNECT_KR.md",
+  "file": "global/2026/INC-2026-0604-OXFORD-CAREERCONNECT_KR.md",
   "pub": "06.04",
   "occurred": "",
   "name": "옥스퍼드대학교 (진로 플랫폼 CareerConnect, 영국)",
@@ -6533,7 +6533,7 @@
  },
  {
   "id": "INC-2026-0604-IRONWORM-NPM",
-  "file": "global/INC-2026-0604-IRONWORM-NPM_KR.md",
+  "file": "global/2026/INC-2026-0604-IRONWORM-NPM_KR.md",
   "pub": "06.03",
   "occurred": "",
   "name": "IronWorm npm 공급망 공격 (패키지 37개, 여러 나라)",
@@ -6556,7 +6556,7 @@
  },
  {
   "id": "INC-2026-0602-ATLAS-MENU-CHEAT",
-  "file": "global/INC-2026-0602-ATLAS-MENU-CHEAT_KR.md",
+  "file": "global/2026/INC-2026-0602-ATLAS-MENU-CHEAT_KR.md",
   "pub": "06.02",
   "occurred": "",
   "name": "아틀라스 메뉴 (GTA V·CS2 치트 판매 서비스, 국가 미상)",
@@ -6579,7 +6579,7 @@
  },
  {
   "id": "INC-2026-0601-REDHAT-NPM-MIASMA",
-  "file": "global/INC-2026-0601-REDHAT-NPM-MIASMA_KR.md",
+  "file": "global/2026/INC-2026-0601-REDHAT-NPM-MIASMA_KR.md",
   "pub": "06.01",
   "occurred": "",
   "name": "레드햇 npm 패키지 (@redhat-cloud-services, Miasma 웜, 미국)",
@@ -6602,7 +6602,7 @@
  },
  {
   "id": "INC-2026-0601-ABABIL-MINAB-WIPER",
-  "file": "global/INC-2026-0601-ABABIL-MINAB-WIPER_KR.md",
+  "file": "global/2026/INC-2026-0601-ABABIL-MINAB-WIPER_KR.md",
   "pub": "06.01",
   "occurred": "",
   "name": "이란 연계 'Ababil of Minab' 파괴 공격 (미국·이스라엘·튀르키예)",
@@ -6625,7 +6625,7 @@
  },
  {
   "id": "INC-2026-0531-WFP-GAZA",
-  "file": "global/INC-2026-0531-WFP-GAZA_KR.md",
+  "file": "global/2026/INC-2026-0531-WFP-GAZA_KR.md",
   "pub": "05.31",
   "occurred": "5.14",
   "name": "유엔세계식량계획 WFP 가자 자가등록 앱 (팔레스타인)",
@@ -6648,7 +6648,7 @@
  },
  {
   "id": "INC-2026-0528-PAY-TEL",
-  "file": "global/INC-2026-0528-PAY-TEL_KR.md",
+  "file": "global/2026/INC-2026-0528-PAY-TEL_KR.md",
   "pub": "05.28",
   "occurred": "",
   "name": "페이텔 (교정시설 통화 서비스, 미국)",
@@ -6671,7 +6671,7 @@
  },
  {
   "id": "INC-2026-0526-UK-VISA-PORTAL",
-  "file": "global/INC-2026-0526-UK-VISA-PORTAL_KR.md",
+  "file": "global/2026/INC-2026-0526-UK-VISA-PORTAL_KR.md",
   "pub": "05.26",
   "occurred": "",
   "name": "UK Visa Portal (영국 비자 신청 대행 사이트, 영국)",
@@ -6694,7 +6694,7 @@
  },
  {
   "id": "INC-2026-0526-CHARTER",
-  "file": "global/INC-2026-0526-CHARTER_KR.md",
+  "file": "global/2026/INC-2026-0526-CHARTER_KR.md",
   "pub": "05.26",
   "occurred": "4.1",
   "name": "차터 커뮤니케이션즈 (스펙트럼, 미국)",
@@ -6717,7 +6717,7 @@
  },
  {
   "id": "INC-2026-0522-LITHUANIA-REGISTERS",
-  "file": "global/INC-2026-0522-LITHUANIA-REGISTERS_KR.md",
+  "file": "global/2026/INC-2026-0522-LITHUANIA-REGISTERS_KR.md",
   "pub": "05.22",
   "occurred": "",
   "name": "리투아니아 국가등기센터 (리투아니아)",
@@ -6740,7 +6740,7 @@
  },
  {
   "id": "INC-2026-0521-CARDINAL-SERVICES",
-  "file": "global/INC-2026-0521-CARDINAL-SERVICES_KR.md",
+  "file": "global/2026/INC-2026-0521-CARDINAL-SERVICES_KR.md",
   "pub": "05.21",
   "occurred": "2025.6.30",
   "name": "카디널 서비시즈 (인사·급여 대행사, 미국)",
@@ -6763,7 +6763,7 @@
  },
  {
   "id": "INC-2026-0520-SEFAS-FROST-BANK",
-  "file": "global/INC-2026-0520-SEFAS-FROST-BANK_KR.md",
+  "file": "global/2026/INC-2026-0520-SEFAS-FROST-BANK_KR.md",
   "pub": "05.20",
   "occurred": "2025.12",
   "name": "세파스 (은행 문서 소프트웨어사, 프로스트 뱅크 고객 정보, 미국)",
@@ -6786,7 +6786,7 @@
  },
  {
   "id": "INC-2026-0518-NYC-HEALTH-HOSPITALS",
-  "file": "global/INC-2026-0518-NYC-HEALTH-HOSPITALS_KR.md",
+  "file": "global/2026/INC-2026-0518-NYC-HEALTH-HOSPITALS_KR.md",
   "pub": "05.18",
   "occurred": "2025.11",
   "name": "NYC 헬스+호스피털스 (뉴욕시 공공병원, 미국)",
@@ -6809,7 +6809,7 @@
  },
  {
   "id": "INC-2026-0515-THORCHAIN",
-  "file": "global/INC-2026-0515-THORCHAIN_KR.md",
+  "file": "global/2026/INC-2026-0515-THORCHAIN_KR.md",
   "pub": "05.15",
   "occurred": "5.15",
   "name": "토르체인 (탈중앙 크로스체인 거래 프로토콜, 스위스)",
@@ -6832,7 +6832,7 @@
  },
  {
   "id": "INC-2026-0515-REQREA-TABIQ",
-  "file": "global/INC-2026-0515-REQREA-TABIQ_KR.md",
+  "file": "global/2026/INC-2026-0515-REQREA-TABIQ_KR.md",
   "pub": "05.15",
   "occurred": "",
   "name": "레크레아 (호텔 체크인 시스템 tabiq, 일본)",
@@ -6855,7 +6855,7 @@
  },
  {
   "id": "INC-2026-0514-CISCO-SDWAN",
-  "file": "global/INC-2026-0514-CISCO-SDWAN_KR.md",
+  "file": "global/2026/INC-2026-0514-CISCO-SDWAN_KR.md",
   "pub": "05.14",
   "occurred": "",
   "name": "시스코 카탈리스트 SD-WAN 취약점 대량 악용 (여러 나라)",
@@ -6878,7 +6878,7 @@
  },
  {
   "id": "INC-2026-0512-SKODA-DE-SHOP",
-  "file": "global/INC-2026-0512-SKODA-DE-SHOP_KR.md",
+  "file": "global/2026/INC-2026-0512-SKODA-DE-SHOP_KR.md",
   "pub": "05.12",
   "occurred": "",
   "name": "슈코다 독일 수입사 온라인숍 (독일)",
@@ -6901,7 +6901,7 @@
  },
  {
   "id": "INC-2026-0512-FOXCONN-NA",
-  "file": "global/INC-2026-0512-FOXCONN-NA_KR.md",
+  "file": "global/2026/INC-2026-0512-FOXCONN-NA_KR.md",
   "pub": "05.12",
   "occurred": "",
   "name": "폭스콘 북미 공장 (대만)",
@@ -6924,7 +6924,7 @@
  },
  {
   "id": "INC-2026-0512-AMERICAN-LENDING-CENTER",
-  "file": "global/INC-2026-0512-AMERICAN-LENDING-CENTER_KR.md",
+  "file": "global/2026/INC-2026-0512-AMERICAN-LENDING-CENTER_KR.md",
   "pub": "05.12",
   "occurred": "2025.7",
   "name": "아메리칸 렌딩 센터 (중소기업 대출사, 미국)",
@@ -6947,7 +6947,7 @@
  },
  {
   "id": "INC-2026-0511-WEST-PHARMA",
-  "file": "global/INC-2026-0511-WEST-PHARMA_KR.md",
+  "file": "global/2026/INC-2026-0511-WEST-PHARMA_KR.md",
   "pub": "05.11",
   "occurred": "5.4",
   "name": "웨스트 파마슈티컬 서비스 (의약품 포장재, 미국)",
@@ -6970,7 +6970,7 @@
  },
  {
   "id": "INC-2026-0511-TANSTACK-SUPPLY-CHAIN",
-  "file": "global/INC-2026-0511-TANSTACK-SUPPLY-CHAIN_KR.md",
+  "file": "global/2026/INC-2026-0511-TANSTACK-SUPPLY-CHAIN_KR.md",
   "pub": "05.11",
   "occurred": "5.11",
   "name": "TanStack·Nx Console 공급망 연쇄 공격 (TeamPCP, 여러 나라)",
@@ -6993,7 +6993,7 @@
  },
  {
   "id": "INC-2026-0505-DAEMON-TOOLS",
-  "file": "global/INC-2026-0505-DAEMON-TOOLS_KR.md",
+  "file": "global/2026/INC-2026-0505-DAEMON-TOOLS_KR.md",
   "pub": "05.05",
   "occurred": "4.8",
   "name": "데몬 툴즈 설치 파일 변조 (AVB Disc Soft, 여러 나라)",
@@ -7016,7 +7016,7 @@
  },
  {
   "id": "INC-2026-0504-BRAINTRUST",
-  "file": "global/INC-2026-0504-BRAINTRUST_KR.md",
+  "file": "global/2026/INC-2026-0504-BRAINTRUST_KR.md",
   "pub": "05.04",
   "occurred": "",
   "name": "브레인트러스트 (AI 평가 플랫폼, 미국)",
@@ -7039,7 +7039,7 @@
  },
  {
   "id": "INC-2026-0503-IBM-SISTEMI-INFORMATIVI",
-  "file": "global/INC-2026-0503-IBM-SISTEMI-INFORMATIVI_KR.md",
+  "file": "global/2026/INC-2026-0503-IBM-SISTEMI-INFORMATIVI_KR.md",
   "pub": "05.03",
   "occurred": "",
   "name": "시스테미 인포르마티비 (IBM 이탈리아 자회사, 이탈리아)",
@@ -7062,7 +7062,7 @@
  },
  {
   "id": "INC-2026-0501-TRELLIX",
-  "file": "global/INC-2026-0501-TRELLIX_KR.md",
+  "file": "global/2026/INC-2026-0501-TRELLIX_KR.md",
   "pub": "05.01",
   "occurred": "",
   "name": "트렐릭스 (보안 업체, 미국)",
@@ -7085,7 +7085,7 @@
  },
  {
   "id": "INC-2026-0501-MEDIAWORKS",
-  "file": "global/INC-2026-0501-MEDIAWORKS_KR.md",
+  "file": "global/2026/INC-2026-0501-MEDIAWORKS_KR.md",
   "pub": "05.01",
   "occurred": "",
   "name": "미디어웍스 (헝가리 친정부 언론사, 헝가리)",
@@ -7108,7 +7108,7 @@
  },
  {
   "id": "INC-2026-0501-INSTRUCTURE-CANVAS",
-  "file": "global/INC-2026-0501-INSTRUCTURE-CANVAS_KR.md",
+  "file": "global/2026/INC-2026-0501-INSTRUCTURE-CANVAS_KR.md",
   "pub": "05.01",
   "occurred": "4.29",
   "name": "인스트럭처 (캔버스 LMS, 미국)",
@@ -7131,7 +7131,7 @@
  },
  {
   "id": "INC-2026-0430-DENSO",
-  "file": "global/INC-2026-0430-DENSO_KR.md",
+  "file": "global/2026/INC-2026-0430-DENSO_KR.md",
   "pub": "04.30",
   "occurred": "3.28",
   "name": "덴소 (이탈리아·모로코 그룹사, 일본)",
@@ -7154,7 +7154,7 @@
  },
  {
   "id": "INC-2026-0424-ADT",
-  "file": "global/INC-2026-0424-ADT_KR.md",
+  "file": "global/2026/INC-2026-0424-ADT_KR.md",
   "pub": "04.24",
   "occurred": "4.20",
   "name": "ADT (미국)",
@@ -7177,7 +7177,7 @@
  },
  {
   "id": "INC-2026-0423-SRI-LANKA-MOF",
-  "file": "global/INC-2026-0423-SRI-LANKA-MOF_KR.md",
+  "file": "global/2026/INC-2026-0423-SRI-LANKA-MOF_KR.md",
   "pub": "04.23",
   "occurred": "",
   "name": "스리랑카 재무부 (스리랑카)",
@@ -7200,7 +7200,7 @@
  },
  {
   "id": "INC-2026-0422-RITUALS",
-  "file": "global/INC-2026-0422-RITUALS_KR.md",
+  "file": "global/2026/INC-2026-0422-RITUALS_KR.md",
   "pub": "04.22",
   "occurred": "",
   "name": "Rituals (네덜란드)",
@@ -7223,7 +7223,7 @@
  },
  {
   "id": "INC-2026-0428-CHECKMARX",
-  "file": "global/INC-2026-0428-CHECKMARX_KR.md",
+  "file": "global/2026/INC-2026-0428-CHECKMARX_KR.md",
   "pub": "04.22",
   "occurred": "4.22",
   "name": "Checkmarx KICS 2차 변조·Bitwarden CLI npm (이스라엘)",
@@ -7246,7 +7246,7 @@
  },
  {
   "id": "INC-2026-0421-CANADA-LIFE",
-  "file": "global/INC-2026-0421-CANADA-LIFE_KR.md",
+  "file": "global/2026/INC-2026-0421-CANADA-LIFE_KR.md",
   "pub": "04.21",
   "occurred": "",
   "name": "Canada Life (보험, 캐나다)",
@@ -7269,7 +7269,7 @@
  },
  {
   "id": "INC-2026-0421-ADAPTAVIST",
-  "file": "global/INC-2026-0421-ADAPTAVIST_KR.md",
+  "file": "global/2026/INC-2026-0421-ADAPTAVIST_KR.md",
   "pub": "04.21",
   "occurred": "",
   "name": "Adaptavist Group (아틀라시안 파트너, 영국)",
@@ -7292,7 +7292,7 @@
  },
  {
   "id": "INC-2026-0420-FRANCE-TITRES",
-  "file": "global/INC-2026-0420-FRANCE-TITRES_KR.md",
+  "file": "global/2026/INC-2026-0420-FRANCE-TITRES_KR.md",
   "pub": "04.20",
   "occurred": "4.15",
   "name": "France Titres (ANTS, 프랑스)",
@@ -7315,7 +7315,7 @@
  },
  {
   "id": "INC-2026-0419-VERCEL",
-  "file": "global/INC-2026-0419-VERCEL_KR.md",
+  "file": "global/2026/INC-2026-0419-VERCEL_KR.md",
   "pub": "04.19",
   "occurred": "",
   "name": "Vercel (미국)",
@@ -7338,7 +7338,7 @@
  },
  {
   "id": "INC-2026-0417-PRICON",
-  "file": "global/INC-2026-0417-PRICON_KR.md",
+  "file": "global/2026/INC-2026-0417-PRICON_KR.md",
   "pub": "04.17",
   "occurred": "",
   "name": "Pricon Microelectronics (야마이치전자 자회사, 필리핀)",
@@ -7361,7 +7361,7 @@
  },
  {
   "id": "INC-2026-0416-SHUN-HING",
-  "file": "global/INC-2026-0416-SHUN-HING_KR.md",
+  "file": "global/2026/INC-2026-0416-SHUN-HING_KR.md",
   "pub": "04.16",
   "occurred": "",
   "name": "Shun Hing Group (파나소닉 유통, 홍콩)",
@@ -7384,7 +7384,7 @@
  },
  {
   "id": "INC-2026-0415-AUTOVISTA",
-  "file": "global/INC-2026-0415-AUTOVISTA_KR.md",
+  "file": "global/2026/INC-2026-0415-AUTOVISTA_KR.md",
   "pub": "04.15",
   "occurred": "4.11",
   "name": "Autovista Group (자동차 데이터, 영국)",
@@ -7407,7 +7407,7 @@
  },
  {
   "id": "INC-2026-0414-MCGRAW-HILL",
-  "file": "global/INC-2026-0414-MCGRAW-HILL_KR.md",
+  "file": "global/2026/INC-2026-0414-MCGRAW-HILL_KR.md",
   "pub": "04.14",
   "occurred": "",
   "name": "McGraw-Hill (미국)",
@@ -7430,7 +7430,7 @@
  },
  {
   "id": "INC-2026-0413-BASIC-FIT",
-  "file": "global/INC-2026-0413-BASIC-FIT_KR.md",
+  "file": "global/2026/INC-2026-0413-BASIC-FIT_KR.md",
   "pub": "04.13",
   "occurred": "",
   "name": "Basic-Fit (네덜란드)",
@@ -7453,7 +7453,7 @@
  },
  {
   "id": "INC-2026-0412-BOOKING-COM",
-  "file": "global/INC-2026-0412-BOOKING-COM_KR.md",
+  "file": "global/2026/INC-2026-0412-BOOKING-COM_KR.md",
   "pub": "04.12",
   "occurred": "",
   "name": "Booking.com (네덜란드)",
@@ -7476,7 +7476,7 @@
  },
  {
   "id": "INC-2026-0410-WINONA-COUNTY",
-  "file": "global/INC-2026-0410-WINONA-COUNTY_KR.md",
+  "file": "global/2026/INC-2026-0410-WINONA-COUNTY_KR.md",
   "pub": "04.10",
   "occurred": "4.7",
   "name": "위노나 카운티 (미네소타주, 미국)",
@@ -7499,7 +7499,7 @@
  },
  {
   "id": "INC-2026-0408-LA-CITY-ATTORNEY",
-  "file": "global/INC-2026-0408-LA-CITY-ATTORNEY_KR.md",
+  "file": "global/2026/INC-2026-0408-LA-CITY-ATTORNEY_KR.md",
   "pub": "04.08",
   "occurred": "",
   "name": "LA 시 검찰청 (LAPD 문서, 미국)",
@@ -7522,7 +7522,7 @@
  },
  {
   "id": "INC-2026-0408-CHIPSOFT",
-  "file": "global/INC-2026-0408-CHIPSOFT_KR.md",
+  "file": "global/2026/INC-2026-0408-CHIPSOFT_KR.md",
   "pub": "04.08",
   "occurred": "4.7",
   "name": "ChipSoft (의료 SW 공급사, 네덜란드)",
@@ -7545,7 +7545,7 @@
  },
  {
   "id": "INC-2026-0408-BITCOIN-DEPOT",
-  "file": "global/INC-2026-0408-BITCOIN-DEPOT_KR.md",
+  "file": "global/2026/INC-2026-0408-BITCOIN-DEPOT_KR.md",
   "pub": "04.08",
   "occurred": "3.23",
   "name": "Bitcoin Depot (미국)",
@@ -7568,7 +7568,7 @@
  },
  {
   "id": "INC-2026-0407-ANODOT-SAAS",
-  "file": "global/INC-2026-0407-ANODOT-SAAS_KR.md",
+  "file": "global/2026/INC-2026-0407-ANODOT-SAAS_KR.md",
   "pub": "04.07",
   "occurred": "",
   "name": "Anodot 연동 고객사 (여러 나라)",
@@ -7591,7 +7591,7 @@
  },
  {
   "id": "INC-2026-0406-SIGNATURE-HEALTHCARE",
-  "file": "global/INC-2026-0406-SIGNATURE-HEALTHCARE_KR.md",
+  "file": "global/2026/INC-2026-0406-SIGNATURE-HEALTHCARE_KR.md",
   "pub": "04.06",
   "occurred": "4.6",
   "name": "Signature Healthcare (브록턴 병원, 미국)",
@@ -7614,7 +7614,7 @@
  },
  {
   "id": "INC-2026-0406-JONES-DAY",
-  "file": "global/INC-2026-0406-JONES-DAY_KR.md",
+  "file": "global/2026/INC-2026-0406-JONES-DAY_KR.md",
   "pub": "04.06",
   "occurred": "",
   "name": "Jones Day (로펌, 미국)",
@@ -7637,7 +7637,7 @@
  },
  {
   "id": "INC-2026-0403-YCC-INFO-SYSTEM",
-  "file": "global/INC-2026-0403-YCC-INFO-SYSTEM_KR.md",
+  "file": "global/2026/INC-2026-0403-YCC-INFO-SYSTEM_KR.md",
   "pub": "04.03",
   "occurred": "4.2",
   "name": "YCC정보시스템 (지자체 위탁사, 일본)",
@@ -7660,7 +7660,7 @@
  },
  {
   "id": "INC-2026-0402-DUC-APP",
-  "file": "global/INC-2026-0402-DUC-APP_KR.md",
+  "file": "global/2026/INC-2026-0402-DUC-APP_KR.md",
   "pub": "04.02",
   "occurred": "",
   "name": "Duales (송금 앱 Duc, 캐나다)",
@@ -7683,7 +7683,7 @@
  },
  {
   "id": "INC-2026-0401-ST-JOSEPH-COUNTY",
-  "file": "global/INC-2026-0401-ST-JOSEPH-COUNTY_KR.md",
+  "file": "global/2026/INC-2026-0401-ST-JOSEPH-COUNTY_KR.md",
   "pub": "04.01",
   "occurred": "",
   "name": "세인트조지프 카운티 (인디애나주, 미국)",
@@ -7706,7 +7706,7 @@
  },
  {
   "id": "INC-2026-0331-MERCOR",
-  "file": "global/INC-2026-0331-MERCOR_KR.md",
+  "file": "global/2026/INC-2026-0331-MERCOR_KR.md",
   "pub": "03.31",
   "occurred": "",
   "name": "Mercor (AI 채용·데이터 라벨링, 미국)",
@@ -7729,7 +7729,7 @@
  },
  {
   "id": "INC-2026-0330-CARECLOUD",
-  "file": "global/INC-2026-0330-CARECLOUD_KR.md",
+  "file": "global/2026/INC-2026-0330-CARECLOUD_KR.md",
   "pub": "03.30",
   "occurred": "3.16",
   "name": "CareCloud (미국)",
@@ -7752,7 +7752,7 @@
  },
  {
   "id": "INC-2026-0327-EUROPEAN-COMMISSION",
-  "file": "global/INC-2026-0327-EUROPEAN-COMMISSION_KR.md",
+  "file": "global/2026/INC-2026-0327-EUROPEAN-COMMISSION_KR.md",
   "pub": "03.27",
   "occurred": "3.10",
   "name": "유럽연합 집행위원회 Europa 호스팅 (EU·벨기에)",
@@ -7775,7 +7775,7 @@
  },
  {
   "id": "INC-2026-0326-AJAX",
-  "file": "global/INC-2026-0326-AJAX_KR.md",
+  "file": "global/2026/INC-2026-0326-AJAX_KR.md",
   "pub": "03.26",
   "occurred": "",
   "name": "AFC 아약스 (네덜란드)",
@@ -7798,7 +7798,7 @@
  },
  {
   "id": "INC-2026-0325-PORT-OF-VIGO",
-  "file": "global/INC-2026-0325-PORT-OF-VIGO_KR.md",
+  "file": "global/2026/INC-2026-0325-PORT-OF-VIGO_KR.md",
   "pub": "03.25",
   "occurred": "3.24",
   "name": "비고 항만청 (스페인)",
@@ -7821,7 +7821,7 @@
  },
  {
   "id": "INC-2026-0325-NL-POLITIE",
-  "file": "global/INC-2026-0325-NL-POLITIE_KR.md",
+  "file": "global/2026/INC-2026-0325-NL-POLITIE_KR.md",
   "pub": "03.25",
   "occurred": "",
   "name": "네덜란드 경찰 (네덜란드)",
@@ -7844,7 +7844,7 @@
  },
  {
   "id": "INC-2026-0324-LITELLM-PYPI",
-  "file": "global/INC-2026-0324-LITELLM-PYPI_KR.md",
+  "file": "global/2026/INC-2026-0324-LITELLM-PYPI_KR.md",
   "pub": "03.24",
   "occurred": "3.24",
   "name": "LiteLLM PyPI 패키지 변조 (TeamPCP, 여러 나라)",
@@ -7867,7 +7867,7 @@
  },
  {
   "id": "INC-2026-0324-INFINITE-CAMPUS",
-  "file": "global/INC-2026-0324-INFINITE-CAMPUS_KR.md",
+  "file": "global/2026/INC-2026-0324-INFINITE-CAMPUS_KR.md",
   "pub": "03.24",
   "occurred": "",
   "name": "Infinite Campus (학사관리 SaaS, 미국)",
@@ -7890,7 +7890,7 @@
  },
  {
   "id": "INC-2026-0324-FR-EDUCATION-COMPAS",
-  "file": "global/INC-2026-0324-FR-EDUCATION-COMPAS_KR.md",
+  "file": "global/2026/INC-2026-0324-FR-EDUCATION-COMPAS_KR.md",
   "pub": "03.24",
   "occurred": "3.15",
   "name": "프랑스 교육부 COMPAS (프랑스)",
@@ -7913,7 +7913,7 @@
  },
  {
   "id": "INC-2026-0323-NL-MINFIN",
-  "file": "global/INC-2026-0323-NL-MINFIN_KR.md",
+  "file": "global/2026/INC-2026-0323-NL-MINFIN_KR.md",
   "pub": "03.23",
   "occurred": "3.19",
   "name": "네덜란드 재무부 (네덜란드)",
@@ -7936,7 +7936,7 @@
  },
  {
   "id": "INC-2026-0323-MLIT-KOSODATE-ECOHOME",
-  "file": "global/INC-2026-0323-MLIT-KOSODATE-ECOHOME_KR.md",
+  "file": "global/2026/INC-2026-0323-MLIT-KOSODATE-ECOHOME_KR.md",
   "pub": "03.23",
   "occurred": "",
   "name": "국토교통성 육아 에코홈 지원사업 사무국 서버 (일본)",
@@ -7959,7 +7959,7 @@
  },
  {
   "id": "INC-2026-0323-CRUNCHYROLL",
-  "file": "global/INC-2026-0323-CRUNCHYROLL_KR.md",
+  "file": "global/2026/INC-2026-0323-CRUNCHYROLL_KR.md",
   "pub": "03.23",
   "occurred": "3.12",
   "name": "Crunchyroll (미국)",
@@ -7982,7 +7982,7 @@
  },
  {
   "id": "INC-2026-0322-RESOLV-USR",
-  "file": "global/INC-2026-0322-RESOLV-USR_KR.md",
+  "file": "global/2026/INC-2026-0322-RESOLV-USR_KR.md",
   "pub": "03.22",
   "occurred": "",
   "name": "Resolv Labs (USR 스테이블코인, 글로벌)",
@@ -8005,7 +8005,7 @@
  },
  {
   "id": "INC-2026-0319-TEAMPCP-TRIVY",
-  "file": "global/INC-2026-0319-TEAMPCP-TRIVY_KR.md",
+  "file": "global/2026/INC-2026-0319-TEAMPCP-TRIVY_KR.md",
   "pub": "03.19",
   "occurred": "2.27",
   "name": "TeamPCP Trivy·GitHub Actions 공급망 공격 (여러 나라)",
@@ -8028,7 +8028,7 @@
  },
  {
   "id": "INC-2026-0319-NAVIA",
-  "file": "global/INC-2026-0319-NAVIA_KR.md",
+  "file": "global/2026/INC-2026-0319-NAVIA_KR.md",
   "pub": "03.19",
   "occurred": "2025.12.22",
   "name": "Navia Benefit Solutions (미국)",
@@ -8051,7 +8051,7 @@
  },
  {
   "id": "INC-2026-0319-MAZDA",
-  "file": "global/INC-2026-0319-MAZDA_KR.md",
+  "file": "global/2026/INC-2026-0319-MAZDA_KR.md",
   "pub": "03.19",
   "occurred": "2025.12",
   "name": "마쓰다 (일본)",
@@ -8074,7 +8074,7 @@
  },
  {
   "id": "INC-2026-0319-HOTEL-NIKKO-KYOTO-EXPEDIA",
-  "file": "global/INC-2026-0319-HOTEL-NIKKO-KYOTO-EXPEDIA_KR.md",
+  "file": "global/2026/INC-2026-0319-HOTEL-NIKKO-KYOTO-EXPEDIA_KR.md",
   "pub": "03.19",
   "occurred": "3.2",
   "name": "호텔 닛코 프린세스 교토 (Expedia 관리자 계정, 일본)",
@@ -8097,7 +8097,7 @@
  },
  {
   "id": "INC-2026-0318-DARKSWORD-IOS",
-  "file": "global/INC-2026-0318-DARKSWORD-IOS_KR.md",
+  "file": "global/2026/INC-2026-0318-DARKSWORD-IOS_KR.md",
   "pub": "03.18",
   "occurred": "2025.11",
   "name": "DarkSword iOS 익스플로잇 체인 (사우디·튀르키예·말레이시아·우크라이나)",
@@ -8120,7 +8120,7 @@
  },
  {
   "id": "INC-2026-0318-CISCO-FMC-INTERLOCK",
-  "file": "global/INC-2026-0318-CISCO-FMC-INTERLOCK_KR.md",
+  "file": "global/2026/INC-2026-0318-CISCO-FMC-INTERLOCK_KR.md",
   "pub": "03.18",
   "occurred": "1.26",
   "name": "Cisco Secure FMC 제로데이 CVE-2026-20131 악용 Interlock 랜섬웨어 (여러 나라)",
@@ -8143,7 +8143,7 @@
  },
  {
   "id": "INC-2026-0318-AURA",
-  "file": "global/INC-2026-0318-AURA_KR.md",
+  "file": "global/2026/INC-2026-0318-AURA_KR.md",
   "pub": "03.18",
   "occurred": "",
   "name": "Aura (미국)",
@@ -8166,7 +8166,7 @@
  },
  {
   "id": "INC-2026-0317-MEDICA",
-  "file": "global/INC-2026-0317-MEDICA_KR.md",
+  "file": "global/2026/INC-2026-0317-MEDICA_KR.md",
   "pub": "03.17",
   "occurred": "3.13",
   "name": "메디카출판 (일본)",
@@ -8189,7 +8189,7 @@
  },
  {
   "id": "INC-2026-0316-COMPANIES-HOUSE",
-  "file": "global/INC-2026-0316-COMPANIES-HOUSE_KR.md",
+  "file": "global/2026/INC-2026-0316-COMPANIES-HOUSE_KR.md",
   "pub": "03.16",
   "occurred": "2025.10",
   "name": "영국 기업등록청 Companies House (영국)",
@@ -8212,7 +8212,7 @@
  },
  {
   "id": "INC-2026-0313-INTUITIVE",
-  "file": "global/INC-2026-0313-INTUITIVE_KR.md",
+  "file": "global/2026/INC-2026-0313-INTUITIVE_KR.md",
   "pub": "03.13",
   "occurred": "",
   "name": "인튜이티브 서지컬 (다빈치 수술 로봇, 미국)",
@@ -8235,7 +8235,7 @@
  },
  {
   "id": "INC-2026-0312-VIKING-LINE",
-  "file": "global/INC-2026-0312-VIKING-LINE_KR.md",
+  "file": "global/2026/INC-2026-0312-VIKING-LINE_KR.md",
   "pub": "03.12",
   "occurred": "",
   "name": "바이킹 라인 (여객선사, 핀란드)",
@@ -8258,7 +8258,7 @@
  },
  {
   "id": "INC-2026-0312-TELUS-DIGITAL",
-  "file": "global/INC-2026-0312-TELUS-DIGITAL_KR.md",
+  "file": "global/2026/INC-2026-0312-TELUS-DIGITAL_KR.md",
   "pub": "03.12",
   "occurred": "",
   "name": "Telus Digital (캐나다)",
@@ -8281,7 +8281,7 @@
  },
  {
   "id": "INC-2026-0312-LOBLAW",
-  "file": "global/INC-2026-0312-LOBLAW_KR.md",
+  "file": "global/2026/INC-2026-0312-LOBLAW_KR.md",
   "pub": "03.12",
   "occurred": "",
   "name": "Loblaw (캐나다 최대 식품·약국 유통사, 캐나다)",
@@ -8304,7 +8304,7 @@
  },
  {
   "id": "INC-2026-0311-STRYKER",
-  "file": "global/INC-2026-0311-STRYKER_KR.md",
+  "file": "global/2026/INC-2026-0311-STRYKER_KR.md",
   "pub": "03.11",
   "occurred": "3.11",
   "name": "Stryker (미국)",
@@ -8327,7 +8327,7 @@
  },
  {
   "id": "INC-2026-0310-SWAGELOK-JAPAN",
-  "file": "global/INC-2026-0310-SWAGELOK-JAPAN_KR.md",
+  "file": "global/2026/INC-2026-0310-SWAGELOK-JAPAN_KR.md",
   "pub": "03.10",
   "occurred": "3.10",
   "name": "일본 스웨즈락 FST (일본)",
@@ -8350,7 +8350,7 @@
  },
  {
   "id": "INC-2026-0310-STARBUCKS",
-  "file": "global/INC-2026-0310-STARBUCKS_KR.md",
+  "file": "global/2026/INC-2026-0310-STARBUCKS_KR.md",
   "pub": "03.10",
   "occurred": "1.19",
   "name": "스타벅스 직원 포털 Partner Central (미국)",
@@ -8373,7 +8373,7 @@
  },
  {
   "id": "INC-2026-0310-KDDI-WEB-CPI-DDOS",
-  "file": "global/INC-2026-0310-KDDI-WEB-CPI-DDOS_KR.md",
+  "file": "global/2026/INC-2026-0310-KDDI-WEB-CPI-DDOS_KR.md",
   "pub": "03.10",
   "occurred": "3.10",
   "name": "KDDI 웹커뮤니케이션즈 CPI (법인용 렌털 서버, 일본)",
@@ -8396,7 +8396,7 @@
  },
  {
   "id": "INC-2026-0309-SIGNAL-ACCOUNT-PHISHING",
-  "file": "global/INC-2026-0309-SIGNAL-ACCOUNT-PHISHING_KR.md",
+  "file": "global/2026/INC-2026-0309-SIGNAL-ACCOUNT-PHISHING_KR.md",
   "pub": "03.09",
   "occurred": "",
   "name": "Signal·WhatsApp 계정 탈취 피싱 캠페인 (여러 나라)",
@@ -8419,7 +8419,7 @@
  },
  {
   "id": "INC-2026-0309-ERICSSON-US",
-  "file": "global/INC-2026-0309-ERICSSON-US_KR.md",
+  "file": "global/2026/INC-2026-0309-ERICSSON-US_KR.md",
   "pub": "03.09",
   "occurred": "2025.4.17",
   "name": "에릭슨 미국 법인 (미국)",
@@ -8442,7 +8442,7 @@
  },
  {
   "id": "INC-2026-0306-MURATA",
-  "file": "global/INC-2026-0306-MURATA_KR.md",
+  "file": "global/2026/INC-2026-0306-MURATA_KR.md",
   "pub": "03.06",
   "occurred": "",
   "name": "무라타제작소 (일본)",
@@ -8465,7 +8465,7 @@
  },
  {
   "id": "INC-2026-0305-WIKIMEDIA-META",
-  "file": "global/INC-2026-0305-WIKIMEDIA-META_KR.md",
+  "file": "global/2026/INC-2026-0305-WIKIMEDIA-META_KR.md",
   "pub": "03.05",
   "occurred": "3.5",
   "name": "위키미디어 재단 Meta-Wiki (미국)",
@@ -8488,7 +8488,7 @@
  },
  {
   "id": "INC-2026-0304-HUNGERRUSH",
-  "file": "global/INC-2026-0304-HUNGERRUSH_KR.md",
+  "file": "global/2026/INC-2026-0304-HUNGERRUSH_KR.md",
   "pub": "03.04",
   "occurred": "",
   "name": "HungerRush (식당 주문·POS 플랫폼, 미국)",
@@ -8511,7 +8511,7 @@
  },
  {
   "id": "INC-2026-0303-LEXISNEXIS",
-  "file": "global/INC-2026-0303-LEXISNEXIS_KR.md",
+  "file": "global/2026/INC-2026-0303-LEXISNEXIS_KR.md",
   "pub": "03.03",
   "occurred": "",
   "name": "LexisNexis Legal & Professional (미국)",
@@ -8534,7 +8534,7 @@
  },
  {
   "id": "INC-2026-0303-AKZONOBEL",
-  "file": "global/INC-2026-0303-AKZONOBEL_KR.md",
+  "file": "global/2026/INC-2026-0303-AKZONOBEL_KR.md",
   "pub": "03.03",
   "occurred": "",
   "name": "AkzoNobel 미국 사업장 (네덜란드)",
@@ -8557,7 +8557,7 @@
  },
  {
   "id": "INC-2026-0227-MANOMANO",
-  "file": "global/INC-2026-0227-MANOMANO_KR.md",
+  "file": "global/2026/INC-2026-0227-MANOMANO_KR.md",
   "pub": "02.27",
   "occurred": "1월",
   "name": "ManoMano (프랑스)",
@@ -8580,7 +8580,7 @@
  },
  {
   "id": "INC-2026-0224-WYNN-RESORTS",
-  "file": "global/INC-2026-0224-WYNN-RESORTS_KR.md",
+  "file": "global/2026/INC-2026-0224-WYNN-RESORTS_KR.md",
   "pub": "02.24",
   "occurred": "",
   "name": "Wynn Resorts (미국)",
@@ -8603,7 +8603,7 @@
  },
  {
   "id": "INC-2026-0224-UFP-TECHNOLOGIES",
-  "file": "global/INC-2026-0224-UFP-TECHNOLOGIES_KR.md",
+  "file": "global/2026/INC-2026-0224-UFP-TECHNOLOGIES_KR.md",
   "pub": "02.24",
   "occurred": "2.14",
   "name": "UFP Technologies (미국)",
@@ -8626,7 +8626,7 @@
  },
  {
   "id": "INC-2026-0224-OLYMPIQUE-MARSEILLE",
-  "file": "global/INC-2026-0224-OLYMPIQUE-MARSEILLE_KR.md",
+  "file": "global/2026/INC-2026-0224-OLYMPIQUE-MARSEILLE_KR.md",
   "pub": "02.24",
   "occurred": "",
   "name": "올랭피크 드 마르세유 (프랑스)",
@@ -8649,7 +8649,7 @@
  },
  {
   "id": "INC-2026-0224-CARGURUS",
-  "file": "global/INC-2026-0224-CARGURUS_KR.md",
+  "file": "global/2026/INC-2026-0224-CARGURUS_KR.md",
   "pub": "02.24",
   "occurred": "",
   "name": "CarGurus (미국)",
@@ -8672,7 +8672,7 @@
  },
  {
   "id": "INC-2026-0220-FORTIGATE-AI",
-  "file": "global/INC-2026-0220-FORTIGATE-AI_KR.md",
+  "file": "global/2026/INC-2026-0220-FORTIGATE-AI_KR.md",
   "pub": "02.20",
   "occurred": "1.11",
   "name": "FortiGate 600여 대 AI 활용 대량 침투 (55개국)",
@@ -8695,7 +8695,7 @@
  },
  {
   "id": "INC-2026-0219-UMMC",
-  "file": "global/INC-2026-0219-UMMC_KR.md",
+  "file": "global/2026/INC-2026-0219-UMMC_KR.md",
   "pub": "02.19",
   "occurred": "2.19",
   "name": "미시시피대학교 메디컬센터 UMMC (미국)",
@@ -8718,7 +8718,7 @@
  },
  {
   "id": "INC-2026-0219-ADVANTEST",
-  "file": "global/INC-2026-0219-ADVANTEST_KR.md",
+  "file": "global/2026/INC-2026-0219-ADVANTEST_KR.md",
   "pub": "02.19",
   "occurred": "2.15",
   "name": "어드밴테스트 Advantest (일본)",
@@ -8741,7 +8741,7 @@
  },
  {
   "id": "INC-2026-0218-FICOBA",
-  "file": "global/INC-2026-0218-FICOBA_KR.md",
+  "file": "global/2026/INC-2026-0218-FICOBA_KR.md",
   "pub": "02.18",
   "occurred": "",
   "name": "프랑스 재정총국 FICOBA (프랑스)",
@@ -8764,7 +8764,7 @@
  },
  {
   "id": "INC-2026-0217-WASHINGTON-HOTEL",
-  "file": "global/INC-2026-0217-WASHINGTON-HOTEL_KR.md",
+  "file": "global/2026/INC-2026-0217-WASHINGTON-HOTEL_KR.md",
   "pub": "02.17",
   "occurred": "2.13",
   "name": "워싱턴호텔 (일본)",
@@ -8787,7 +8787,7 @@
  },
  {
   "id": "INC-2026-0217-DELL-RECOVERPOINT",
-  "file": "global/INC-2026-0217-DELL-RECOVERPOINT_KR.md",
+  "file": "global/2026/INC-2026-0217-DELL-RECOVERPOINT_KR.md",
   "pub": "02.17",
   "occurred": "",
   "name": "Dell RecoverPoint for VMs 제로데이 악용 UNC6201 (여러 나라)",
@@ -8810,7 +8810,7 @@
  },
  {
   "id": "INC-2026-0213-NMS-MUSASHIKOSUGI",
-  "file": "global/INC-2026-0213-NMS-MUSASHIKOSUGI_KR.md",
+  "file": "global/2026/INC-2026-0213-NMS-MUSASHIKOSUGI_KR.md",
   "pub": "02.13",
   "occurred": "1.26",
   "name": "일본의과대학 무사시코스기병원 (일본)",
@@ -8833,7 +8833,7 @@
  },
  {
   "id": "INC-2026-0213-FIGURE",
-  "file": "global/INC-2026-0213-FIGURE_KR.md",
+  "file": "global/2026/INC-2026-0213-FIGURE_KR.md",
   "pub": "02.13",
   "occurred": "",
   "name": "Figure Technology Solutions (미국)",
@@ -8856,7 +8856,7 @@
  },
  {
   "id": "INC-2026-0213-DAVAINDIA",
-  "file": "global/INC-2026-0213-DAVAINDIA_KR.md",
+  "file": "global/2026/INC-2026-0213-DAVAINDIA_KR.md",
   "pub": "02.13",
   "occurred": "",
   "name": "DavaIndia Pharmacy (인도)",
@@ -8879,7 +8879,7 @@
  },
  {
   "id": "INC-2026-0212-ODIDO",
-  "file": "global/INC-2026-0212-ODIDO_KR.md",
+  "file": "global/2026/INC-2026-0212-ODIDO_KR.md",
   "pub": "02.12",
   "occurred": "2.7",
   "name": "Odido (네덜란드)",
@@ -8902,7 +8902,7 @@
  },
  {
   "id": "INC-2026-0212-BEYONDTRUST",
-  "file": "global/INC-2026-0212-BEYONDTRUST_KR.md",
+  "file": "global/2026/INC-2026-0212-BEYONDTRUST_KR.md",
   "pub": "02.12",
   "occurred": "",
   "name": "BeyondTrust 원격지원 RCE 대량 악용 CVE-2026-1731 (여러 나라)",
@@ -8925,7 +8925,7 @@
  },
  {
   "id": "INC-2026-0211-AGREETO-OUTLOOK-ADDIN",
-  "file": "global/INC-2026-0211-AGREETO-OUTLOOK-ADDIN_KR.md",
+  "file": "global/2026/INC-2026-0211-AGREETO-OUTLOOK-ADDIN_KR.md",
   "pub": "02.11",
   "occurred": "",
   "name": "Outlook 추가 기능 AgreeTo 탈취 피싱 (여러 나라)",
@@ -8948,7 +8948,7 @@
  },
  {
   "id": "INC-2026-0209-SG-TELCOS-UNC3886",
-  "file": "global/INC-2026-0209-SG-TELCOS-UNC3886_KR.md",
+  "file": "global/2026/INC-2026-0209-SG-TELCOS-UNC3886_KR.md",
   "pub": "02.09",
   "occurred": "",
   "name": "싱가포르 통신 4사 Singtel·StarHub·M1·SIMBA (싱가포르)",
@@ -8971,7 +8971,7 @@
  },
  {
   "id": "INC-2026-0206-GEX",
-  "file": "global/INC-2026-0206-GEX_KR.md",
+  "file": "global/2026/INC-2026-0206-GEX_KR.md",
   "pub": "02.06",
   "occurred": "2.4",
   "name": "GEX(ジェックス) (일본)",
@@ -8994,7 +8994,7 @@
  },
  {
   "id": "INC-2026-0206-FLICKR",
-  "file": "global/INC-2026-0206-FLICKR_KR.md",
+  "file": "global/2026/INC-2026-0206-FLICKR_KR.md",
   "pub": "02.06",
   "occurred": "",
   "name": "Flickr (미국)",
@@ -9017,7 +9017,7 @@
  },
  {
   "id": "INC-2026-0206-EU-GOV-IVANTI-EPMM",
-  "file": "global/INC-2026-0206-EU-GOV-IVANTI-EPMM_KR.md",
+  "file": "global/2026/INC-2026-0206-EU-GOV-IVANTI-EPMM_KR.md",
   "pub": "02.06",
   "occurred": "",
   "name": "유럽 정부기관 Ivanti EPMM 침해 (네덜란드·EU·핀란드)",
@@ -9040,7 +9040,7 @@
  },
  {
   "id": "INC-2026-0206-BRIDGEPAY",
-  "file": "global/INC-2026-0206-BRIDGEPAY_KR.md",
+  "file": "global/2026/INC-2026-0206-BRIDGEPAY_KR.md",
   "pub": "02.06",
   "occurred": "",
   "name": "BridgePay Network Solutions (미국)",
@@ -9063,7 +9063,7 @@
  },
  {
   "id": "INC-2026-0205-SUBSTACK",
-  "file": "global/INC-2026-0205-SUBSTACK_KR.md",
+  "file": "global/2026/INC-2026-0205-SUBSTACK_KR.md",
   "pub": "02.05",
   "occurred": "2025.10",
   "name": "Substack (미국)",
@@ -9086,7 +9086,7 @@
  },
  {
   "id": "INC-2026-0204-CONPET",
-  "file": "global/INC-2026-0204-CONPET_KR.md",
+  "file": "global/2026/INC-2026-0204-CONPET_KR.md",
   "pub": "02.04",
   "occurred": "2.3",
   "name": "Conpet (루마니아)",
@@ -9109,7 +9109,7 @@
  },
  {
   "id": "INC-2026-0203-SAPIENZA",
-  "file": "global/INC-2026-0203-SAPIENZA_KR.md",
+  "file": "global/2026/INC-2026-0203-SAPIENZA_KR.md",
   "pub": "02.03",
   "occurred": "",
   "name": "로마 사피엔차 대학교 (이탈리아)",
@@ -9132,7 +9132,7 @@
  },
  {
   "id": "INC-2026-0209-SMARTERTOOLS",
-  "file": "global/INC-2026-0209-SMARTERTOOLS_KR.md",
+  "file": "global/2026/INC-2026-0209-SMARTERTOOLS_KR.md",
   "pub": "02.03",
   "occurred": "1.29",
   "name": "SmarterTools (미국)",
@@ -9155,7 +9155,7 @@
  },
  {
   "id": "INC-2026-0129-IVANTI-EPMM",
-  "file": "global/INC-2026-0129-IVANTI-EPMM_KR.md",
+  "file": "global/2026/INC-2026-0129-IVANTI-EPMM_KR.md",
   "pub": "01.29",
   "occurred": "",
   "name": "Ivanti EPMM 제로데이 CVE-2026-1281·1340 (여러 나라)",
@@ -9178,7 +9178,7 @@
  },
  {
   "id": "INC-2026-0126-ASMARK-DSTYLE",
-  "file": "global/INC-2026-0126-ASMARK-DSTYLE_KR.md",
+  "file": "global/2026/INC-2026-0126-ASMARK-DSTYLE_KR.md",
   "pub": "01.26",
   "occurred": "",
   "name": "아스마크 D style web (일본)",
@@ -9201,7 +9201,7 @@
  },
  {
   "id": "INC-2026-0124-POLAND-ENERGY",
-  "file": "global/INC-2026-0124-POLAND-ENERGY_KR.md",
+  "file": "global/2026/INC-2026-0124-POLAND-ENERGY_KR.md",
   "pub": "01.24",
   "occurred": "2025.12.29",
   "name": "폴란드 재생에너지 발전소·열병합발전소 (폴란드)",
@@ -9224,7 +9224,7 @@
  },
  {
   "id": "INC-2026-0122-VISHING-SSO-KIT",
-  "file": "global/INC-2026-0122-VISHING-SSO-KIT_KR.md",
+  "file": "global/2026/INC-2026-0122-VISHING-SSO-KIT_KR.md",
   "pub": "01.22",
   "occurred": "",
   "name": "보이스피싱 연동 SSO 피싱 키트 캠페인 (여러 나라)",
@@ -9247,7 +9247,7 @@
  },
  {
   "id": "INC-2026-0121-CISCO-UCM",
-  "file": "global/INC-2026-0121-CISCO-UCM_KR.md",
+  "file": "global/2026/INC-2026-0121-CISCO-UCM_KR.md",
   "pub": "01.21",
   "occurred": "",
   "name": "Cisco Unified CM 제로데이 CVE-2026-20045 (여러 나라)",
@@ -9270,7 +9270,7 @@
  },
  {
   "id": "INC-2026-0120-USTRIVE",
-  "file": "global/INC-2026-0120-USTRIVE_KR.md",
+  "file": "global/2026/INC-2026-0120-USTRIVE_KR.md",
   "pub": "01.20",
   "occurred": "",
   "name": "UStrive (미국)",
@@ -9293,7 +9293,7 @@
  },
  {
   "id": "INC-2026-0116-MINNESOTA-DHS",
-  "file": "global/INC-2026-0116-MINNESOTA-DHS_KR.md",
+  "file": "global/2026/INC-2026-0116-MINNESOTA-DHS_KR.md",
   "pub": "01.16",
   "occurred": "2025.8",
   "name": "미네소타주 복지부 MnCHOICES (미국)",
@@ -9316,7 +9316,7 @@
  },
  {
   "id": "INC-2026-0115-GRUBHUB",
-  "file": "global/INC-2026-0115-GRUBHUB_KR.md",
+  "file": "global/2026/INC-2026-0115-GRUBHUB_KR.md",
   "pub": "01.15",
   "occurred": "",
   "name": "Grubhub (미국)",
@@ -9339,7 +9339,7 @@
  },
  {
   "id": "INC-2026-0114-VIC-EDUCATION",
-  "file": "global/INC-2026-0114-VIC-EDUCATION_KR.md",
+  "file": "global/2026/INC-2026-0114-VIC-EDUCATION_KR.md",
   "pub": "01.14",
   "occurred": "",
   "name": "빅토리아주 교육부 (호주)",
@@ -9362,7 +9362,7 @@
  },
  {
   "id": "INC-2026-0114-BLUSPARK",
-  "file": "global/INC-2026-0114-BLUSPARK_KR.md",
+  "file": "global/2026/INC-2026-0114-BLUSPARK_KR.md",
   "pub": "01.14",
   "occurred": "",
   "name": "Bluspark Global (미국)",
@@ -9385,7 +9385,7 @@
  },
  {
   "id": "INC-2026-0113-AZ-MONICA",
-  "file": "global/INC-2026-0113-AZ-MONICA_KR.md",
+  "file": "global/2026/INC-2026-0113-AZ-MONICA_KR.md",
   "pub": "01.13",
   "occurred": "1.13",
   "name": "AZ Monica 병원 (벨기에)",
@@ -9408,7 +9408,7 @@
  },
  {
   "id": "INC-2026-0112-TARGET",
-  "file": "global/INC-2026-0112-TARGET_KR.md",
+  "file": "global/2026/INC-2026-0112-TARGET_KR.md",
   "pub": "01.12",
   "occurred": "",
   "name": "Target (미국)",
@@ -9431,7 +9431,7 @@
  },
  {
   "id": "INC-2026-0112-ENDESA",
-  "file": "global/INC-2026-0112-ENDESA_KR.md",
+  "file": "global/2026/INC-2026-0112-ENDESA_KR.md",
   "pub": "01.12",
   "occurred": "",
   "name": "Endesa·Energía XXI (스페인)",
@@ -9454,7 +9454,7 @@
  },
  {
   "id": "INC-2026-0112-BETTERMENT",
-  "file": "global/INC-2026-0112-BETTERMENT_KR.md",
+  "file": "global/2026/INC-2026-0112-BETTERMENT_KR.md",
   "pub": "01.12",
   "occurred": "1.9",
   "name": "Betterment (미국)",
@@ -9477,7 +9477,7 @@
  },
  {
   "id": "INC-2026-0110-EURAIL",
-  "file": "global/INC-2026-0110-EURAIL_KR.md",
+  "file": "global/2026/INC-2026-0110-EURAIL_KR.md",
   "pub": "01.10",
   "occurred": "2025.12.26",
   "name": "유레일 Eurail B.V. (네덜란드)",
@@ -9500,7 +9500,7 @@
  },
  {
   "id": "INC-2026-0108-OKINAWA-NURSING",
-  "file": "global/INC-2026-0108-OKINAWA-NURSING_KR.md",
+  "file": "global/2026/INC-2026-0108-OKINAWA-NURSING_KR.md",
   "pub": "01.08",
   "occurred": "2025.12.22",
   "name": "오키나와현립간호대학 (일본)",
@@ -9523,7 +9523,7 @@
  },
  {
   "id": "INC-2026-0108-KEI-UNO",
-  "file": "global/INC-2026-0108-KEI-UNO_KR.md",
+  "file": "global/2026/INC-2026-0108-KEI-UNO_KR.md",
   "pub": "01.08",
   "occurred": "",
   "name": "케이우노(ケイ・ウノ) (일본)",
@@ -9546,7 +9546,7 @@
  },
  {
   "id": "INC-2026-0107-TOKYO-METRO-UNIV",
-  "file": "global/INC-2026-0107-TOKYO-METRO-UNIV_KR.md",
+  "file": "global/2026/INC-2026-0107-TOKYO-METRO-UNIV_KR.md",
   "pub": "01.07",
   "occurred": "",
   "name": "도쿄도립대학 (일본)",
@@ -9569,7 +9569,7 @@
  },
  {
   "id": "INC-2026-0107-KOWA-EMORI",
-  "file": "global/INC-2026-0107-KOWA-EMORI_KR.md",
+  "file": "global/2026/INC-2026-0107-KOWA-EMORI_KR.md",
   "pub": "01.07",
   "occurred": "1.7",
   "name": "고와에모리(興和江守) (일본)",
@@ -9592,7 +9592,7 @@
  },
  {
   "id": "INC-2026-0106-MIZUHO-LEASING",
-  "file": "global/INC-2026-0106-MIZUHO-LEASING_KR.md",
+  "file": "global/2026/INC-2026-0106-MIZUHO-LEASING_KR.md",
   "pub": "01.06",
   "occurred": "2025.12.14",
   "name": "미즈호리스 (일본)",
@@ -9615,7 +9615,7 @@
  },
  {
   "id": "INC-2026-0106-CANVASS",
-  "file": "global/INC-2026-0106-CANVASS_KR.md",
+  "file": "global/2026/INC-2026-0106-CANVASS_KR.md",
   "pub": "01.06",
   "occurred": "1.6",
   "name": "칸바스(カンバス) (일본)",
@@ -9638,7 +9638,7 @@
  },
  {
   "id": "INC-2026-0105-GLOBAL-E-LEDGER",
-  "file": "global/INC-2026-0105-GLOBAL-E-LEDGER_KR.md",
+  "file": "global/2026/INC-2026-0105-GLOBAL-E-LEDGER_KR.md",
   "pub": "01.05",
   "occurred": "",
   "name": "Global-e 경유 Ledger 등 (이스라엘)",
@@ -9661,7 +9661,7 @@
  },
  {
   "id": "INC-2026-0105-CAC-ACADEMIC-SUPPORT-NAVI",
-  "file": "global/INC-2026-0105-CAC-ACADEMIC-SUPPORT-NAVI_KR.md",
+  "file": "global/2026/INC-2026-0105-CAC-ACADEMIC-SUPPORT-NAVI_KR.md",
   "pub": "01.05",
   "occurred": "2025.12.25",
   "name": "CAC Academic Support Navi (일본)",
@@ -9684,7 +9684,7 @@
  },
  {
   "id": "INC-2026-0102-MONROE-UNIV",
-  "file": "global/INC-2026-0102-MONROE-UNIV_KR.md",
+  "file": "global/2026/INC-2026-0102-MONROE-UNIV_KR.md",
   "pub": "01.02",
   "occurred": "2024.12.23",
   "name": "먼로 대학교 Monroe University (미국)",
@@ -9707,7 +9707,7 @@
  },
  {
   "id": "INC-2026-0102-ILLINOIS-DHS",
-  "file": "global/INC-2026-0102-ILLINOIS-DHS_KR.md",
+  "file": "global/2026/INC-2026-0102-ILLINOIS-DHS_KR.md",
   "pub": "01.02",
   "occurred": "2021.4",
   "name": "일리노이주 복지부 IDHS (미국)",

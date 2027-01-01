@@ -1,17 +1,21 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2026 ryan1a84
-"""index.json을 읽어 STATS.md·STATS_EN.md를 만들고, README·LIST의 건수와 기준일을 채운다.
-영문 검색 페이지용 index_EN.json도 index.json, 영문 기록(_EN.md)의 표, LIST_EN.md를 합쳐 다시 만든다.
+"""index.json을 읽어 연도별 STATS를 만들고, README·LIST의 건수와 기준일을 채운다.
+연도는 index.json의 year(공개 연도)로 나누고, 파일은 LIST_2027.md·STATS_2027.md처럼 연도를 붙인다(영문은 끝에 _EN).
+연도 없는 LIST.md·STATS.md는 연도별 파일로 가는 안내라 건드리지 않는다. 새해 첫 사고를 넣기 전에 LIST_연도.md·LIST_연도_EN.md와 README의 그해 줄을 먼저 만든다.
+영문 검색 페이지용 index_EN.json도 index.json, 영문 기록(_EN.md)의 표, LIST_EN.md(연도별)를 합쳐 다시 만든다.
 
 실행: python3 -I scripts/make_stats.py [저장소 루트] [기준일 YYYY-MM-DD]
 - 저장소 루트를 주지 않으면 이 파일의 상위 폴더를 쓴다.
 - 기준일을 주지 않으면 오늘 날짜를 쓴다.
 - README·LIST에서는 <!--n:이름-->과 <!--/n--> 사이만 바꾼다. 채울 자리와 문구는 fills()에 있다.
-- 채울 자리가 없거나 겹치거나, 모르는 분류값이 있거나, LIST 행이 index.json과 다르면
+- 채울 자리가 없거나 겹치거나, 모르는 분류값이 있거나, LIST 행이 index.json의 그해 건과 다르면
   아무 파일도 쓰지 않고 무엇이 문제인지 알린 뒤 종료 코드 1로 끝난다.
 - 영문 기록이 없거나, 표의 칸을 읽을 수 없거나, 분류가 index.json과 다르거나, 영문 값에 한글이 남았거나,
   모르는 나라 이름이 있을 때도 같다. 나라 이름은 아래 COUNTRIES에 한 줄 추가한다.
+- 공개일이 기준일보다 뒤거나, 발생일이 공개일보다 2주 넘게 뒤거나(전년도 발생이면 '2026.12.28'처럼 연도를 붙인다),
+  파일 폴더가 사고 ID의 연도와 다르거나, 기록 안의 상대 링크가 깨져도 멈춘다.
 표준 라이브러리만 쓴다. 집계 기준은 보고서 4·5장과 같다.
 """
 import datetime as dt
@@ -23,7 +27,7 @@ from collections import Counter
 
 ROOT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = sys.argv[2] if len(sys.argv) > 2 else dt.date.today().isoformat()
-YEAR = 2026
+FIRST_YEAR = 2026
 
 KR, KR_GAME, OV_GAME, OV = "국내", "국내 게임", "해외 게임사", "해외"
 PATHS = ["웹·API 직접 공략", "계정·키 사용", "협력사·클라우드 경유", "미공개"]
@@ -100,21 +104,31 @@ def pct(n, d):
     return f"{round(n / d * 100)}%" if d else "-"
 
 
-def md_date(s, allow_year=True):
+def tag(year):
+    """파일 이름에 붙는 연도. 2027 → '_2027'"""
+    return f"_{year}"
+
+
+def md_date(s, year, allow_year=True):
+    """'M.D'는 year의 날짜로, 'YYYY.M.D'는 적힌 연도로 읽는다."""
     m = re.fullmatch(r"(?:(20\d\d)\.)?(\d{1,2})\.(\d{1,2})", (s or "").strip())
     if not m or (m.group(1) and not allow_year):
         return None
     try:
-        return dt.date(int(m.group(1) or YEAR), int(m.group(2)), int(m.group(3)))
+        return dt.date(int(m.group(1) or year), int(m.group(2)), int(m.group(3)))
     except ValueError:
         return None
+
+
+def pub_date(r):
+    return md_date(r.get("pub"), r["year"], allow_year=False)
 
 
 def delays(rows):
     """발생일과 공개일이 모두 날짜까지 나온 건의 '발생 → 공개' 일수."""
     out = []
     for r in rows:
-        a, b = md_date(r.get("occurred")), md_date(r.get("pub"), allow_year=False)
+        a, b = md_date(r.get("occurred"), r["year"]), pub_date(r)
         if a and b and (b - a).days >= 0:
             out.append((b - a).days)
     return sorted(out)
@@ -132,8 +146,16 @@ def is_ransom_kr(r):
     return "랜섬" in (r.get("type") or "") + (r.get("cause") or "")
 
 
-def fills(items, lang):
-    """README·LIST·index.html에 채울 문구. {파일: {자리 이름: 문구}}"""
+def kinds_text(items, ko):
+    by = Counter(r["kind"] for r in items)
+    if ko:
+        return f"국내 {by[KR]}건, 국내 게임사 {by[KR_GAME]}건, 해외 게임사 {by[OV_GAME]}건, 해외 {by[OV]}건"
+    return (f"{by[KR]} domestic, {by[KR_GAME]} domestic game companies, "
+            f"{by[OV_GAME]} overseas game companies and {by[OV]} overseas incidents")
+
+
+def fills(items, years, lang):
+    """README·LIST·index.html에 채울 문구. {파일: {자리 이름: 문구}}. README는 전체 기간, LIST는 그해만 센다."""
     ko = lang == "ko"
     t = (lambda k: k) if ko else (lambda k: EN[k])
     by = Counter(r["kind"] for r in items)
@@ -144,24 +166,23 @@ def fills(items, lang):
     costs = ", ".join(f"{t(k)} {cost[k]}" for k in COSTS)
     regions = ", ".join(f"{t(k)} {region[k]}" for k in REGIONS)
     if ko:
-        kinds = f"국내 {by[KR]}건, 국내 게임사 {by[KR_GAME]}건, 해외 게임사 {by[OV_GAME]}건, 해외 {by[OV]}건"
-        total = f"{kinds}, 모두 {len(items)}건"
+        total = f"{len(items)}건"
         techs = f"공개 자료로 확인 {tech['found']}건, 미공개 {tech['undisclosed']}건"
         regions = f"{by[OV]}건: {regions}"
         ov_game, overseas = f"{by[OV_GAME]}건", f"{by[OV]}건"
     else:
-        kinds = (f"{by[KR]} domestic, {by[KR_GAME]} domestic game companies, "
-                 f"{by[OV_GAME]} overseas game companies and {by[OV]} overseas incidents")
-        total = f"{kinds}, {len(items)} in all"
+        total = f"{len(items)} incidents"
         techs = f"confirmed from public sources {tech['found']}, undisclosed {tech['undisclosed']}"
         regions = f"{by[OV]} overseas incidents ({regions})"
         ov_game, overseas = str(by[OV_GAME]), str(by[OV])
     end = ".md" if ko else "_EN.md"
     page = {"index.html" if ko else "index_EN.html": {"date": TODAY}}  # 검색 페이지 기준일
+    of = {y: [r for r in items if r["year"] == y] for y in years}
+    lists = {f"LIST{tag(y)}{end}": {"kinds_total": kinds_text(of[y], ko) + (f", 모두 {len(of[y])}건" if ko else f", {len(of[y])} in all")} for y in years}
     return {
         **page,
-        "README" + end: {"kinds": kinds, "date": TODAY, "cost": costs, "technique": techs},
-        "LIST" + end: {"kinds_total": total},
+        **lists,
+        "README" + end: {"total": total, **{f"kinds_{y}": kinds_text(of[y], ko) for y in years}, "date": TODAY, "cost": costs, "technique": techs},
         "global/README" + end: {"ov_game": ov_game, "regions": regions, "date": TODAY, "overseas": overseas},
     }
 
@@ -188,8 +209,27 @@ def fill(name, text, values, errors):
 
 
 def check(items, errors):
-    """분류값이 목록 밖이면 합계가 건수와 어긋나므로 먼저 거른다."""
+    """연도·날짜·폴더가 맞는지, 분류값이 목록 안에 있는지 먼저 거른다. 어긋나면 합계가 틀린다."""
     for r in items:
+        rid, year = r.get("id"), r.get("year")
+        if type(year) is not int or year < FIRST_YEAR:
+            errors.append(f"index.json: {rid}의 year 값이 '{year}'입니다. 공개 연도를 숫자로 넣으세요.")
+            continue
+        pub = pub_date(r)
+        if not pub:
+            errors.append(f"index.json: {rid}의 pub 값이 '{r.get('pub')}'입니다. 'MM.DD'로 적으세요.")
+        elif pub.isoformat() > TODAY:
+            errors.append(f"index.json: {rid}의 공개일 {pub}이 기준일 {TODAY}보다 뒤입니다. year를 확인하세요.")
+        # 'M.D'로 시작하는 발생일(기간·'탐지' 포함)은 공개 연도의 날짜로 읽는다
+        m = re.match(r"(\d{1,2}\.\d{1,2})(?![\d.])", r.get("occurred") or "")
+        began = m and md_date(m[1], year)
+        # '인지'·'확인' 날짜는 첫 보도보다 며칠 늦을 수 있어 2주까지는 둔다
+        if pub and began and (began - pub).days > 14:
+            errors.append(f"index.json: {rid}의 발생일 '{r['occurred']}'이 공개일보다 2주 넘게 뒤입니다. 전년도에 발생했으면 '{year - 1}.{m[1]}'처럼 연도를 붙이세요(기록 표도 같이).")
+        m = re.match(r"INC-(20\d\d)-\d{4}-", rid or "")
+        home = ("Korea/" if r.get("kind") in (KR, KR_GAME) else "global/") + (m[1] + "/" if m else "")
+        if not m or r.get("file") != f"{home}{rid}_KR.md":
+            errors.append(f"index.json: {rid}의 file 값이 '{r.get('file')}'입니다. '{home}{rid}_KR.md'여야 합니다.")
         rules = [("kind", (KR, KR_GAME, OV_GAME, OV))]
         if r.get("kind") == OV:
             rules.append(("region", REGIONS))
@@ -200,10 +240,24 @@ def check(items, errors):
                 errors.append(f"index.json: {r.get('id')}의 {field} 값이 '{r.get(field)}'입니다.")
 
 
+def check_links(items, errors):
+    """기록은 연도 폴더 안에 있어 한 단계 깊다. 상대 링크가 틀리기 쉬우므로 확인한다."""
+    for r in items:
+        for file in (r["file"], re.sub(r"_KR\.md$", "_EN.md", r["file"])):
+            path = os.path.join(ROOT, file)
+            if not os.path.exists(path):
+                errors.append(f"{file}: 기록 파일이 없습니다.")
+                continue
+            with open(path, encoding="utf-8") as f:
+                for link in re.findall(r"\]\((?![a-z]+:|#)([^)#\s]+)", f.read()):
+                    if not os.path.exists(os.path.join(os.path.dirname(path), link)):
+                        errors.append(f"{file}: 상대 링크 '{link}'가 가리키는 파일이 없습니다.")
+
+
 def check_list(name, text, items, errors):
     """LIST 표의 기록 링크와 index.json의 file이 같은지 본다."""
     end = "_EN.md" if name.endswith("_EN.md") else "_KR.md"
-    rows = Counter(re.findall(r"\]\(((?:Korea|global)/INC-[^)]+)\)", text))
+    rows = Counter(re.findall(r"\]\(((?:Korea|global)/20\d\d/INC-[^)]+)\)", text))
     want = Counter(re.sub(r"_KR\.md$", end, r["file"]) for r in items)
     for f in (want - rows):
         errors.append(f"{name}: {f} 행이 없습니다.")
@@ -288,38 +342,28 @@ def index_en(items, list_text, errors):
             while left != (x := re.sub(r"\([^()]*\)", "", left)):  # 괄호 안의 원래 이름은 둔다
                 left = x
             if HANGUL.search(left):
-                errors.append(f"{'LIST_EN.md' if k == 'name' else file}: 영문 {k} 값에 한글이 남았습니다: {e[k]}")
+                errors.append(f"{'LIST' + tag(r['year']) + '_EN.md' if k == 'name' else file}: 영문 {k} 값에 한글이 남았습니다: {e[k]}")
         out.append(e)
     return json.dumps(out, ensure_ascii=False, indent=2) + "\n"
 
 
-def main():
-    with open(os.path.join(ROOT, "index.json"), encoding="utf-8") as f:
-        items = json.load(f)
-    errors = []
-    check(items, errors)
-    if errors:
-        fail(errors)
+def summarize(year, items):
+    """한 해의 집계. items는 그해 공개된 건만."""
     by = Counter(r["kind"] for r in items)
     korea = [r for r in items if r["kind"] in (KR, KR_GAME)]
     ch4 = [r for r in items if r["kind"] in (KR, KR_GAME, OV_GAME)]
     overseas = [r for r in items if r["kind"] in (OV, OV_GAME)]
-    pubs = [md_date(r["pub"], False) for r in items]
-    latest = max(p for p in pubs if p)
+    latest = max((pub_date(r) for r in items), default=None)
 
-    s = {}
+    s = {"year": year}
     s["kinds"] = [(k, by[k]) for k in (KR, KR_GAME, OV_GAME, OV)]
     s["korea_n"], s["ov_n"], s["all_n"], s["ch4_n"] = len(korea), len(overseas), len(items), len(ch4)
-    months = Counter()
-    for r in korea:
-        p = md_date(r["pub"], False)
-        months[(p.month, r["kind"])] += 1
+    months = Counter((pub_date(r).month, r["kind"]) for r in korea)
     s["months"] = [(m, months[(m, KR)], months[(m, KR_GAME)]) for m in range(1, 13)]
     s["path"] = count(ch4, "path", PATHS)
     s["control"] = count(ch4, "control", CONTROLS)
     s["cost"] = count(korea, "attack_cost", COSTS)
     s["low_big"] = sum(1 for r in korea if base(r["attack_cost"])[0] == "낮음" and r["scale"] == "큼")
-    s["scale"] = Counter(r["scale"] for r in korea)
 
     def side(rows, ransom):
         n = len(rows)
@@ -340,25 +384,63 @@ def main():
 
     s["kr"] = side(korea, is_ransom_kr)
     s["ov"] = side(overseas, lambda r: r.get("ransomware") is True)
-    s["latest"] = f"{latest.month}.{latest.day}"
+    s["latest"] = f"{latest.month}.{latest.day}" if latest else "-"
+    return s
 
-    out = {}
-    for lang, name in (("ko", "STATS.md"), ("en", "STATS_EN.md")):
-        out[name] = render(s, lang)
-        for doc, values in fills(items, lang).items():
-            with open(os.path.join(ROOT, doc), encoding="utf-8", newline="") as f:
-                text = f.read()
+
+def read(name):
+    with open(os.path.join(ROOT, name), encoding="utf-8", newline="") as f:
+        return f.read()
+
+
+def keep_date(name, text, year):
+    """지난 연도의 STATS는 숫자가 그대로면 기준일도 그대로 둔다(매일 날짜만 바뀌는 커밋을 막음)."""
+    if year >= int(TODAY[:4]) or not os.path.exists(os.path.join(ROOT, name)):
+        return text
+    date = re.compile(r"(?m)^(- (?:기준일|Record date): )\d{4}-\d\d-\d\d")
+    old = read(name)
+    return old if date.sub(r"\1", old) == date.sub(r"\1", text) else text
+
+
+def main():
+    items = json.loads(read("index.json"))
+    errors = []
+    check(items, errors)
+    if errors:
+        fail(errors)
+    # 사고가 있는 해와, LIST_연도.md를 미리 만들어 둔 해
+    years = sorted({FIRST_YEAR} | {r["year"] for r in items}
+                   | {int(m[1]) for f in os.listdir(ROOT) if (m := re.fullmatch(r"LIST_(20\d\d)\.md", f))}, reverse=True)
+    of = {y: [r for r in items if r["year"] == y] for y in years}
+    check_links(items, errors)
+
+    out, lists_en = {}, ""
+    for lang in ("ko", "en"):
+        end = ".md" if lang == "ko" else "_EN.md"
+        for y in years:
+            name = f"STATS{tag(y)}{end}"
+            out[name] = keep_date(name, render(summarize(y, of[y]), lang), y)
+        for doc, values in fills(items, years, lang).items():
+            try:
+                text = read(doc)
+            except FileNotFoundError:
+                errors.append(f"{doc}: 파일이 없습니다. 지난해 파일의 머리말과 표 제목 줄로 먼저 만드세요.")
+                continue
             if doc.startswith("LIST"):
-                check_list(doc, text, items, errors)
-            if doc == "LIST_EN.md":
-                out["index_EN.json"] = index_en(items, text, errors)
+                year = int((re.search(r"20\d\d", doc) or [FIRST_YEAR])[0])
+                check_list(doc, text, of[year], errors)
+                lists_en += text if lang == "en" else ""
             out[doc] = fill(doc, text, values, errors)
+    out["index_EN.json"] = index_en(items, lists_en, errors)
     if errors:
         fail(errors)
     for name, text in out.items():
         with open(os.path.join(ROOT, name), "w", encoding="utf-8", newline="") as f:
             f.write(text)
-    print(f"{', '.join(out)}: 전체 {s['all_n']}건, 한국 {s['korea_n']}건, 해외 {s['ov_n']}건, 4장 {s['ch4_n']}건")
+    print(f"{', '.join(out)}")
+    for y in years:
+        k = Counter(r["kind"].startswith("해외") for r in of[y])
+        print(f"{y}년: 전체 {len(of[y])}건, 한국 {k[False]}건, 해외 {k[True]}건")
 
 
 def fail(errors):
@@ -373,17 +455,17 @@ def render(s, lang):
     t = (lambda k: k) if ko else (lambda k: EN.get(k, k))
     L = []
     w = L.append
-    kr, ov = s["kr"], s["ov"]
+    kr, ov, y = s["kr"], s["ov"], s["year"]
     if ko:
-        w("English: [STATS_EN.md](STATS_EN.md)\n")
-        w("# 2026년 보안사고 집계\n")
+        w(f"English: [STATS{tag(y)}_EN.md](STATS{tag(y)}_EN.md)\n")
+        w(f"# {y}년 보안사고 집계\n")
         w(f"- 기준일: {TODAY} (가장 늦은 공개일 {s['latest']})")
         w("- `index.json`에서 `scripts/make_stats.py`로 자동 생성합니다. 이 파일을 직접 고치지 않습니다.")
         w("- 같은 기준의 해설과 차트는 보고서 4·5장에 있고, 보고서는 매주 일요일 갱신합니다.")
         w("- '(추정)'은 침투 방식이 일부만 공개돼 추정한 건으로, 아래 건수에 포함돼 있습니다.\n")
     else:
-        w("한국어: [STATS.md](STATS.md)\n")
-        w("# 2026 Security Incident Statistics\n")
+        w(f"한국어: [STATS{tag(y)}.md](STATS{tag(y)}.md)\n")
+        w(f"# {y} Security Incident Statistics\n")
         w(f"- Record date: {TODAY} (latest disclosure date {s['latest']})")
         w("- Generated automatically from `index.json` by `scripts/make_stats.py`. Do not edit this file by hand.")
         w("- Commentary and charts on the same basis are in Chapters 4 and 5 of the report, which is updated every Sunday.")
@@ -407,6 +489,9 @@ def render(s, lang):
         if a or b:
             w(f"| {m}{'월' if ko else ''} | {a} | {b} | {a + b} |")
     w("")
+    if y > FIRST_YEAR:
+        w("2026년 1~10월은 2026년 12월부터 거슬러 모은 것이라 빠진 사고가 있을 수 있습니다. 전년 같은 달과의 건수 차이를 사고 증가로 읽지 마세요.\n" if ko else
+          "January to October 2026 was collected retroactively from December 2026 and may miss incidents. Do not read the difference from the same month of 2026 as an increase in incidents.\n")
 
     def dist(title, data, names, total):
         c, inf, other = data
@@ -453,8 +538,7 @@ def render(s, lang):
     row("피해 큼", "Large impact", nc(kr["big"], kr["n"]), nc(ov["big"], ov["n"]))
     row("랜섬웨어", "Ransomware", nc(kr["ransom"], kr["n"]), nc(ov["ransom"], ov["n"]))
     row("연쇄 피해 표시(한 업체 침해로 여러 곳)", "Chain mark (one breach, many victims)", "-", nc(ov["chain"], ov["n"]))
-    med_k = f"{kr['dmed']}일" if ko else f"{kr['dmed']} days"
-    med_o = f"{ov['dmed']}일" if ko else f"{ov['dmed']} days"
+    med_k, med_o = ("-" if x["dmed"] is None else f"{x['dmed']}일" if ko else f"{x['dmed']} days" for x in (kr, ov))
     row("발생 → 공개 중앙값", "Median days from occurrence to disclosure", med_k, med_o)
     row("└ 계산 대상(발생일이 날짜까지 나온 건)", "└ Incidents with an exact occurrence date", kr["dn"], ov["dn"])
     row("30일 안에 공개", "Disclosed within 30 days", pct(kr["d30"], kr["dn"]), pct(ov["d30"], ov["dn"]))
@@ -474,9 +558,9 @@ def render(s, lang):
         w("- Days to disclosure include incidents that occurred in an earlier year. Report section 5.4 uses the same basis.")
     w("")
     if ko:
-        w("출처: ryan1a84, 「2026년 보안사고 기록 (건별)」, https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0). 활용 시 출처를 표기해 주세요. 자세한 방법은 [README](README.md#라이선스와-출처-표기)에 있습니다.")
+        w("출처: ryan1a84, 「보안사고 기록 (건별)」, https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0). 활용 시 출처를 표기해 주세요. 자세한 방법은 [README](README.md#라이선스와-출처-표기)에 있습니다.")
     else:
-        w("Source: ryan1a84, \"2026 Security Incident Records (per incident)\", https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0). Please credit this source when you use it. See the [README](README_EN.md#license-and-attribution).")
+        w("Source: ryan1a84, \"Security Incident Records (per incident)\", https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0). Please credit this source when you use it. See the [README](README_EN.md#license-and-attribution).")
     return "\n".join(L) + "\n"
 
 

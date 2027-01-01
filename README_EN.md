@@ -1,16 +1,18 @@
 한국어: [README.md](README.md)
 
-# 2026 Security Incident Records (per incident)
+# Security Incident Records (per incident, 2026 onward)
 
-**[Open the search page](https://ryan1a84.github.io/cyber-security-incidents/index_EN.html)**: find incidents by company name and filter by attack path, attack cost and month disclosed. The top menu also searches the IOCs, CVEs and detection points.
+**[Open the search page](https://ryan1a84.github.io/cyber-security-incidents/index_EN.html)**: find incidents by company name and filter by attack path, attack cost and year and month disclosed. The top menu also searches the IOCs, CVEs and detection points.
 
-These records split the incidents covered in the Chapter 2 table, Chapter 5 and the Appendix of the report "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)" into one file per incident. The records are updated daily and the report every Sunday, so their counts can differ in between.
+These records split the incidents covered in the Chapter 2 table, Chapter 5 and the Appendix of the yearly reports (such as "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)") into one file per incident. The records are updated daily and the report every Sunday, so their counts can differ in between.
 
-- Counts: <!--n:kinds-->461 domestic, 20 domestic game companies, 31 overseas game companies and 729 overseas incidents<!--/n-->. The full list is in [LIST_EN.md](LIST_EN.md). `index.json` contains them all, distinguished by `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
+- Counts: <!--n:total-->1241 incidents<!--/n--> in all. `index.json` holds every year, distinguished by `year` (disclosure year) and `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
+  - 2027: <!--n:kinds_2027-->0 domestic, 0 domestic game companies, 0 overseas game companies and 0 overseas incidents<!--/n-->. [List](LIST_2027_EN.md), [statistics](STATS_2027_EN.md)
+  - 2026: <!--n:kinds_2026-->461 domestic, 20 domestic game companies, 31 overseas game companies and 729 overseas incidents<!--/n-->. [List](LIST_2026_EN.md), [statistics](STATS_2026_EN.md)
 - Overseas incidents are collected mainly for large cases, while game company, government and AI company cases are included at any size; the overseas list is not exhaustive.
 - For security staff, [detection/](detection/README_EN.md) links the incident records to an IOC CSV, the CVEs used with fixed versions, and detection points by intrusion path.
 - Incidents left out of the table (attacker claims, not hacking, original source unconfirmed) and the reasons are in [analysis/](analysis/).
-- Counts and shares are in [STATS_EN.md](STATS_EN.md), regenerated daily from `index.json` by `scripts/make_stats.py`. The same script fills in the counts and record date in this README and LIST.
+- Counts and shares are in [STATS_2027_EN.md](STATS_2027_EN.md) and [STATS_2026_EN.md](STATS_2026_EN.md), regenerated daily from `index.json` by `scripts/make_stats.py`. The same script fills in the counts and record date in this README and LIST.
 - License: records and data are CC BY 4.0, scripts are MIT. Please [credit the source](#license-and-attribution) whenever you use them.
 - Record date: <!--n:date-->2027-01-01<!--/n--> (by disclosure date, newest first)
 
@@ -36,7 +38,7 @@ You don't need to be a security expert to use these records. There are two commo
 
 ### Checking whether a service you use was breached
 
-1. Search [LIST_EN.md](LIST_EN.md) for the service or company name (Ctrl+F). The Target column shows both the company and the service, and the vendor's name when a vendor was the cause.
+1. Search the [search page](https://ryan1a84.github.io/cyber-security-incidents/index_EN.html) for the service or company name. It covers all years. You can also use Ctrl+F in the list files ([2027](LIST_2027_EN.md), [2026](LIST_2026_EN.md)). The Target column shows both the company and the service, and the vendor's name when a vendor was the cause.
 2. Open the record and check the **Damage** row of the metadata table to see what data was exposed.
 3. Check the evidence tag. `[Official]` is the company's statement, `[Reported]` is media reporting, and `[Claimed]` is an unverified attacker claim.
 
@@ -56,7 +58,7 @@ In Korea, you can get advice or file a report with KISA's Personal Information I
 
 For example an online shop, a school or clinic website, or a members' database run without security staff.
 
-1. **Start with your vendors:** search [LIST_EN.md](LIST_EN.md) for your hosting, shop, LMS or groupware solution, and payment provider. Many incidents spread from one breached vendor to many of its customers (Initial Access Path `Via vendor/cloud`).
+1. **Start with your vendors:** use the [search page](https://ryan1a84.github.io/cyber-security-incidents/index_EN.html) or the lists to look up your hosting, shop, LMS or groupware solution, and payment provider. Many incidents spread from one breached vendor to many of its customers (Initial Access Path `Via vendor/cloud`).
 2. **Close the `Low` attack-cost gaps first:** `Low` means the breach needed little skill. Check these four first.
    - No admin page or API opens without logging in
    - Admin login has attempt limits and two-factor authentication
@@ -69,21 +71,24 @@ For example an online shop, a school or clinic website, or a members' database r
 
 | Location | Contents |
 |---|---|
-| [Korea/](Korea/) | Domestic and domestic game company records (Korean, English) |
-| [global/](global/README_EN.md) | Overseas and overseas game company records (Korean, English) |
+| [Korea/](Korea/) | Domestic and domestic game company records (Korean, English), in folders by disclosure year |
+| [global/](global/README_EN.md) | Overseas and overseas game company records (Korean, English), in folders by disclosure year |
 | [deep/](deep/) | Deep analysis of major incidents |
 | [analysis/](analysis/) | Incidents left out of the table, with reasons |
 | [detection/](detection/README_EN.md) | Check and detection data: IOCs, CVEs, detection points (Korean and English) |
 | [scripts/](scripts/) | Statistics script |
-| [LIST_EN.md](LIST_EN.md) | Full list of domestic and overseas incidents |
-| `index.json` | Full list (machine-readable); `file` holds each record's path |
-| [STATS_EN.md](STATS_EN.md) | Counts and shares |
+| [LIST_2027_EN.md](LIST_2027_EN.md), [LIST_2026_EN.md](LIST_2026_EN.md) | Full list of domestic and overseas incidents |
+| `index.json` | Full list for all years (machine-readable); `year` is the disclosure year and `file` holds each record's path |
+| [STATS_2027_EN.md](STATS_2027_EN.md), [STATS_2026_EN.md](STATS_2026_EN.md) | Counts and shares |
 
 ## File Conventions
 
-- Filename: `INC-2026-MMDD-TARGET_KR.md` / `_EN.md` (Korean / English) (MMDD is the disclosure date). Domestic and domestic game company records go in `Korea/`; overseas and overseas game company records go in `global/`.
+- Filename: `INC-YYYY-MMDD-TARGET_KR.md` / `_EN.md` (Korean / English) (YYYY-MMDD is the disclosure date). Domestic and domestic game company records go in the year folder inside `Korea/` (`Korea/2027/`); overseas and overseas game company records go in the one inside `global/`. Deep analyses are split the same way (`deep/2026/`).
+- In January 2027 the 2026 records were moved into year folders. If an old link does not open, add `2026/` after `Korea/`, `global/` or `deep/`. File names are unchanged.
+- Years are split by **disclosure date**. An incident that occurred in 2026 but was disclosed in 2027 is a 2027 record. An incident disclosed in 2026 but found later goes into the 2026 records.
+- Disclosure dates are written `MM.DD`, with the year in `year`. An occurrence date carries a year, as in `2026.12.28`, only when it differs from the disclosure year.
 - Follows the `CTI-YYYY-MMDD-TARGET_LANG.md` convention of the reference repository.
-- `index.json`: the same list in machine-readable form.
+- `index.json`: the list for all years in machine-readable form.
 
 ## Structure of a Record
 
@@ -97,7 +102,7 @@ For example an online shop, a school or clinic website, or a members' database r
 
 ## Deep Analysis (deep/)
 
-Major incidents are analyzed separately in `deep/{Incident ID}_DEEP_KR.md` / `_DEEP_EN.md`. The link is at the end of "Attack Techniques" in the corresponding record.
+Major incidents are analyzed separately in `deep/{disclosure year}/{Incident ID}_DEEP_KR.md` / `_DEEP_EN.md`. The link is at the end of "Attack Techniques" in the corresponding record.
 
 - Structure: Key Findings (Confirmed/Unconfirmed separated), Timeline, Attack Techniques and ATT&CK mapping, Threat Actor, Impact, Detection and Prevention Recommendations (Development/Operations/Management), plus Accounts, Virtual Currency, Client and Cheats perspective for game companies, Sources
 - Selection criteria: incidents with low attack cost × large damage, and domestic game company incidents with large damage or wide ripple effects, where public material is sufficient
@@ -112,20 +117,20 @@ Major incidents are analyzed separately in `deep/{Incident ID}_DEEP_KR.md` / `_D
 - Evidence level and damage size are marked separately. Even if damage is large, if the only evidence is [Reported], it stays that way.
 - The disclosure date is the earliest of the company notice, the report to authorities, and the first media report. On 2026-12-15, 5 incidents were corrected and their incident IDs changed (Hyundai Card 1206→1208, Internet Post Office 1125→1127, Yellow Umbrella 1110→1114, Lezhin Comics 1130→1203, SOOP 1206→1209). On 2026-12-16, 3 more were corrected (KEPCO 1122→1120, Happy ICT 1211→1207, Cashwalk 1101→1203: the occurrence date had been recorded as the disclosure date). Since 2026-12-30, incident IDs and filenames stay the same even when a disclosure date is corrected, so that external links do not break. Ten incidents were corrected that day, so the date in their ID differs from the disclosure date. Follow the disclosure date in the record and `index.json`.
 
-Attack cost distribution (domestic and game companies, incl. inferred): <!--n:cost-->Low 161, Medium 103, High 5, Unknown 243<!--/n-->
+Attack cost distribution (cumulative since 2026, domestic and game companies, incl. inferred): <!--n:cost-->Low 161, Medium 103, High 5, Unknown 243<!--/n-->
 Attack techniques (same scope): <!--n:technique-->confirmed from public sources 279, undisclosed 233<!--/n-->
 
 ## List
 
-The full list of domestic and overseas incidents is in [LIST_EN.md](LIST_EN.md).
+The full list of domestic and overseas incidents is split by disclosure year: [LIST_2027_EN.md](LIST_2027_EN.md) and [LIST_2026_EN.md](LIST_2026_EN.md).
 
 ## How to Add a New Incident
 
 1. Add a row to the report's Chapter 2 table.
-2. Create `Korea/INC-2026-MMDD-TARGET_KR.md` (overseas game companies: `global/`) in the same format.
+2. Create `Korea/2027/INC-2027-MMDD-TARGET_KR.md` (overseas and overseas game companies: `global/2027/`) in the same format.
 3. Find attack techniques in public sources and fill the "Attack Techniques" section. If none, write undisclosed and where we looked.
 4. Based on the attack techniques and failed control, write 2–3 lines of prevention checkpoints.
-5. Add one line each to [LIST_EN.md](LIST_EN.md) and `index.json` (newest first).
+5. Add one line each to that year's list ([LIST_2027_EN.md](LIST_2027_EN.md)) and `index.json` (with `year`), newest first.
 6. Run `python3 -I scripts/make_stats.py . YYYY-MM-DD` to update STATS and the counts and record dates in README and LIST. The script fills everything between `<!--n:name-->` and `<!--/n-->`, so do not edit those parts by hand.
 
 ## License and Attribution
@@ -142,20 +147,20 @@ Commercial use, modification and redistribution are all allowed, but **you must 
 Include these four items.
 
 1. Creator: ryan1a84
-2. Title and link: "2026 Security Incident Records (per incident)", https://github.com/ryan1a84/cyber-security-incidents
+2. Title and link: "Security Incident Records (per incident)", https://github.com/ryan1a84/cyber-security-incidents
 3. License: CC BY 4.0
 4. Changes: say so if you edited or reworked the material
 
 Example:
 
 ```
-Source: ryan1a84, "2026 Security Incident Records (per incident)", https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0)
+Source: ryan1a84, "Security Incident Records (per incident)", https://github.com/ryan1a84/cyber-security-incidents (CC BY 4.0)
 ```
 
 When quoting a single record, add its incident ID and file link.
 
 ```
-Source: ryan1a84, "2026 Security Incident Records (per incident)" INC-2026-0112-KYOWON, https://github.com/ryan1a84/cyber-security-incidents/blob/main/Korea/INC-2026-0112-KYOWON_EN.md (CC BY 4.0)
+Source: ryan1a84, "Security Incident Records (per incident)" INC-2026-0112-KYOWON, https://github.com/ryan1a84/cyber-security-incidents/blob/main/Korea/2026/INC-2026-0112-KYOWON_EN.md (CC BY 4.0)
 ```
 
 If you processed the figures or redrew them as tables or charts, add `modified` at the end. For papers and reports, use the repository's [CITATION.cff](CITATION.cff) ("Cite this repository" on GitHub).
