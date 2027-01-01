@@ -1,16 +1,16 @@
-# [Incident Record] A Twosome Place (투썸플레이스) (via LG CNS HR support service G-CSS)
+# [Incident Record] A Twosome Place (투썸플레이스) and LG AI Research (LG AI연구원) (via LG CNS HR support service G-CSS)
 
-> Summary: Current and former staff: resident numbers, salary and bonus records and more; scale undisclosed. Illegal access to the vendor support service; path undisclosed.
+> Summary: Current and former staff: resident numbers, pay, account numbers; LG AI Research also health and medical records; scale undisclosed. Illegal access to the vendor support service; path undisclosed.
 
 | Field | Value |
 |---|---|
 | Incident ID | INC-2026-1227-LGCNS-GCSS-TWOSOME |
-| Target | A Twosome Place (투썸플레이스) (via LG CNS HR support service G-CSS) |
+| Target | A Twosome Place (투썸플레이스) and LG AI Research (LG AI연구원) (via LG CNS HR support service G-CSS) |
 | Category | Domestic |
 | Occurred | 12.19 |
 | Disclosed | 12.27 |
 | Type | Supply chain (vendor) |
-| Damage | Current and former staff: resident numbers, salary and bonus records and more; scale undisclosed |
+| Damage | Current and former staff: resident numbers, pay, account numbers; LG AI Research also health and medical records; scale undisclosed |
 | Cause | Illegal access to the vendor support service; path undisclosed |
 | Impact Scale | Medium |
 | Attack Cost | Medium |
@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Vendor/cloud access |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-28 |
+| Record Date | 2027-01-01 |
 
 ## 1. Incident Overview
 
@@ -26,11 +26,13 @@
 - 12.25 about 09:16: Twosome Place learned of the leak from an LG CNS email, six days after detection. [Reported]
 - 12.27: Twosome Place posted a notice. It reported to the PIPC and KISA. [Reported]
 - Addresses, contacts, family birth dates, career and attendance records are included. Items differ by person. [Reported]
+- 12.29: LG AI Research also posted a notice covering 25 items, including names, resident numbers, pay, account numbers, health status, pregnancy and medical records. It learned of it on 12.27. [Reported]
+- No leak of AI research such as EXAONE is confirmed. LG AI Research says LG CNS learned of the breach around 12.26, unlike the 12.19 detection in the Twosome Place notice. [Reported]
 
 ## 2. Attack Techniques
 
 - The breached system was the support service for the HR system run by the vendor. The method and flaw type are undisclosed. [Reported] ([Daily Secu, LG CNS support system hacked (2026.12.28)](https://www.dailysecu.com/news/articleView.html?idxno=210533))
-- Where we looked: Daily Secu, today-leaked. The Twosome Place notice did not open.
+- Where we looked: Daily Secu, Naeoe Economic TV, today-leaked. The Twosome Place notice did not open.
 
 ## 3. Prevention Checkpoints
 
@@ -41,6 +43,8 @@
 
 - Daily Secu, LG CNS support system hacked (2026.12.28): https://www.dailysecu.com/news/articleView.html?idxno=210533
 - today-leaked, Twosome Place leak summary (2026.12.27, citing the company notice): https://today-leaked.web.app/breach/twosome-lgcns-2026-12/
+- DailySecu, LG AI Research also hit by the LG CNS breach (2026.12.31): https://www.dailysecu.com/news/articleView.html?idxno=210634
+- Naeoe Economic TV, LG AI Research staff data leaked (2026.12.31): https://www.nbntv.co.kr/news/articleView.html?idxno=4030070
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

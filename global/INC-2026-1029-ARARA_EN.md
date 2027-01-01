@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Patching (inferred) |
 | ATT&CK Initial Access | T1190 (inferred) |
 | Evidence | [Overseas (Official/Reported)] |
-| Record Date | 2026-12-28 |
+| Record Date | 2027-01-01 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - 81,329,467 email addresses of client companies' members were taken [Reported].
 - Knock-on damage: 62,863 email addresses of Japan Cabinet Office newsletter subscribers (disclosed 11.11) and 144,364 at Giftpad (disclosed 11.11). [Reported]
 - On 12.24 the Cabinet Office put unique addresses at 61,751. Kumagaya City lost 2,319 emails of people booking My Number Card pickup, via system operator TKC. [Official/Reported]
+- Booking site Asoview lost 15,821,184 member records (disclosed 11.3), including names, birth dates, phones and purchase history. [Reported]
 
 ## 2. Attack Techniques
 
@@ -46,6 +47,7 @@
 - Security Lab, ギフトパッドにサイバー攻撃 (2026.12.10): https://rocket-boys.co.jp/security-measures-lab/giftpad-traffic-digital-ticket-data-breach-42492-20261210/
 - Kumagaya City, leak of My Number Card booking emails (2026.12.25): https://www.city.kumagaya.lg.jp/kurashi/tetsuzuki/1002723/1009192.html
 - Kankeijinko, data leak news list (2026.12.27, citing the Cabinet Office): https://kankeijinko.jp/mynaportal-data-leak/data-breach-news/
+- Travel Voice, about 15.82 million Asoview customer records leaked (Japanese) (2026.11.4): https://www.travelvoice.jp/20261104-160788
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 5, Appendix C

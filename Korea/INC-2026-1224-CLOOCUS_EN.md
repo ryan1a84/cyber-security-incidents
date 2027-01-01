@@ -18,19 +18,20 @@
 | Failed Control (practitioner view) | Accounts/keys/sessions (inferred) |
 | ATT&CK Initial Access | T1078 Valid Accounts (inferred mapping) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-25 |
+| Record Date | 2027-01-01 |
 
 ## 1. Incident Overview
 
 - 12.4: An outside attacker accessed an internal business system. [Reported]
 - Later checks confirmed the leak and people were texted. KISA and the PIPC were told. [Reported]
 - The report does not mention any impact on customer clouds. [Reported]
+- The company apologized in a website notice and said no misuse has been confirmed. [Reported]
 
 ## 2. Attack Techniques
 
 - It blocked the suspect account, changed all passwords, revoked tokens and tightened MFA. [Reported] ([Digital Daily, Cloocus internal system hacked, contacts leaked (2026.12.24)](https://www.ddaily.co.kr/page/view/2026122413294504916))
 - The response suggests an account or token was used. [Inferred] ([Digital Daily, Cloocus internal system hacked, contacts leaked (2026.12.24)](https://www.ddaily.co.kr/page/view/2026122413294504916))
-- Where we looked: Digital Daily, Cloocus newsroom (no notice).
+- Where we looked: Digital Daily, Naeoe Economic TV, Cloocus newsroom (no notice when checked on 12.25).
 
 ## 3. Prevention Checkpoints
 
@@ -40,6 +41,7 @@
 ## References
 
 - Digital Daily, Cloocus internal system hacked, contacts leaked (2026.12.24): https://www.ddaily.co.kr/page/view/2026122413294504916
+- Naeoe Economic TV, Cloocus names, emails and contacts leaked (2026.12.31): https://www.nbntv.co.kr/news/articleView.html?idxno=4030062
 
 ---
 Source: 2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec), Chapter 2

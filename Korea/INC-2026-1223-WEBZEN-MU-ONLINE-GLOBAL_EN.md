@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-31 |
+| Record Date | 2027-01-01 |
 
 ## 1. Incident Overview
 
@@ -27,7 +27,7 @@
 - 12.25: It confirmed that account IDs and emails leaked. It found no evidence that passwords, tokens or payment data were exposed. [Official]
 - Whether this is the same attack as MU Monarch (INC-2026-1218-WEBZEN-MU-MONARCH) is unconfirmed. [Reported]
 - 12.28: The company said the breached system was a web server for a friend-invite event, separate from the game servers. [Reported]
-- SUN Classic global was named in the same notice. On 12.30 Webzen said no leak was confirmed there. On 12.31 DailySecu ran a headline saying IDs and emails leaked, but the article did not open. [Reported]
+- SUN Classic global was named in the same notice. On 12.30 Webzen said no leak was confirmed there. On 12.31 DailySecu reported that the leak was confirmed on 12.25 and that the 12.28 notice disclosed leaked IDs and emails of some SUN Classic players. The two accounts differ. [Reported]
 
 ## 2. Attack Techniques
 
@@ -45,6 +45,7 @@
 - Daily Secu, Webzen global MU Online also hacked (2026.12.28): https://www.dailysecu.com/news/articleView.html?idxno=210538
 - The Elec, Webzen event web server breached (2026.12.28): https://www.thelec.kr/news/articleView.html?idxno=67430
 - Metro Seoul, Year-end hacks at Neowiz, Webzen and Smilegate (2026.12.30): https://www.metroseoul.co.kr/article/20261230500727
+- Daily Secu, Webzen SUN Classic hacked (2026.12.31): https://www.dailysecu.com/news/articleView.html?idxno=210623
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

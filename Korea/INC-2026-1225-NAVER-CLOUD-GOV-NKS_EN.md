@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Accounts/keys/sessions |
 | ATT&CK Initial Access | T1078 Valid Accounts (inferred mapping) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-29 |
+| Record Date | 2027-01-01 |
 
 ## 1. Incident Overview
 
@@ -29,6 +29,7 @@
 - The company said users of the agencies' public services were not affected. No link to the December NHN Cloud breach has been confirmed. [Reported]
 - Reported 12.28: The attack began at 03:26 on 12.22. The attacker reached NKS with customer API keys obtained in an unknown way. The company puts the impact at admin accounts of about 200 customers. [Reported]
 - Downstream: Mindlogic, an AI platform vendor for universities. Credentials, emails and mobile numbers in its cluster store (etcd) were exposed. It serves over 100 universities, but no university data leak is confirmed. [Reported]
+- 12.31: Whether the Gyeonggi disability income app breach (INC-2026-1231-GYEONGGI-NURIM), which ran on NAVER Cloud, is linked is being checked. [Reported]
 
 ## 2. Attack Techniques
 

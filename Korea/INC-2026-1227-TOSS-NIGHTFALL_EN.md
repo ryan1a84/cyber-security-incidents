@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Vendor/cloud access |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-28 |
+| Record Date | 2027-01-01 |
 
 ## 1. Incident Overview
 
@@ -28,6 +28,8 @@
 - Toss said it has found no sign that its app or financial service systems were breached. It reported the leak to the PIPC and KISA. [Official]
 - This is separate from the September Toss Payments case (INC-2026-0909-TOSS-PAYMENTS). [Inferred]
 - A Toss Payments test merchant was also hit the same day (INC-2026-1227-TOSS-PAYMENTS-PAYNOWBIZ). The notices do not say whether the two are linked. [Reported]
+- 12.30: Nightfall said it detected the breach on 12.23 and that credentials for customer integrations were exposed. The number of customers hit is undisclosed. [Reported]
+- Downstream: Endowus, a wealth platform in Singapore. Files left its document store on 12.24, with customer names, emails, brokerage account numbers and investment amounts. The number is undisclosed. [Reported]
 
 ## 2. Attack Techniques
 
@@ -52,6 +54,7 @@
 - Boannews (보안뉴스), 4,507 Toss and partner staff leaked (2026.12.27): https://www.boannews.com/news/articleView.html?idxno=148253
 - Korea Economic Daily (한국경제), 4,507 Toss staff leaked (2026.12.27): https://www.hankyung.com/article/202612273869i
 - Korea Credit News (한국신용신문), Toss breached again, staff data leaked (2026.12.27): https://www.creditnews.kr/news/articleView.html?idxno=34043
+- Daily Secu, Nightfall statement and Singapore platform hit (2026.12.31): https://www.dailysecu.com/news/articleView.html?idxno=210627
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

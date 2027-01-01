@@ -1,10 +1,34 @@
 incident_date,incident_id,detection_ids,basis
+2026-12-31,INC-2026-1231-VOLVO-KOREA-DMS,P1;P2;P3,path undisclosed (common items)
+2026-12-31,INC-2026-1231-SNU-GOOGLE-SBCTECH,C2;C5;P1,cause text
+2026-12-31,INC-2026-1231-UNICOMZ-MOBING,W1;W2;P1,cause text
+2026-12-31,INC-2026-1231-SONO-INTERNATIONAL,W1;W2;P1,cause text
+2026-12-31,INC-2026-1231-KFC-KOREA,A2;P1,cause text
+2026-12-31,INC-2026-1231-GYEONGGI-NURIM,A3;C5;P1,cause text
+2026-12-31,INC-2026-1231-SIHEUNG-SIDA,A2;P1,cause text
+2026-12-31,INC-2026-1231-HY-ESIGN,P1;P2;P3,path undisclosed (common items)
+2026-12-31,INC-2026-1231-MSD-KOREA-JUDI,W6;C5;P1,cause text
+2026-12-31,INC-2026-1231-ACTOZ-FF14,C5;P1,cause text
+2026-12-31,INC-2026-1231-VIRGINIA-DSS,P1;P2;P3,path undisclosed (common items)
+2026-12-31,INC-2026-1231-VALLADOLID,P1;P2;P3,path undisclosed (common items)
+2026-12-31,INC-2026-1231-FRANCE-TITRES-LICENCE,P1;P2;P3,path undisclosed (common items)
+2026-12-31,INC-2026-1231-PARCOURSUP-SITE,P1;P2;P3,path undisclosed (common items)
+2026-12-30,INC-2026-1230-KSPO,P1;P2;P3,path undisclosed (common items)
+2026-12-30,INC-2026-1230-VNTG-SEAH-SECUCENTER,W2;A4;P1,cause text
+2026-12-30,INC-2026-1230-DUTSEM,P1;P2;P3,path undisclosed (common items)
 2026-12-30,INC-2026-1230-SAMJINPHARM,W3;P1,cause text
+2026-12-30,INC-2026-1230-UNITED-SYSTEMS-KY,P1;P2;P3,path undisclosed (common items)
+2026-12-30,INC-2026-1230-SPAIN-LOCAL-POLICE-VENDOR,P1;P2;P3,path undisclosed (common items)
+2026-12-30,INC-2026-1230-HONSHI-EXPRESSWAY,P1;P2;P3,path undisclosed (common items)
+2026-12-30,INC-2026-1230-NEW-CALEDONIA-GOV,P1;P2;P3,path undisclosed (common items)
+2026-12-30,INC-2026-1230-CHATNODE,P1;P2;P3,path undisclosed (common items)
+2026-12-30,INC-2026-1230-BITTENSOR,W6,cause text
 2026-12-30,INC-2026-1230-TOKIUM,W1;P1,cause text
 2026-12-30,INC-2026-1230-WAYNE-COUNTY-COURT,P1;P2;P3,path undisclosed (common items)
 2026-12-30,INC-2026-1230-PARATICO,P1;P2;P3,path undisclosed (common items)
 2026-12-30,INC-2026-1230-SACHSEN-ANHALT-GEODATA,P1;P2;P3,path undisclosed (common items)
 2026-12-30,INC-2026-1230-FRANCE-ASSEMBLEE,P1;P2;P3,path undisclosed (common items)
+2026-12-29,INC-2026-1229-AICLRUN,P1;P2;P3,path undisclosed (common items)
 2026-12-29,INC-2026-1229-KOREA-MEDIA-DAILY,P1;P2;P3,path undisclosed (common items)
 2026-12-29,INC-2026-1229-GOLMARKET,P1;P2;P3,path undisclosed (common items)
 2026-12-29,INC-2026-1229-LETUIN,W2;W4;P1,cause text
@@ -16,6 +40,13 @@ incident_date,incident_id,detection_ids,basis
 2026-12-29,INC-2026-1229-FANDING,W1;P1,cause text
 2026-12-29,INC-2026-1229-MOAMAN-CLINIC,P1,path only
 2026-12-29,INC-2026-1229-ID-HOSPITAL,P1;P2;P3,path undisclosed (common items)
+2026-12-29,INC-2026-1229-SLOVAKIA-GOV-OFFICE,P1;P2;P3,path undisclosed (common items)
+2026-12-29,INC-2026-1229-MINNESOTA-REVENUE,P1;P2;P3,path undisclosed (common items)
+2026-12-29,INC-2026-1229-SINGAPORE-POOLS,P1;P2;P3,path undisclosed (common items)
+2026-12-29,INC-2026-1229-PENANG-STATE,P1;P2;P3,path undisclosed (common items)
+2026-12-29,INC-2026-1229-CLARENCE-NY,P1;P2;P3,path undisclosed (common items)
+2026-12-29,INC-2026-1229-YURIKAMOME,W6;P1,cause text
+2026-12-29,INC-2026-1229-BAYLOR-SCOTT-WHITE,P1;P2;P3,path undisclosed (common items)
 2026-12-29,INC-2026-1229-HYOGO-HITOHAKU,P1;P2;P3,path undisclosed (common items)
 2026-12-29,INC-2026-1229-TALENTX-MYTALENT,P1;P2;P3,path undisclosed (common items)
 2026-12-29,INC-2026-1229-TAIWAN-MYDATA,W1;W8;P1,cause text
@@ -27,6 +58,10 @@ incident_date,incident_id,detection_ids,basis
 2026-12-28,INC-2026-1228-INGSTORY-PICKKO,P1;P2;P3,path undisclosed (common items)
 2026-12-28,INC-2026-1228-KERIS-RISS,W1;W4;P1,key example
 2026-12-28,INC-2026-1228-GLOWPICK-API,W1,key example
+2026-12-28,INC-2026-1228-CASELLE,P1;P2;P3,path undisclosed (common items)
+2026-12-28,INC-2026-1228-BRANDT-GO-OUTDOORS,P1;P2;P3,path undisclosed (common items)
+2026-12-28,INC-2026-1228-DATASPORT,P1,path only
+2026-12-28,INC-2026-1228-BANK-OF-VALLETTA,P1;P2;P3,path undisclosed (common items)
 2026-12-28,INC-2026-1228-MINKABU-SOLUTION,P1;P2;P3,path undisclosed (common items)
 2026-12-28,INC-2026-1228-RHODE-ISLAND-JUDICIARY,P1;P2;P3,path undisclosed (common items)
 2026-12-28,INC-2026-1228-CARAVANCRAWLER-UZBEKISTAN,W2;W6;W8,cause text
@@ -69,6 +104,7 @@ incident_date,incident_id,detection_ids,basis
 2026-12-26,INC-2026-1226-MATRIXCLOUD,W1;W3;P1,key example
 2026-12-26,INC-2026-1226-UNIVERSITY-OF-ARIZONA,P1;P2;P3,path undisclosed (common items)
 2026-12-26,INC-2026-1226-BLACKBOARD,A5,cause text
+2026-12-25,INC-2026-1225-CAMDEN-COUNCIL,P1;P2;P3,path undisclosed (common items)
 2026-12-25,INC-2026-1225-INDONESIA-DUKCAPIL,P1;P2,cause text
 2026-12-25,INC-2026-1225-KFA-SEAFOOD-EXPORT,P1;P2;P3,path undisclosed (common items)
 2026-12-25,INC-2026-1225-KCS-TRAVELER-DECLARATION,P1,path only
@@ -133,6 +169,8 @@ incident_date,incident_id,detection_ids,basis
 2026-12-24,INC-2026-1224-FRANCE-INTERIOR-HESPERIS,P1;P2;P3,path undisclosed (common items)
 2026-12-24,INC-2026-1224-GUNZILLA-GAMES,P1;P2;P3,path undisclosed (common items)
 2026-12-24,INC-2026-1224-PRATO-DDOS,P1,path only
+2026-12-23,INC-2026-1223-ISRAEL-INNOVATION-AUTHORITY,P1;P2;P3,path undisclosed (common items)
+2026-12-23,INC-2026-1223-CROUS-FOOD-SALES,A2;P1,cause text
 2026-12-23,INC-2026-1223-RESOL-LIFE-SUPPORT,P1;P2;P3,path undisclosed (common items)
 2026-12-23,INC-2026-1223-SPINSHELL-LIVECALL,W1;P1,cause text
 2026-12-23,INC-2026-1223-OSCAR-HEALTH,A1;A2;P1,cause text
@@ -191,6 +229,7 @@ incident_date,incident_id,detection_ids,basis
 2026-12-22,INC-2026-1222-SAULT-STE-MARIE,P1;P2,cause text
 2026-12-22,INC-2026-1222-QLD-HEALTH-MAPLE,C5;P1,cause text
 2026-12-22,INC-2026-1222-CZECH-MUNICIPAL-PARKING-VENDOR,W6,cause text
+2026-12-21,INC-2026-1221-APACHE-FOUNDATION,W6;W2;P1,cause text
 2026-12-21,INC-2026-1221-XCHANGING-ITALY,P1;P2;P3,path undisclosed (common items)
 2026-12-21,INC-2026-1221-EZTAXRETURN,P1;P2;P3,path undisclosed (common items)
 2026-12-21,INC-2026-1221-DIPUTACION-BADAJOZ,P1;P2;P3,path undisclosed (common items)
@@ -323,6 +362,7 @@ incident_date,incident_id,detection_ids,basis
 2026-12-17,INC-2026-1217-LEXINGTON-KY,P1;P2;P3,path undisclosed (common items)
 2026-12-17,INC-2026-1217-CAMBRIDGESHIRE-COUNCILS,P1;P2;P3,path undisclosed (common items)
 2026-12-17,INC-2026-1217-OC-FIRE-AUTHORITY,P1,path only
+2026-12-16,INC-2026-1216-MAINE-LABOR-UI,P1;P2;P3,path undisclosed (common items)
 2026-12-16,INC-2026-1216-BALEARIC-TAX-ATIB,W1;P1,cause text
 2026-12-16,INC-2026-1216-BETWEEN,P1;P2;P3,path undisclosed (common items)
 2026-12-16,INC-2026-1216-XINICS-CMS,P1,path only
@@ -387,6 +427,9 @@ incident_date,incident_id,detection_ids,basis
 2026-12-13,INC-2026-1213-PRESS-ARBITRATION,W1;P1,cause text
 2026-12-13,INC-2026-1213-NICE-INFO,P1;P2;P3,path undisclosed (common items)
 2026-12-13,INC-2026-1213-CONNECTWAVE-SSANDOMAIN,P1;P2;P3,path undisclosed (common items)
+2026-12-12,INC-2026-1212-QLD-JUSTICE,A5;P1,cause text
+2026-12-12,INC-2026-1212-YURIKA-METERING,P1;P2;P3,path undisclosed (common items)
+2026-12-12,INC-2026-1212-QRIDA,P1;P2;P3,path undisclosed (common items)
 2026-12-12,INC-2026-1212-ALAMOGORDO-NM,P1;P2;P3,path undisclosed (common items)
 2026-12-12,INC-2026-1212-NESTLE-KOREA,P1;P2;P3,path undisclosed (common items)
 2026-12-12,INC-2026-1212-WOONGJIN-THINKBIG,A4;P1,key example
@@ -477,6 +520,7 @@ incident_date,incident_id,detection_ids,basis
 2026-12-05,INC-2026-1205-FREETELECOM,P1;P2;P3,path undisclosed (common items)
 2026-12-05,INC-2026-1205-DANAL-AURORA,P1,path only
 2026-12-05,INC-2026-1205-11ST,P1;P2;P3,path undisclosed (common items)
+2026-12-05,INC-2026-1205-AU10TIX,W1;C5;P1,cause text
 2026-12-04,INC-2026-1204-LINDY-AI,P1,path only
 2026-12-04,INC-2026-1204-TROST,P1;P2;P3,path undisclosed (common items)
 2026-12-04,INC-2026-1204-TOOMICS-OUTAGE,P1;P2;P3,path undisclosed (common items)
