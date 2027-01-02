@@ -6,15 +6,15 @@
 
 These records split the incidents covered in the Chapter 2 table, Chapter 5 and the Appendix of the yearly reports (such as "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)") into one file per incident. The records are updated daily and the report every Sunday, so their counts can differ in between.
 
-- Counts: <!--n:total-->1241 incidents<!--/n--> in all. `index.json` holds every year, distinguished by `year` (disclosure year) and `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
-  - 2027: <!--n:kinds_2027-->0 domestic, 0 domestic game companies, 0 overseas game companies and 0 overseas incidents<!--/n-->. [List](LIST_2027_EN.md), [statistics](STATS_2027_EN.md)
-  - 2026: <!--n:kinds_2026-->461 domestic, 20 domestic game companies, 31 overseas game companies and 729 overseas incidents<!--/n-->. [List](LIST_2026_EN.md), [statistics](STATS_2026_EN.md)
+- Counts: <!--n:total-->1284 incidents<!--/n--> in all. `index.json` holds every year, distinguished by `year` (disclosure year) and `kind` (국내 / 국내 게임 / 해외 게임사 / 해외: Domestic / Domestic Game / Overseas Game Company / Overseas).
+  - 2027: <!--n:kinds_2027-->0 domestic, 0 domestic game companies, 0 overseas game companies and 2 overseas incidents<!--/n-->. [List](LIST_2027_EN.md), [statistics](STATS_2027_EN.md)
+  - 2026: <!--n:kinds_2026-->472 domestic, 20 domestic game companies, 32 overseas game companies and 758 overseas incidents<!--/n-->. [List](LIST_2026_EN.md), [statistics](STATS_2026_EN.md)
 - Overseas incidents are collected mainly for large cases, while game company, government and AI company cases are included at any size; the overseas list is not exhaustive.
 - For security staff, [detection/](detection/README_EN.md) links the incident records to an IOC CSV, the CVEs used with fixed versions, and detection points by intrusion path.
 - Incidents left out of the table (attacker claims, not hacking, original source unconfirmed) and the reasons are in [analysis/](analysis/).
 - Counts and shares are in [STATS_2027_EN.md](STATS_2027_EN.md) and [STATS_2026_EN.md](STATS_2026_EN.md), regenerated daily from `index.json` by `scripts/make_stats.py`. The same script fills in the counts and record date in this README and LIST.
 - License: records and data are CC BY 4.0, scripts are MIT. Please [credit the source](#license-and-attribution) whenever you use them.
-- Record date: <!--n:date-->2027-01-01<!--/n--> (by disclosure date, newest first)
+- Record date: <!--n:date-->2027-01-02<!--/n--> (by disclosure date, newest first)
 
 ## Contents
 
@@ -117,8 +117,8 @@ Major incidents are analyzed separately in `deep/{disclosure year}/{Incident ID}
 - Evidence level and damage size are marked separately. Even if damage is large, if the only evidence is [Reported], it stays that way.
 - The disclosure date is the earliest of the company notice, the report to authorities, and the first media report. On 2026-12-15, 5 incidents were corrected and their incident IDs changed (Hyundai Card 1206→1208, Internet Post Office 1125→1127, Yellow Umbrella 1110→1114, Lezhin Comics 1130→1203, SOOP 1206→1209). On 2026-12-16, 3 more were corrected (KEPCO 1122→1120, Happy ICT 1211→1207, Cashwalk 1101→1203: the occurrence date had been recorded as the disclosure date). Since 2026-12-30, incident IDs and filenames stay the same even when a disclosure date is corrected, so that external links do not break. Ten incidents were corrected that day, so the date in their ID differs from the disclosure date. Follow the disclosure date in the record and `index.json`.
 
-Attack cost distribution (cumulative since 2026, domestic and game companies, incl. inferred): <!--n:cost-->Low 161, Medium 103, High 5, Unknown 243<!--/n-->
-Attack techniques (same scope): <!--n:technique-->confirmed from public sources 279, undisclosed 233<!--/n-->
+Attack cost distribution (cumulative since 2026, domestic and game companies, incl. inferred): <!--n:cost-->Low 162, Medium 107, High 5, Unknown 250<!--/n-->
+Attack techniques (same scope): <!--n:technique-->confirmed from public sources 283, undisclosed 241<!--/n-->
 
 ## List
 

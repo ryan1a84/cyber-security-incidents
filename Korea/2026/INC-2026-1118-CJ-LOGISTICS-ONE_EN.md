@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Authentication/authorization (inferred) |
 | ATT&CK Initial Access | T1190 Exploit Public-Facing Application (inferred mapping) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-17 |
+| Record Date | 2027-01-02 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - 11.18: The company posted a notice of the suspected leak on its website and said recipients' names and neighborhood-level information may have been viewed, but that it believed resident registration numbers, CI and mobile phone numbers were not leaked. [Reported]
 - 11.18: It said whether a leak occurred, its scale and those affected were still being checked, and also explained that the exposed information may not count as personal data because it is hard to identify individuals from it. [Reported]
 - 12.15: In an additional notice it officially confirmed the personal data leak and added some phone numbers, which it had initially excluded, to the leaked items. It did not disclose the exposure scope or why it changed its position. [Reported]
+- 12.30: CJ notified its client Thermos Korea. Thermos Korea said recipient names or district-level addresses were exposed, not phone numbers or full addresses. [Reported]
 
 ## 2. Attack Techniques
 
@@ -42,6 +43,7 @@
 
 - Money Today Broadcasting, CJ Logistics suspects personal data leak… abnormal bulk access to 'O-NE chatbot' confirmed (2026.11.18): https://news.mtn.co.kr/article/2026111817594394646
 - Dailysecu (데일리시큐), CJ Logistics O-NE chatbot personal data leak confirmed… mobile phone numbers initially excluded may also have leaked (2026.12.16): https://www.dailysecu.com/news/articleView.html?idxno=210268
+- Naeoe Economic TV, CJ O-NE leak: Thermos Korea notice (2027.1.1): https://www.nbntv.co.kr/news/articleView.html?idxno=4030081
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

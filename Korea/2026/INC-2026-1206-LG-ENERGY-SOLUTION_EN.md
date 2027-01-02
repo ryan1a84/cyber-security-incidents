@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Vendor/cloud access (inferred) |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Inferred] |
-| Record Date | 2026-12-19 |
+| Record Date | 2027-01-02 |
 
 ## 1. Incident Overview (Report 3.7 LG Energy Solution (production halt and chain breaches across LG affiliates))
 
@@ -54,6 +54,7 @@
 - 12.7: The Spring Hill, Tennessee plant of GM joint venture Ultium Cells restarted, but the Ohio plant's restart was delayed pending safety checks. [Reported]
 - 12.14: LG CNS announced that a follow-up investigation found signs of unauthorized outside access to a system managing personal data. Names, employee numbers and virtual machine (VM) information of current and former employees and partner staff may have leaked. [Reported]
 - 12.17: LG CNS, LG Energy Solution, LG Electronics and LG Chem reportedly found signs of employee portal ID leaks on 12.15~16 and reported to the PIPC. The causal link to the cloud PC breach is under investigation. [Reported]
+- 12.28–2027.1.1: LG CNS, LG Energy Solution, LG Electronics and LG Chem found that some job applicants' data may have leaked and are notifying them in turn. It stems from the breached cloud PC service run by an outside provider and covers names, education and careers. No actual leak is confirmed. [Reported]
 
 ## 2. Attack Techniques
 
@@ -85,6 +86,8 @@
 - Korea JoongAng Daily (코리아중앙데일리), Tesla, GM face possible battery supply disruption as LG Energy Solution plants go offline (2026.12.7): https://www.koreajoongangdaily.com/business/tesla-gm-face-possible-battery-supply-disruption-as-lg-energy-solution-plants-go-offline/13009898
 - THE ELEC (디일렉), LG CNS confirms possible personal data leak in hack (2026.12.14): https://www.thelec.kr/news/articleView.html?idxno=66774
 - Newsspace (뉴스스페이스), LG, which said 'no leak confirmed', ends up with 4 affiliates reporting to PIPC… employee portal IDs leaked (2026.12.17): https://www.newsspace.kr/news/article.html?no=17469
+- Naeoe Economic TV, possible data leak at LG Energy Solution (2027.1.1): https://www.nbntv.co.kr/news/articleView.html?idxno=4030084
+- Boannews, more possible leaks at LG CNS (2026.12.31): https://www.boannews.com/news/articleView.html?idxno=148384
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2, 3.8, 4.5

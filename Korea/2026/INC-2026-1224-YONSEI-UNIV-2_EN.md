@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Undisclosed (path undisclosed) |
 | Evidence | [Reported] |
-| Record Date | 2026-12-28 |
+| Record Date | 2027-01-02 |
 
 ## 1. Incident Overview
 
@@ -30,6 +30,8 @@
 - 12.27: The university confirmed a leak and told members by text. The website and Yonsei Portal were accessed on 12.24 from 10:51 to 13:06. Eleven items leaked, including resident and account numbers, addresses, academic and military records; the number of people is undisclosed. [Reported]
 - 12.27: The ransomware group Obsoft claimed on the dark web to have taken 420GB. The university has not confirmed it. [Claimed]
 - No link to the October portal leak (INC-2026-1022-YONSEI-UNIV) has been confirmed. [Reported]
+- 12.29: The Mirae Campus website was also breached. It is recorded separately (INC-2026-1231-YONSEI-MIRAE). [Reported]
+- 12.30: Obsoft switched its dark web post to published. The authenticity and actual extent of the data are unconfirmed. [Claimed]
 
 ## 2. Attack Techniques
 
@@ -52,6 +54,7 @@
 - SBS, Yonsei and Customs Service also breached (2026.12.25): https://news.sbs.co.kr/news/endPage.do?news_id=N1008909938
 - Boannews, Yonsei confirms data leak (2026.12.27): https://www.boannews.com/news/articleView.html?idxno=148254
 - Daily Secu, Yonsei appears on a dark web victim list (2026.12.27): https://www.dailysecu.com/news/articleView.html?idxno=210515
+- DailySecu, Obsoft marks Yonsei post as published (2027.1.1): https://www.dailysecu.com/news/articleView.html?idxno=210655
 
 ---
 Source: 2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec), Chapter 2

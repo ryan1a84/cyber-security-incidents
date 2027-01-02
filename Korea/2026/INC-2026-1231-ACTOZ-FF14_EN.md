@@ -18,13 +18,14 @@
 | Failed Control (practitioner view) | Vendor/cloud access |
 | ATT&CK Initial Access | T1199 Trusted Relationship (inferred mapping) |
 | Evidence | [Reported] |
-| Record Date | 2027-01-01 |
+| Record Date | 2027-01-02 |
 
 ## 1. Incident Overview
 
 - 12.25 01:00–01:36: Cheoum Soft's mail system MyMailer was illegally accessed. [Reported]
 - 12.28 16:19: Actoz Soft learned of it, three days later. [Reported]
 - 12.31 10:50: A notice was posted on the game site. The server was isolated and mailing paused. [Reported]
+- Reported 2027.1.1: The Korea Organ Donor Program (사랑의장기기증운동본부), a client of the same vendor, also warned that member names, emails and member numbers may have leaked. It is under investigation. [Reported]
 
 ## 2. Attack Techniques
 
@@ -40,6 +41,7 @@
 ## References
 
 - Naeoe Economic TV, possible FFXIV player data leak at Actoz Soft (2026.12.31): https://www.nbntv.co.kr/news/articleView.html?idxno=4030066
+- Naeoe Economic TV, organ donation charity warns of possible leak (2027.1.1): https://www.nbntv.co.kr/news/articleView.html?idxno=4030082
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapter 2

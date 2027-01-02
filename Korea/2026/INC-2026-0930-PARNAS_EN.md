@@ -18,7 +18,7 @@
 | Failed Control (practitioner view) | Undisclosed |
 | ATT&CK Initial Access | Unknown (path undisclosed) |
 | Evidence | [Official/Reported] |
-| Record Date | 2026-12-15 |
+| Record Date | 2027-01-02 |
 
 ## 1. Incident Overview
 
@@ -26,6 +26,7 @@
 - Unauthorized access recognized around 00:00 on 9.27; reported to the PIPC and KISA on 9.29 [Reported]
 - ID, member ID number, name, gender, birth year, reservation information, mobile phone and email leaked [Reported]
 - Notice warning of WhatsApp impersonation payment requests exploiting reservation information [Official]
+- 12.31: The hotel reported findings on the 12.4 dining reservation case. The scope grew to room bookings and stays, payment and refund history, and membership tier. It is not a new hack, and the number of people is undisclosed. [Reported]
 
 ## 2. Attack Techniques
 
@@ -43,6 +44,7 @@
 - Money Today (머니투데이), Parnas Hotel leaks personal information in hack… PIPC and KISA launch investigation (2026.9.30): https://www.mt.co.kr/culture/2026/09/30/2026093009550221206
 - Dailysecu (데일리시큐), Parnas Hotel Rewards member information leaked; beware of impersonation payments exploiting reservation information (2026.10.1): https://www.dailysecu.com/news/articleView.html?idxno=208688
 - Kuki News, Parnas Hotel customer personal information leaked… names, contacts and even reservation information (2026.12.7): https://kukinews.com/article/view/kuk202612070228
+- DailySecu, Parnas Hotel leak widens (2027.1.1): https://www.dailysecu.com/news/articleView.html?idxno=210640
 
 ---
 Source: "2026 Korean Security Incident Analysis and Prevention Measures (Jan–Dec)", Chapters 2, 3.8, 4.5
